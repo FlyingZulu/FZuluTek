@@ -1,0 +1,16 @@
+# LCD EAST / WEST — application de la charte Zulu (16 décembre 2026)
+
+Référence officielle : [docs/ZULUTEK-UI-STYLE.md](../../docs/ZULUTEK-UI-STYLE.md) ; panneau pop déjà défini et implémenté dans ZuluTek LcdView/MainActivity (commits a5928914f42c40d2fa0dd620e0de03eb628a11a5, dc1e263696683d903318a208a38cc738b4d792e3). La présence dans ZuluTek ne prouve pas le portage EAST/WEST. Cette fiche précise la répartition confirmée par Flying Zulu pour EAST/WEST : elle ne remplace pas la charte, ne modifie aucun DSP et ne prétend pas livrer un framebuffer firmware.
+
+## Architecture générale
+1. Bandeau supérieur fixe, à la manière d'un téléphone : informations globales (batterie, BPM, transport/REC et autres fonctions globales actives, page courante). La batterie reflète la télémétrie réelle si disponible, jamais une valeur simulée présentée comme réelle. Éviter la répétition de ces infos dans le corps. 
+2. Zone centrale : priorité absolue au contenu de la page actuelle, par exemple FX/réverb, filtre, enveloppes propres à chaque moteur, Deck. 
+3. Bandeau inférieur fixe : informations et aide propres à la page (paramètres K1–K4, état local, valeur/raccourci contextuel utile), sans encombrer la page centrale.
+4. Loupe lors d'un mouvement de potard : reprendre le panneau pop de la charte (cadre turquoise, nom atténué, valeur très grande prioritaire, unité/cible si pertinente, état/message ambre si utile). Pour une commande de navigation, afficher la destination réelle plutôt qu'un pourcentage. Proposition de revue, non exigée : afficher aussi une petite représentation du potard si lisible et sans sacrifier la valeur. Positionner dans la zone centrale pour conserver la barre globale et le bandeau contextuel ; masquer à la fin de la durée définie. Retour à la page en cours et aucune interruption du jeu. Règle existante pop paramètre 1,2 s ; les animations d'icônes ont un rétrécissement 400 ms après maintien, ne pas inventer une nouvelle animation de loupe.
+5. Conserver fond noir, texte blanc, accents fluo de la charte exclusivement fonctionnels (ZU rose, LU jaune, pop turquoise, REC rouge, avertissement ambre). Les teintes bleu EAST / orange WEST restent des repères d'instrument sur la façade/identité, pas une recoloration globale du LCD. Titres et labels pixel 5×9 à empattements quand adaptés, microtextes monospace. LCD natif 240×240 ST7789, RGB565, nearest-neighbor, trame selon charte.
+
+## Répartition de pixels proposée pour la maquette (à valider visuellement)
+Bande haute 0–23, centrale 24–201, bande basse 202–239. Ces cotes ne sont pas un verrou validé. La maquette montre un filtre et une réverb avec valeurs illustratives, pas des affectations de potards définitives. Les raccourcis REC/SHIFT ZU/LU, morph ZULU permanent et Deck 4×4 restent définis dans README ; les affectations ouvertes restent à arbitrer.
+
+## Recette
+Changer HOME → FILTER → REVERB → FILTER ; contrôler bande haute stable et panneau bas contextuel. Tourner un knob puis le relâcher : affichage de valeur réelle avec unité, popup visible et retour à la même page sans altérer la synthèse ; répéter avec deux knobs successifs, navigation et pendant lecture/REC. Tester les deux variantes dans le vrai fm1-emu puis sur matériel quand autorisé. Aucune nouvelle validation d'émulation issue de cette fiche.
