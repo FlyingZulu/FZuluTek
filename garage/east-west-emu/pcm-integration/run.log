@@ -1,0 +1,14 @@
+PASS 58 x 8 = 464 audio renders, distinct per route; EAST bypass exact, independent readers; host state East 1144 West 576 bytes
+route 0 min RMS 0.00022151
+route 1 min RMS 0.00019884
+route 2 min RMS 0.00232570
+route 3 min RMS 0.00232438
+route 4 min RMS 0.00024881
+route 5 min RMS 0.00024880
+route 6 min RMS 0.00297531
+route 7 min RMS 0.00297531
+WEST port state: 576 bytes (host ABI)
+WEST port state: 576 bytes (host ABI)
+7bfdf3134d33971ab592744d19c8a49c74918050e1957ed9ecfbdb468391a719  rerouted.pcm
+7bfdf3134d33971ab592744d19c8a49c74918050e1957ed9ecfbdb468391a719  reference.pcm
+PASS old WEST witness identical (bytewise)
