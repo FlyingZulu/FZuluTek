@@ -56,3 +56,7 @@ Résultat 3 groupes PASS : octave / REC / conflit SHIFT ; 16 affectations + sél
 3. Brancher source moteur exacte et UI / ports ; intégrer les blocs communs un par un et mesurer fit SRAM et coût audio. Isoler les deux builds, produire .fwsc, sha256, map, versions et logs.
 4. Dans fm1-emu, démarrage puis note et accord, changements de page, SHIFT, ZU/LU, morph, Deck, D local/global, sample/looper, rythme 4/5/6 en concurrence. WAV + captures LCD + absence de coupure, latence, pics CPU et mémoire ; vérifier les limites de mesure de l'émulation.
 5. Ne proposer aucun flash ni test matériel sans accord et sauvegarde. Aucun .fwsc EAST/WEST n'est disponible produit par cette intervention.
+
+
+## Règle de mutualisation confirmée par Flying Zulu (16 décembre)
+BLOK similaires et compatibles : partager le BLOK complet avec états indépendants. BLOK différents : conserver chacun et mutualiser uniquement les briques/Lego réellement compatibles. EAST et WEST gardent leurs enveloppes distinctes ; le port C WEST 0021 est un témoin, pas une enveloppe universelle. Le C commun ne justifie jamais de niveler les caractères sonores. Comparer les recettes à chaque propagation.
