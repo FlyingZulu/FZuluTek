@@ -76,3 +76,7 @@ Flying Zulu souhaite reprendre dans EAST/WEST la même bibliothèque PCM que Bri
 
 ### Publication PCM v1 — décision ultérieure
 Flying Zulu autorise la banque publique. Vérification : WestPcm.java du dépôt West-Zulu contient la génération procédurale originale des 20 sons de même liste ; la filiation octet à octet reste non reconstituée. Les 58 données compactes ont été publiées dans `pcm-compact/zulu_pcm.c` avec `manifest.json` public (attributions, licences et modifications d'origine, liens privés retirés, 19 références sans audio). Lecture de retour des deux fichiers identique à leur contenu local. La restriction de publication provisoire précédente est levée sur autorisation du propriétaire du projet ; aucune licence globale CC0 imposée aux sons tiers. Code et tests publics ; intégration aux moteurs et recette FM1 restent à faire.
+
+
+## Raccord PCM commun – banc C 48 kHz
+[Recette, code et résultats par son](pcm-integration/README.md) : 58 × 8 chemins = 464 rendus C non nuls et distincts par chemin, ASan/UBSan PASS, témoins sans banque EAST/WEST identiques. Donneurs historiques uniquement (EAST 0186 / WEST 0021), aucune intégration aux versions 0195/0036 ni exécution fm1-emu. Glock en cycle particulièrement faible, écoute nécessaire ; la banque conserve son format compact. Voir le blocage de l’émulateur et les mesures restantes dans la recette.
