@@ -270,3 +270,6 @@ Flying Zulu préfère finalement uniformiser les cinq titres Nature sur le lettr
 
 
 Flying Zulu valide le style et la taille optique des lettres Nature, mais demande de les recentrer avec une marge de respiration, notamment Insectes, et de réduire légèrement la hauteur de la calotte blanche pour rendre de la place à l'observation. Cotes d'étude dans cellule 116×96 : calotte sur ellipse rx48/ry37, limite basse y27,5 au lieu de y30 ; texte centré baseline ~25, largeur optique ~54 au lieu de 64, petites capitales fines conservées, ajuster après raster. Les glyphes ne doivent jamais toucher le contour courbe. Cadrans r28 et géométrie centrale inchangés. Aucun code modifié.
+
+
+Flying Zulu souhaite un contour de hublot moins épais, simplement suggéré, car le bord blanc attire trop le regard. Pour les Labos Nature de la maquette : contour gris neutre discret (ex. #777d7d) en trait nominal 0,45 px, ou couverture équivalente sur 1 pixel natif antialiasé ; préserver la calotte blanche, le texte noir, les cadrans et leurs aiguilles. Ne pas épaissir de nouveau le contour pour compenser ; qualifier la visibilité à distance. Extension au losange Machine à valider séparément. Aucun code modifié.
