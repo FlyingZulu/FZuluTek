@@ -267,3 +267,6 @@ Flying Zulu valide l'étiquette Nature en négatif et souhaite un lettrage lég�
 
 
 Flying Zulu préfère finalement uniformiser les cinq titres Nature sur le lettrage fin de l’essai Insectes : petites capitales à empattements, allure de collection entomologique. Annule la différenciation des cinq familles de lettres proposée précédemment. Explorer une occupation maximale de la largeur de la calotte blanche, noms presque au contact des bords optiques, tout en conservant une marge minimale raster (1–2 px) et sans écraser excessivement les glyphes. Ajuster espacement et taille selon longueur, même famille et graisse visuelle partout. À valider en miniature ; pas de code modifié.
+
+
+Flying Zulu valide le style et la taille optique des lettres Nature, mais demande de les recentrer avec une marge de respiration, notamment Insectes, et de réduire légèrement la hauteur de la calotte blanche pour rendre de la place à l'observation. Cotes d'étude dans cellule 116×96 : calotte sur ellipse rx48/ry37, limite basse y27,5 au lieu de y30 ; texte centré baseline ~25, largeur optique ~54 au lieu de 64, petites capitales fines conservées, ajuster après raster. Les glyphes ne doivent jamais toucher le contour courbe. Cadrans r28 et géométrie centrale inchangés. Aucun code modifié.
