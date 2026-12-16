@@ -1,0 +1,92 @@
+wait 300
+expect run 0
+expect page 0
+expect type 0
+shot east-0-rest.png
+turn K1 2
+turn K2 2
+turn K3 2
+turn K4 2
+wait 50
+tap PLAY
+expect run 1
+wav east-0.wav
+key 7 down
+wait 2200
+key 7 up
+wait 300
+wavstop
+shot east-0-running.png
+tap HOME
+expect run 0
+wait 80
+turn SELECT 1
+wait 50
+expect page 1
+expect type 1
+shot east-1-rest.png
+turn K1 2
+turn K2 2
+turn K3 2
+turn K4 2
+wait 50
+tap PLAY
+expect run 1
+wav east-1.wav
+key 7 down
+wait 2200
+key 7 up
+wait 300
+wavstop
+shot east-1-running.png
+tap HOME
+expect run 0
+wait 80
+turn SELECT 1
+wait 50
+expect page 2
+expect type 2
+shot east-2-rest.png
+turn K1 2
+turn K2 2
+turn K3 2
+turn K4 2
+wait 50
+tap PLAY
+expect run 1
+wav east-2.wav
+key 7 down
+wait 2200
+key 7 up
+wait 300
+wavstop
+shot east-2-running.png
+tap HOME
+expect run 0
+wait 80
+turn SELECT 1
+wait 50
+expect page 3
+expect type 3
+shot east-3-rest.png
+turn K1 2
+turn K2 2
+turn K3 2
+turn K4 2
+wait 50
+tap PLAY
+expect run 1
+wav east-3.wav
+key 7 down
+wait 2200
+key 7 up
+wait 300
+wavstop
+shot east-3-running.png
+tap HOME
+expect run 0
+wait 80
+turn SELECT 20
+expect page 3
+turn SELECT -20
+expect page 0

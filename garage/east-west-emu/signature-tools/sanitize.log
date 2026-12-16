@@ -1,0 +1,14 @@
+PASS TRACK: root, octave, inverse, note stack, STOP
+PASS CONTOUR: velocity, attack/release, inverse
+PASS MOD MIX: signed sum, clamp, unplug
+PASS CARVER 44100 Hz: centre 0.02617, 100 Hz 0.24725; modulation finite
+PASS HARMONICS 44100 Hz: fundamental 0.4800, 2nd 0.2400, 3rd 0.1600, odd-mode 2nd 0.000001
+PASS CARVER 48000 Hz: centre 0.02616, 100 Hz 0.24739; modulation finite
+PASS HARMONICS 48000 Hz: fundamental 0.4800, 2nd 0.2400, 3rd 0.1600, odd-mode 2nd 0.000003
+PASS UNCERTAINTY: seed, bounds, range zero, STOP
+PASS PULSER: four triggers/125 ms, EOB, STOP
+PASS FUNCTION: EOR/EOC timing, LOOP STOP
+PASS cross UNCERTAINTY -> MOD MIX (local)
+PASS cross PULSER -> FUNCTION (local)
+PASS cross HARMONICS -> CARVER: energy ratio 0.01095 (local)
+STATE sizeof(z_tool) = 544 bytes (host)

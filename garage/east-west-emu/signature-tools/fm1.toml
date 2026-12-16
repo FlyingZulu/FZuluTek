@@ -1,0 +1,6 @@
+name = "EAST-TOOLS-BENCH"
+id_prefix = "FM-1_91"
+usb_manufacturer = "Zulu Garage"
+usb_product = "EAST Tools DIAGNOSTIC"
+ble = false
+words = "words.tsv"
