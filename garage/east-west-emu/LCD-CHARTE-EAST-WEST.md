@@ -279,3 +279,10 @@ Flying Zulu propose une correspondance spatiale directe dans la vue 4 Labos FM1 
 
 
 Correction Flying Zulu : la touche noire ne doit PAS servir de shift dans la vue Labos ; préserver son usage selon la convention des pages Pédales/LFO. La proposition précédente touche noire + K pour Y est donc écartée. Flying Zulu indique un autre shift (« rack » dans la transcription, possiblement REC) : demander confirmation avant d'affecter le second axe. Correspondance K1–K4 aux quatre positions conservée ; pas de geste ajouté ni code modifié.
+
+
+### Commandes du rack Labos — décision Flying Zulu
+- REC + LFO ouvre le mode Labos depuis une autre page ; REC + LFO depuis ce mode en sort, quelle que soit sa sous-vue. Historique ZuluTek `docs/ZULUTEK-SEQ-PLUS.md` : REC+LFO ouvrait la section commune ; nouvelle séparation validée. La destination exacte du retour (page précédente ou jeu) reste à préciser si différente de la convention générale.
+- À l'entrée en vue rack, banque AB : K1=X Labo1, K2=Y Labo1, K3=X Labo2, K4=Y Labo2. LFO seul bascule vers banque CD : K1=X Labo3, K2=Y Labo3, K3=X Labo4, K4=Y Labo4. LFO seul alterne les deux banques en vue rack ; quatre hublots restent visibles.
+- En mode Labos, tenir REC et tourner K1/K2/K3/K4 sélectionne respectivement Labo1/2/3/4 (positions fixes de rack), puis les quatre knobs sont affectés aux quatre paramètres propres du Labo sélectionné, de façon persistante. REC+K2 ensuite sélectionne Labo2 même si une autre banque ou un autre Labo est actif. Ne pas modifier par défaut la valeur du paramètre lors du geste de sélection ; proposition de garde jusqu'au relâchement REC à confirmer. Les paramètres réels viennent de Bribri, pas un macro XY inventé. Ordre des quatre paramètres dans la vue individuelle à confirmer (deux potards + X/Y). Touche noire non utilisée comme shift dans les Labos.
+- Reste à préciser : depuis une sélection individuelle, LFO seul revient-il à la banque XY contenant le Labo sélectionné (proposition), ou passe-t-il directement à l'autre banque ? Aucun code modifié. Cette décision remplace le mapping direct un knob par Labo et les propositions antérieures X/shift-Y.
