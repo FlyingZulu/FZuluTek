@@ -32,3 +32,7 @@ En bas de l'écran, remplacer les libellés visuels K1/K2/K3/K4 par quatre mini-
 
 ## Simplification du titre de page
 Flying Zulu précise : ne pas répéter EAST ou WEST dans le bandeau LCD de jeu ; l'identité est déjà connue par l'instrument/la façade. Afficher uniquement le nom de la page actuelle, par exemple FILTER, une seule fois en haut à gauche. La place libérée revient aux informations globales et à la jauge ZU/LU. Aucun autre libellé ni mapping changé.
+
+
+## Correction loupe — supprimer le doublon de knob
+Flying Zulu valide la suppression du grand dessin de potentiomètre dans la zone centrale. Ce dessin est redondant avec les quatre mini-knobs permanents du bandeau bas. La loupe centrale conserve uniquement le nom et la valeur agrandis, sans masquer la courbe. Le mini-knob actif et son index restent en évidence en bas. Cette correction remplace la proposition antérieure de dessiner aussi un grand knob dans la loupe. Aucun changement de mapping ou de moteur.
