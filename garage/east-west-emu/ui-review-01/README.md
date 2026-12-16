@@ -62,3 +62,18 @@ Flying Zulu valide le modèle visuel des Tools et demande son uniformisation ave
 - Recette à exécuter lors de l'intégration : valeurs 0/50/100 %, même module et changements de module/page, modulation positive/négative/unipolaire, plusieurs boutons manipulés simultanément sans collision, absence d'inversion sous modulation seule, comparaison miniature/étendue, 1/2/3 modules, EAST/WEST. Vérifier les vraies valeurs moteur et les dimensions natives ; ne pas déduire une validation matérielle d'une illustration.
 
 **État** : décision de design, pas implémentée dans le renderer de UI REVIEW 01 qui dessine encore l'ancien knob. Ni firmware ni APK ni moteur modifié ; aucune nouvelle recette.
+
+
+## Pow! — raccourcis validés en conception le 16 décembre 2026
+
+- Depuis le jeu normal, FX ouvre le Pedalboard, SEL le Deck personnalisé, REC+SEL ouvre Pow!, REC+SEQ ouvre les Snapshots (remplace les affectations historiques contradictoires).
+- Dans Pow!, les dix boutons FX, SEL, ENV, LFO, EDIT, HOME, SAVE, ARP, SEQ, PLAY/STOP deviennent, dans cet ordre, les dix déclencheurs d'effets Punch-in personnalisables. Le clavier entier reste jouable. REC reste le Shift et ne déclenche aucun Pow!.
+- GLO seul = D Probi de Pow! ; prévoir également un D Probi disponible comme module chargeable dans Tools, sans en imposer une instance permanente ni multiplier les déclencheurs. Réutiliser la brique D Probi, respecter le périmètre, bypass et exclusions à définir pour Pow!. Pas de nouvelle implémentation du hasard ici.
+- REC maintenu + maintien du bouton FX/SEL/ENV/LFO/EDIT/HOME/SAVE/ARP/SEQ/PLAY-STOP concerné ouvre la vue de réglages de son Pow!, sans le déclencher. Un maintien sans REC doit rester disponible pour jouer l'effet ; ne pas ouvrir les réglages sur ce geste.
+- Sortie : REC maintenu + double appui bref sur SEL. Distinguer ce geste de REC+maintien de SEL (édition de Pow! 2). Ne pas déclencher Pow! 2 ni quitter du fait d'une ambiguïté ; seuils temporels et arbitrage à qualifier au banc, pas de durée arbitraire validée. Restaurer les commandes normales en quittant. REC+SEQ ouvre les Snapshots hors Pow!, dans Pow! REC+maintien SEQ édite Pow! 9.
+- Les Pow! doivent rester capturables dans les Snapshots et les kits : affectations, réglages et états mémorisables ; vérifier la sémantique précise des effets momentanés/maintenus au rappel et à la sortie avant raccord, préserver les décisions antérieures. Aucun changement de geste de transport/Looper hors Pow!.
+- Référence d'usage à étudier : GlitchBud (déclenchement musical, tenue, synchro, sortie propre). Ne pas copier l'interface ni supposer la disponibilité native de tous ses effets. Catalogue exact, déclenchement simultané, verrouillage, routage, D Probi et budget CPU restent à qualifier.
+- Recette future : entrée REC+SEL normale, 10 boutons, clavier et polyphonie préservés, aucune activation parasite lors de Shift, appui prolongé de jeu, édition des dix slots dont SEL, double appui de sortie, restauration des raccourcis et capture/rappel kits/snapshots. Ne pas modifier le moteur existant lors de cette revue.
+
+Vue étendue Tools : LCD en haut, quatre knobs alignés en bas, étiquette Dymo sous les knobs, contour noir renforcé autour des lettres ivoire. Miniature inchangée. Validation graphique seulement.
+
