@@ -74,3 +74,5 @@ Flying Zulu retient comme référence d'esprit la clarté des petits écrans Ele
 
 ## Simplification des knobs — priorité absolue à la lisibilité
 Flying Zulu rejette la maquette à crans, contours multiples et détails visuels parasites. Les knobs doivent être parfaitement lisibles : silhouette simple, index épais et contrasté, aucun cran décoratif ni effet de relief, pas de cercles redondants. Jauge élastique, voyant centré et initiales seulement si une source est assignée ; conserver négatif et léger agrandissement sur geste manuel, noms des paramètres et valeurs. Toute piste esthétique doit se justifier par une information utile. Étudier une silhouette circulaire simple avec une seule bordure et un index franc. Direction approuvée, dessin simplifié précis à valider ; firmware non modifié.
+
+Flying Zulu demande un index de rotation plus marqué et plus long : prolonger radialement le trait vers l'intérieur et conserver une épaisseur largement lisible en positif comme en négatif. Ne jamais recouvrir le voyant central ni les initiales de modulation. Aucune graduation additionnelle. Cotes à tester sur LCD réel.
