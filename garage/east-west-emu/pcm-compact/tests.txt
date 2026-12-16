@@ -1,0 +1,14 @@
+PASS 58 entries: names, offsets, non-silence, cycle wrap, bounds, 20 legacy IDs; data 123008 bytes
+zulu_pcm.o  :
+section             size   addr
+.text                169      0
+.data                  0      0
+.bss                   0      0
+.rodata           125568      0
+.comment              32      0
+.note.GNU-stack        0      0
+.eh_frame            112      0
+Total             125881
+
+
+PASS 58 unique SHA256 cycle arrays and 58 unique grain arrays; 19 reference-only items.
