@@ -1,6 +1,6 @@
 # Zulu PCM Compact — v1 (Garage, EAST/WEST)
 
-Private audition/portage candidate, 2026-12-16. Source: Bribri catalogue
+Public audition/portage candidate, 2026-12-16. Source: Bribri catalogue
 `Bruit-Bruit-Catalogue-Turbo-PCM.html`, revision 3. Input SHA-256
 `3a6269647ded77a269e0971fc87bf20107f2ecbd4fbf455654ad1cb812f97fc9`.
 
@@ -46,15 +46,16 @@ and distinguish oscillator from grain view. Always preserve original WAV
 on Bribri, especially for multisampled or long sounds.
 
 ## Licensing / distribution
-Private test only. Source metadata: 25 CC0 1.0, 4 CC BY 4.0, 9 created for project,
-20 project reference (WestPcm/Garage, original lineage clearance pending).
-Full attribution, source URL and change history are in manifest.json, including
-CC BY licences and original sample authors. Verify provenance and terms before
-public redistribution, especially the 20 Garage references; references with
-unconfirmed rights/no bytes are not embedded. Do not copy this full bank into
-public GitHub before clearance. Generator and tests may be shared without the
-audio. This derivative package is not a new licence grant.
-
+Flying Zulu authorized public publication on 2026-12-16. The 58 assets include
+25 marked CC0 1.0, 4 CC BY 4.0, 9 created for the project and 20 WestPcm
+project references. The public WestPcm.java source contains original procedural
+generation matching the Garage catalogue names and order. The exact historical
+byte-generation path was not independently reconstructed. Release is authorized
+by the project owner. This is not a blanket relicensing of third-party audio.
+Per-source author, licence URL, source and transformation credits are in
+manifest.json; preserve attribution for CC BY material. Private source links
+have been replaced by provenance notes. The 19 unmaterialized references
+(including Caustic) are metadata only, no audio included.
 ## Next steps
 Linker map / SRAM/flash budgets, independent read states, anti-aliasing,
 granular quality/listening, actual concurrent audio CPU on EAST and WEST,
