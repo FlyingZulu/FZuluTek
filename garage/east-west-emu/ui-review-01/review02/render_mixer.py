@@ -85,11 +85,12 @@ def screen(mode,fw):
   if j==5:u.hand('LOOP',24,y-5,10,'#eee');u.hand('SEND',24,y+7,10,'#eee')
   else:u.hand(title,24,y,11,'#000' if mode==0 and j==0 else '#eee',mode==0 and j==0)
   for i,s in enumerate(data[j]):
-   fn=u.digit if any(c.isdigit() or c=='—' for c in s) else u.hand
+   # User correction: all cell values, including alphabetic states, use the common Casio-style atlas.
+   fn=u.digit
    selected=(mode==0 and j==0) or (mode==1 and i==0)
-   fn(s,xs[i]+20,y,12.2 if fn==u.digit else 11.4,'#000' if selected else '#eee',selected)
+   fn(s,xs[i]+20,y,12.2,'#000' if selected else '#eee',selected)
    if mode==0 and j!=0:
-    u.add('<g clip-path="url(#filled)">');fn(s,xs[i]+20,y,12.2 if fn==u.digit else 11.4,'#000',True);u.add('</g>')
+    u.add('<g clip-path="url(#filled)">');fn(s,xs[i]+20,y,12.2,'#000',True);u.add('</g>')
  # Progressive calibrated-design stereo strip: 18 green, 4 amber, exactly 2 red.
  meter=['#236749','#286e49','#2d7749','#347d46','#3c8849','#42934a','#4a9e49','#55a349','#64ad49','#70b348','#80b946','#90be43','#a0c240','#a8c340','#aec33d','#b4c33b','#bac439','#c0c439','#d9be37','#e59a32','#e68130','#e66b30','#dc5039','#d23b35']
  for x,level in [(211,22),(224,20)]:
