@@ -252,3 +252,6 @@ Flying Zulu rejette la proposition machine à écrire pour Nature. Nouvelle pist
 
 
 Flying Zulu précise la référence Nature : vieil ouvrage de naturalisme, vieille encyclopédie, plutôt que manuscrit souple ou simple police de machine à écrire. Nouvelle étude typographique : romain ancien à empattements, type Garamond en graisse forte (Cormorant Garamond Bold disponible pour étude), casse mixte, contraste et proportions d'une légende de planche naturaliste. Renforcer les déliés au raster si nécessaire ; pas de vieillissement artificiel à 240×240. Cette piste remplace les précédentes pour les titres Nature, sous réserve de validation. Machine segmentée inchangée, pas de code modifié.
+
+
+Flying Zulu valide l'esprit encyclopédie naturaliste ancienne et demande davantage de fantaisie. Explorer un romain ancien à empattements expressifs, capitales à volutes modestes, quelques courbes calligraphiques et proportions variées ; préférer le caractère propre des glyphes aux ornements externes. Dans les noms miniatures, préserver lisibilité et espace d'observation en simplifiant les volutes. Piste visuelle, pas encore alphabet ni code intégré.
