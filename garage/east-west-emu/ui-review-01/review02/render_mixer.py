@@ -82,7 +82,7 @@ def screen(mode,fw):
  data=[['78%','52%','64%','40%'],['OFF']*4,['LP','HP','LP','LP'],['64%','28%','36%','72%'],['ALL','OFF','03…','07'],['12%','24%','36%','—']]
  for j,title in enumerate(['VOL','MUTE','FILTER','CUT','POW!','LOOP SEND']):
   y=64+j*28.8+8.8
-  if j==5:u.hand('LOOP',24,y-5,10,'#eee');u.hand('SEND',24,y+7,10,'#eee')
+  if j==5:u.hand('LOOP',24,y-5,10,'#eee');u.hand('SEND',24,y+7.5,9,'#eee')
   else:u.hand(title,24,y,11,'#000' if mode==0 and j==0 else '#eee',mode==0 and j==0)
   for i,s in enumerate(data[j]):
    # User correction: all cell values, including alphabetic states, use the common Casio-style atlas.
