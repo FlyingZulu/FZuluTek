@@ -60,3 +60,7 @@ Résultat 3 groupes PASS : octave / REC / conflit SHIFT ; 16 affectations + sél
 
 ## Règle de mutualisation confirmée par Flying Zulu (16 décembre)
 BLOK similaires et compatibles : partager le BLOK complet avec états indépendants. BLOK différents : conserver chacun et mutualiser uniquement les briques/Lego réellement compatibles. EAST et WEST gardent leurs enveloppes distinctes ; le port C WEST 0021 est un témoin, pas une enveloppe universelle. Le C commun ne justifie jamais de niveler les caractères sonores. Comparer les recettes à chaque propagation.
+
+
+## LCD : disposition et loupe confirmées le 16 décembre
+Voir [application de la charte LCD EAST/WEST](LCD-CHARTE-EAST-WEST.md). Barre globale haute fixe, page active centrale, infos contextuelles en bas, valeur agrandie selon le pop turquoise existant. Ne pas redéfinir la charte Zulu officielle ni faire passer les cotes proposées pour une validation matérielle.
