@@ -243,3 +243,6 @@ Flying Zulu demande d’exploiter toute la largeur du rectangle alloué à chaqu
 
 
 Flying Zulu demande que les quatre cadrans d’angle aient exactement la même taille pour Nature et Machine (Sailor/Lula). Conserver le rayon de maquette Machine de 28 px dans chaque cellule 116×96, même pour Nature ; adapter légèrement les dimensions du seul hublot Nature (ex. ellipse rx48/ry37, distance minimale au pivot ~29,7 px pour un cadran r28), avec séparation optique et aiguilles identiques. Ne pas réduire les cadrans Nature indépendamment. Titres réduits et centrés en haut inchangés. Cotes à vérifier sur raster réel, maquette uniquement.
+
+
+Flying Zulu souhaite distinguer typographiquement le lettrage interne des Labos selon leur famille : Machine (SAILOR/LULA) reprend le dessin segmenté des chiffres LCD, avec alphabet segmenté étendu pour les lettres lisibles ; Nature reçoit un lettrage type machine à écrire, monospacé avec empattements discrets. Exception locale proposée à la règle des deux typos communes, limitée aux titres internes des Labos (bandeau, valeurs, autres pages inchangés). Titres miniatures centrés en haut, mêmes cadrans r28, aucune modification d’identité fonctionnelle. Maquette à valider avant intégration.
