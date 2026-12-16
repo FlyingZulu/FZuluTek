@@ -55,3 +55,5 @@ Le pilote confirme le bâton de la page FILTER/CUTOFF (droit, légèrement irré
 
 ## Revue 03 — séparation des familles dans le mixer (16 décembre 2026)
 Décision de Flying Zulu : conserver le lettrage manuscrit commun exclusivement pour les en-têtes et libellés de la grille MIX (VOL, MUTE, FILTER, CUT, POW!, LOOP SEND, EAST/WEST, MODS, BIM!, LOOP). **Toutes les valeurs intérieures**, sans exception, utilisent l'atlas d'affichage type Casio, y compris les états alphabétiques OFF/ON, ALL, LP/HP, nombres, pourcentages, tirets et numéros de POW!. Les deux axes suivent la même règle, avec graisse du négatif conservée. Renderer de maquette corrigé ; aucune modification des moteurs, du routage, du comportement ou du firmware. Les atlas restent candidats à validation finale et à recette sur écran natif.
+
+- Revue 04 : dans le libellé LOOP SEND, LOOP reste à sa taille et SEND est 10 % plus petit, centré sous LOOP dans les deux orientations ; aucune autre modification graphique.
