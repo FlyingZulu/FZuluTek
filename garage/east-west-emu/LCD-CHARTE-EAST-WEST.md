@@ -36,3 +36,7 @@ Flying Zulu précise : ne pas répéter EAST ou WEST dans le bandeau LCD de jeu 
 
 ## Correction loupe — supprimer le doublon de knob
 Flying Zulu valide la suppression du grand dessin de potentiomètre dans la zone centrale. Ce dessin est redondant avec les quatre mini-knobs permanents du bandeau bas. La loupe centrale conserve uniquement le nom et la valeur agrandis, sans masquer la courbe. Le mini-knob actif et son index restent en évidence en bas. Cette correction remplace la proposition antérieure de dessiner aussi un grand knob dans la loupe. Aucun changement de mapping ou de moteur.
+
+
+## Retour actif du mini-knob
+Flying Zulu demande que le mini-knob réellement manipulé passe en négatif (fond clair, index sombre, par rapport aux autres knobs) et que son diamètre soit légèrement exagéré pendant le réglage. Proposition visuelle : 14 → 16,5 px de rayon (≈ +18 % de diamètre), centre fixe, sans déplacer ni recouvrir les voisins, noms, valeurs, ni courbe. Le repère d'angle continue à suivre la valeur réelle. Lorsque le pop se termine, revenir à l'état normal sans modifier la valeur. Confirmer taille exacte sur LCD et animation selon charte ; ne pas inverser tout l'écran ni confondre avec le flash SNAP. Aucun changement de code firmware.
