@@ -14,3 +14,7 @@ Bande haute 0–23, centrale 24–201, bande basse 202–239. Ces cotes ne sont 
 
 ## Recette
 Changer HOME → FILTER → REVERB → FILTER ; contrôler bande haute stable et panneau bas contextuel. Tourner un knob puis le relâcher : affichage de valeur réelle avec unité, popup visible et retour à la même page sans altérer la synthèse ; répéter avec deux knobs successifs, navigation et pendant lecture/REC. Tester les deux variantes dans le vrai fm1-emu puis sur matériel quand autorisé. Aucune nouvelle validation d'émulation issue de cette fiche.
+
+
+## Correction visuelle de Flying Zulu — 16 décembre 2026
+La loupe ne doit pas recouvrir ou effacer la forme, courbe ou visualisation de la page. Pendant la rotation, mettre en évidence uniquement le libellé/valeur agrandie et éventuellement un petit dessin du knob dont l'index suit exactement sa position (repère horaire). Préférer un espace libre au-dessus de la courbe, sans fond opaque par-dessus le graphe ; le graphe continue de réagir au contrôle. Pas de grande boîte vide, pas d'écran modal. Barre globale et panneau local restent visibles. Le turquoise reste repère d'activité selon charte, sans obligation d'entourer le graphe. Animation/placement exact à valider sur LCD. C'est une correction de disposition spécifique EAST/WEST, non une réécriture silencieuse de la charte Zulu générale. Aucun mapping ou DSP modifié.
