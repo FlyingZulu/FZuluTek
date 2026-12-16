@@ -167,3 +167,5 @@ Flying Zulu demande un séparateur vertical discret entre le titre de page (FILT
 Flying Zulu fixe l'épaisseur nominale de l'aiguille des quatre knobs à 4,5 px dans les deux polarités, au lieu de 4,3 px sur la maquette. Conserver la réserve de texture ; rasterisation et rendu effectif à vérifier à 240×240. Aucun changement de code dans ce tour.
 
 Correction explicite Flying Zulu (remplace la cote précédente) : 4,5 px uniquement pour le marqueur noir, sur fond blanc lorsque le knob est en négatif. Le trait blanc sur fond noir reste à 4,3 px, jugé très bien auparavant. Compensation optique volontaire, ne pas uniformiser ces deux cotes. Aucun changement de code dans ce tour.
+
+Nouvelle cote Flying Zulu (remplace explicitement 4,3/4,5 px) : marqueur blanc sur fond noir 5,0 px, marqueur noir sur fond blanc 5,4 px, compensation optique de +0,4 px pour le noir. Conserver longueur, réserve de texture de part et d'autre et centre de modulation dégagé ; vérifier rasterisation effective à 240×240 lors de l'intégration. Charte uniquement, aucun code modifié.
