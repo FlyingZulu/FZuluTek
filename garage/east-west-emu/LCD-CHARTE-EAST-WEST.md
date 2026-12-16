@@ -246,3 +246,6 @@ Flying Zulu demande que les quatre cadrans d’angle aient exactement la même t
 
 
 Flying Zulu souhaite distinguer typographiquement le lettrage interne des Labos selon leur famille : Machine (SAILOR/LULA) reprend le dessin segmenté des chiffres LCD, avec alphabet segmenté étendu pour les lettres lisibles ; Nature reçoit un lettrage type machine à écrire, monospacé avec empattements discrets. Exception locale proposée à la règle des deux typos communes, limitée aux titres internes des Labos (bandeau, valeurs, autres pages inchangés). Titres miniatures centrés en haut, mêmes cadrans r28, aucune modification d’identité fonctionnelle. Maquette à valider avant intégration.
+
+
+Flying Zulu rejette la proposition machine à écrire pour Nature. Nouvelle piste : lettrage dessiné à la main, bas de casse, formes souples et légèrement irrégulières, traits monolinéaires francs et ouverts, sans empattements mécaniques ni cursive complexe ; cohérence avec l’esprit manuscrit Zulu mais identité Nature distincte. Préserver le lettrage segmenté Machine. Exception locale sur les noms des Labos uniquement. Tester en miniature, alphabet complet à construire seulement après validation, pas de code modifié.
