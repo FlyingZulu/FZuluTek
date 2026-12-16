@@ -249,3 +249,6 @@ Flying Zulu souhaite distinguer typographiquement le lettrage interne des Labos 
 
 
 Flying Zulu rejette la proposition machine à écrire pour Nature. Nouvelle piste : lettrage dessiné à la main, bas de casse, formes souples et légèrement irrégulières, traits monolinéaires francs et ouverts, sans empattements mécaniques ni cursive complexe ; cohérence avec l’esprit manuscrit Zulu mais identité Nature distincte. Préserver le lettrage segmenté Machine. Exception locale sur les noms des Labos uniquement. Tester en miniature, alphabet complet à construire seulement après validation, pas de code modifié.
+
+
+Flying Zulu précise la référence Nature : vieil ouvrage de naturalisme, vieille encyclopédie, plutôt que manuscrit souple ou simple police de machine à écrire. Nouvelle étude typographique : romain ancien à empattements, type Garamond en graisse forte (Cormorant Garamond Bold disponible pour étude), casse mixte, contraste et proportions d'une légende de planche naturaliste. Renforcer les déliés au raster si nécessaire ; pas de vieillissement artificiel à 240×240. Cette piste remplace les précédentes pour les titres Nature, sous réserve de validation. Machine segmentée inchangée, pas de code modifié.
