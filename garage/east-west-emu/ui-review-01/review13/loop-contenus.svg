@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200">
+<title>LOOP — contenu audio et MIDI+CC — proportions validées</title>
+<defs><clipPath id="pos"><rect x="3" y="50" width="30" height="20"/><rect x="39" y="30" width="42" height="20"/><rect x="87" y="9" width="27" height="20"/></clipPath><clipPath id="neg"><rect x="2" y="49" width="32" height="22"/><rect x="38" y="29" width="44" height="22"/><rect x="86" y="8" width="29" height="22"/></clipPath>
+<g id="cass" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="2" y="3" width="38" height="24" rx="2"/><circle cx="12" cy="12" r="4.5"/><circle cx="30" cy="12" r="4.5"/><path d="M17 12H25 M9 27L13 21H29L33 27"/></g></defs>
+<rect width="320" height="100" fill="#141414"/><rect y="100" width="320" height="100" fill="#fff"/>
+<use href="#cass" xmlns:xlink="http://www.w3.org/1999/xlink" color="#fff" transform="translate(24 19) scale(2.55)"/>
+<g transform="translate(181 19) scale(.88 .96)"><g fill="#fff"><rect x="3" y="50" width="30" height="20"/><rect x="39" y="30" width="42" height="20"/><rect x="87" y="9" width="27" height="20"/></g><path d="M3 61C22 61 24 7 42 7C58 7 57 64 77 64C94 64 94 18 114 18" fill="none" stroke="#fff" stroke-width="5.2"/><path d="M3 61C22 61 24 7 42 7C58 7 57 64 77 64C94 64 94 18 114 18" fill="none" stroke="#141414" stroke-width="5.2" clip-path="url(#pos)"/></g>
+<use href="#cass" color="#141414" transform="translate(24 119) scale(2.55)"/>
+<g transform="translate(181 119) scale(.88 .96)"><g fill="#141414"><rect x="2" y="49" width="32" height="22"/><rect x="38" y="29" width="44" height="22"/><rect x="86" y="8" width="29" height="22"/></g><path d="M2 61C22 61 24 7 42 7C58 7 57 64 77 64C94 64 94 18 115 18" fill="none" stroke="#141414" stroke-width="5.8"/><path d="M2 61C22 61 24 7 42 7C58 7 57 64 77 64C94 64 94 18 115 18" fill="none" stroke="#fff" stroke-width="5.8" clip-path="url(#neg)"/></g></svg>
