@@ -48,3 +48,17 @@ Sources logos: Turing-Logo-Complet.png, Turing-Logo-Compact-Negatif.png,
 Loop-OOP-Transparent-Blanc.png, Loop-Logo-Etiquette-Negatif.png,
 Sample-Logo-Cassette-Pochoir-Negatif.png, Brain-Logo-Compact.png,
 dans Zulu System/Bruit!Bruit!/Graphisme. Adaptation bitmap non destructive.
+
+
+## Référence graphique commune des potentiomètres — décision du 16 décembre 2026
+
+Flying Zulu valide le modèle visuel des Tools et demande son uniformisation avec le Pedalboard, sur EAST et WEST, partout où ce type de potentiomètre circulaire est employé. Une brique graphique paramétrable commune, pas de duplications indépendantes par page.
+
+- Valeur de base : secteur rempli de la couleur stable du module/effet ou du paramètre selon la palette de la page ; secteur restant noir. Toute commande de même module utilise sa couleur, pas de remplissage gris arbitraire. OSC turquoise, ENV ambre, LFO rose dans la maquette de revue.
+- Un seul contour très fin, blanc cassé clair, sans bague métallique épaisse ni anneaux superflus. Repère radial blanc bien marqué ; lorsqu'un contrôle est effectivement manipulé, inversion et agrandissement léger sans recouvrement, repère noir légèrement plus épais que le blanc (proportion validée 5 / 5,4 dans la maquette de page principale, à adapter à la taille native).
+- Modulation indépendante : arc élastique coloré de la valeur de base à la valeur effective, extensible et rétractable, unipolaire ou bipolaire ; plus épais que le contour. Point lumineux centré et identifiant LCD sous le point, couleur de la source. Une modulation ne déclenche pas l'inversion et ne recolore pas la jauge de base. Exemple : REL d'ENV ambre, arc L2 rose ; PHASE du LFO rose, arc L1 turquoise.
+- Même composant et mêmes proportions relatives en miniature, en vue étendue, sur les pages de jeu, le Deck, les outils et pédales qui utilisent ce modèle ; préserver les textures de cadrans déjà validées quand pertinentes et ne pas remplacer les contrôles spécialisés (cadrans des labos, grille Brain, etc.). Pour la parité APK/émulateur/FM-1, vérifier le rendu natif RGB565 240×240, en particulier le contour (cible à tester : 1 pixel natif) et la lisibilité de l'arc. Aucun changement de geste, mapping, ports ni moteur.
+- Différence de façades : pédales avec motifs et LCD sous les boutons en miniature ; Tools métal brossé sombre avec LCD au-dessus des boutons, petit bandeau coloré type Dymo embossé, nom des RACK 1/2/3 en LCD numérique intégral, aucun contour extérieur clair. Les 24 propositions de motifs Pedalboard ont reçu un accord visuel pour le moment.
+- Recette à exécuter lors de l'intégration : valeurs 0/50/100 %, même module et changements de module/page, modulation positive/négative/unipolaire, plusieurs boutons manipulés simultanément sans collision, absence d'inversion sous modulation seule, comparaison miniature/étendue, 1/2/3 modules, EAST/WEST. Vérifier les vraies valeurs moteur et les dimensions natives ; ne pas déduire une validation matérielle d'une illustration.
+
+**État** : décision de design, pas implémentée dans le renderer de UI REVIEW 01 qui dessine encore l'ancien knob. Ni firmware ni APK ni moteur modifié ; aucune nouvelle recette.
