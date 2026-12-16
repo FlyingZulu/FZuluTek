@@ -240,3 +240,6 @@ Revue de synthèse LABOS 240×240 : quatre vignettes dans la zone sous bandeau s
 
 
 Flying Zulu demande d’exploiter toute la largeur du rectangle alloué à chaque Labo dans la grille 2×2, en réduisant les marges latérales et les titres SAILOR/LULA ainsi que Nature. Étude : hublot et cadrans d’angle ajustés aux dimensions effectives de chaque cellule (losange élargi Machine, contour rond légèrement ovalisé en miniature Nature, à valider), titres manuscrits centrés haut abaissés vers 7–8 px de hauteur nominale, pas de bande externe. Préserver séparation entre cellules et cadrans, secteurs pleins sur noir, miroirs et aiguilles simples. Ne pas déformer les représentations fonctionnelles internes. Maquette seulement, aucun code modifié.
+
+
+Flying Zulu demande que les quatre cadrans d’angle aient exactement la même taille pour Nature et Machine (Sailor/Lula). Conserver le rayon de maquette Machine de 28 px dans chaque cellule 116×96, même pour Nature ; adapter légèrement les dimensions du seul hublot Nature (ex. ellipse rx50/ry38), avec séparation optique et aiguilles identiques. Ne pas réduire les cadrans Nature indépendamment. Titres réduits et centrés en haut inchangés. Cotes à vérifier sur raster réel, maquette uniquement.
