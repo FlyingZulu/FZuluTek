@@ -1,0 +1,145 @@
+wait 600
+expect page 0
+expect morph 50
+shot 00-voice.png
+turn SELECT 1
+wait 40
+expect page 1
+shot 01-filter.png
+turn K1 2
+turn K2 3
+turn K3 4
+turn K4 5
+wait 40
+expect active 4
+expect v0 66
+expect v1 53
+expect v2 54
+expect v3 85
+shot 01-filter-active.png
+wait 1300
+expect active 0
+shot 01-filter-mod.png
+turn PRESET 10
+wait 40
+expect morph 70
+expect page 1
+tap HOME
+wait 40
+expect page 0
+tap HOME
+wait 40
+expect page 1
+tap OCT+
+wait 40
+expect octave 1
+press REC
+tap OCT-
+release REC
+wait 40
+expect page 15
+expect octave 1
+shot 15-zu.png
+turn ALGO 1
+wait 40
+expect zu 2
+press REC
+tap OCT+
+release REC
+wait 40
+expect page 16
+expect octave 1
+shot 16-lu.png
+turn SELECT -14
+wait 40
+expect page 2
+shot 02-env.png
+turn SELECT 1
+wait 40
+shot 03-drive.png
+turn SELECT 1
+wait 40
+shot 04-mod.png
+turn SELECT 1
+wait 40
+shot 05-delay.png
+turn SELECT 1
+wait 40
+shot 06-reverb.png
+turn SELECT 1
+wait 40
+shot 07-lfo.png
+turn SELECT 1
+wait 40
+shot 08-turing-entry.png
+wait 1100
+shot 08-turing.png
+tap ARP
+wait 40
+expect turing 1
+turn SELECT 1
+wait 40
+shot 09-arp.png
+turn SELECT 1
+wait 40
+shot 10-scale.png
+turn ALGO 1
+wait 40
+expect scale 2
+shot 10-user-scale.png
+turn ALGO -2
+wait 40
+expect scale 0
+shot 10-scale-off.png
+turn SELECT 1
+wait 40
+shot 11-sample-entry.png
+wait 1100
+shot 11-sample.png
+turn SELECT 1
+wait 40
+tap PLAY
+wait 40
+expect loop 1
+shot 12-loop-entry.png
+wait 1100
+shot 12-loop.png
+turn SELECT 1
+wait 40
+shot 13-bim.png
+turn SELECT 1
+wait 40
+expect page 14
+shot 14-deck.png
+turn ALGO 3
+wait 40
+expect deck 3
+turn PRESET -15
+wait 40
+expect morph 40
+expect deck 3
+shot 14-deck-bank4.png
+tap HOME
+wait 40
+expect page 0
+shot 00-voice-return.png
+
+turn SELECT 1
+wait 40
+press REC
+key 25 down
+tap OCT-
+key 25 up
+release REC
+wait 40
+expect page 1
+expect octave 1
+# Saturate and restore: UI fixtures stay bounded
+turn K2 200
+wait 40
+expect v1 100
+shot 01-filter-bound.png
+turn K2 -200
+wait 40
+expect v1 0
+shot 01-filter-bound-zero.png
