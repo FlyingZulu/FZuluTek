@@ -1,0 +1,6 @@
+PASS 8001531 assertions (bounds, state independence, inversion, stable allographs, unsupported characters)
+PASS 8001531 assertions (bounds, state independence, inversion, stable allographs, unsupported characters)
+   text	   data	    bss	    dec	    hex	filename
+  85000	    800	 230464	 316264	  4d368	out/test_common
+Approved R09 source sha256: c94bc8c5f9ae13a07f6d7648eca028213c8b6d7f3fa856879c53f4be85e08eb2
+PASS: master exact, binary 20px inverses, unchanged R05 C and all other array bytes; only four Tools tiles modified; arrow untouched.
