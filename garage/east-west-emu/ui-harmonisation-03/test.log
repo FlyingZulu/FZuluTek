@@ -1,0 +1,8 @@
+PASS 8229011 assertions (bounds, state independence, inversion, stable allographs, unsupported characters)
+PASS 8229011 assertions (bounds, state independence, inversion, stable allographs, unsupported characters)
+   text	   data	    bss	    dec	    hex	filename
+  77913	    792	 230464	 309169	  4b7b1	out/test_common
+PASS: 8 exact original RGB565 miniatures; 4 No Input tiles unchanged outside shifted arrow mask; font blob and asset hashes exact.
+PASS: native KIT/POW polarity, geometry and POW height 16 px
+PASS: every R02 C tile identical except active white No Input arrow masks; RGB565 core white contrast 1.80 -> 4.49
+PASS: all 119 previous glyphs pixel-identical for all six size/polarity combinations; 2 A candidates only.
