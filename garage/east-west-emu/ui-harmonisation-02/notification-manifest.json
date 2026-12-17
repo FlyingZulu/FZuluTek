@@ -1,0 +1,44 @@
+{
+  "source_sha256": {
+    "Logo KIT, sangle arrière affinée.png": "18583946e9896f809f2afb218f4e32be0780d2a4f2f34cb6061d8fdf5ed3da7b",
+    "Logo POW! en éclair monochrome.png": "1a318bd5fe23e4d4c6a4024e8baf0bf90a9cb2b4a83fd19489eb1a79ec982105"
+  },
+  "kit_crop": [
+    1035,
+    540,
+    1536,
+    1024
+  ],
+  "kit_content_bbox": [
+    43,
+    2,
+    426,
+    453
+  ],
+  "pow_source_size": [
+    1780,
+    762
+  ],
+  "pow_master_height_ratio": 1.3,
+  "pow_miniature_reference": [
+    20,
+    20
+  ],
+  "pow_miniature_occupied_nominal": [
+    20,
+    16
+  ],
+  "pow_miniature_hinting": "5 px word; center body expanded locally for 1 px breathing room; master untouched",
+  "kit_miniature_hinting": "threshold 155 for LCD legibility",
+  "status": "candidat visuel mini et contour, maîtres source acceptés par Flying Zulu",
+  "derived_sha256": {
+    "Zulu-KIT-logo-noir-sur-blanc.png": "c8a479afd36f167c978237c25e267803d7ae01fa9286dc72f33a138f27b87f41",
+    "Zulu-KIT-logo-blanc-sur-noir.png": "03736a95fe3638f7b9b0eec07c0e5e6e8cc9352c5f7ed17f358c7cccd933acf5",
+    "Zulu-POW-logo-contour-noir.png": "0ea98ae5a017c4d231a4f8144e47923bfb832bd3135473e6aefebd7d7e867d5c",
+    "Zulu-POW-logo-contour-blanc.png": "d1ae6d22ab6e6d457aae6ef9e5a0ad68e0beb146a245897a3f54142009451b89",
+    "Zulu-POW-mini-20px-contour-noir.png": "62ab755877eb8fb056befba1083efc9f8cad0add648bff605558a6f1aff9913f",
+    "Zulu-POW-mini-20px-contour-blanc.png": "8653289f37fb12231bd96c81efa8d8840670d27f9235cff61b2facc57cc9a7fb",
+    "Zulu-KIT-mini-20px-blanc-sur-noir.png": "ec7395f11ca23d40f435ab1f5771c286af987b7785cf1769a22e1461b5d0ce27",
+    "Zulu-KIT-mini-20px-noir-sur-blanc.png": "cb26b49ba9ec484f06d9661552169d7cdcf10af20e1cadc8f5d947f86079a470"
+  }
+}

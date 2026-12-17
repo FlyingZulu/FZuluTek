@@ -1,0 +1,6 @@
+PASS 462191 assertions (bounds, state independence, inversion, stable allographs, unsupported characters)
+PASS 462191 assertions (bounds, state independence, inversion, stable allographs, unsupported characters)
+   text	   data	    bss	    dec	    hex	filename
+  74041	    792	 230464	 305297	  4a891	out/test_common
+PASS: 8 exact original RGB565 miniatures; 4 No Input tiles unchanged outside shifted arrow mask; font blob and asset hashes exact.
+PASS: native KIT/POW polarity, geometry and POW height 16 px

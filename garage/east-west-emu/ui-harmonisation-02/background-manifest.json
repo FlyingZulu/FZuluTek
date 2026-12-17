@@ -1,0 +1,10 @@
+{
+  "EAST": {
+    "sha256": "7beb627d430eb9859a2b5f36b75f5dc7f8fa655a0fd0643e5f0df2ae919937d0",
+    "max_rgb": 26
+  },
+  "WEST": {
+    "sha256": "73fcbc13810a9800bb66cda5bf3ad6eba0cc2d76ce67e154ae5f882a1e506fea",
+    "max_rgb": 26
+  }
+}

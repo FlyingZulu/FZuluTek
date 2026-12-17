@@ -1,0 +1,18 @@
+[
+  {
+    "source": "Zulu-LOOP-Audio-DA-SEND-contraste.png",
+    "source_sha256": "dd6a2759f5b865c450410b34a75bee2be936b68dceee3cebb3008db78e3d8b25",
+    "result": "Zulu-LOOP-Audio-numeros-agrandis-candidat.png",
+    "result_sha256": "43be0f551846a5a8f170558b70e01b87bceecdbba87b49349003cd43cc71d93f",
+    "changed_pixels": 30394,
+    "outside_mask": 0
+  },
+  {
+    "source": "Zulu-LOOP-MIDI-DA-SEND-contraste.png",
+    "source_sha256": "ee794ee65d873e64ef30d8848fc520a2915c4c530eb91064e379e8793e4088f0",
+    "result": "Zulu-LOOP-MIDI-numeros-agrandis-candidat.png",
+    "result_sha256": "7afae8f0fbb1c9c4bcf0626ca97fc8f946781a8165ff62d68fd8ac941c279676",
+    "changed_pixels": 30341,
+    "outside_mask": 0
+  }
+]
