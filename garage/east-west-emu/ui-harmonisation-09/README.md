@@ -1,0 +1,3 @@
+# Tools R09 — proposition grand format uniquement
+Sur demande du pilote : redressement du manche de la faucille dans l'axe de la virole (rainures conservées), rapprochement du dessin vers un manche droit ; bec du marteau raccourci de 2,9 unités locales, pointe faucille raccourcie de 5 unités environ pour laisser un espace visible. Manche du marteau R08 inchangé. Versions 600 × 600 inverses exactes, 20 × 20 R05 vérifiées et inchangées.
+Planche et PNG maîtres dans Ressources graphiques/EAST-WEST/03 - Essais et stickers. Candidat en attente de validation; aucun changement d'APK, firmware, geste ou moteur, aucun essai Redmi/FM-1.
