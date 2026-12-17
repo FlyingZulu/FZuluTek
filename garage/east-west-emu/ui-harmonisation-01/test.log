@@ -1,0 +1,5 @@
+PASS 460563 assertions (bounds, state independence, inversion, stable allographs, unsupported characters)
+PASS 460563 assertions (bounds, state independence, inversion, stable allographs, unsupported characters)
+   text	   data	    bss	    dec	    hex	filename
+  61453	    776	 230464	 292693	  47755	out/test_common
+PASS: 8 exact original RGB565 miniatures; 4 No Input icon areas unchanged; font blob and asset hashes exact.
