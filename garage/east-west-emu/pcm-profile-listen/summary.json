@@ -1,0 +1,123 @@
+{
+  "title": "Zulu Garage — écoute NORMAL / ECO / LO-FI",
+  "source": {
+    "duration": 6,
+    "rate": 48000,
+    "bpm": 160,
+    "bars": 4,
+    "sha256_pcm16": "0812063dccebab672a06a88ffb82e164358bd04f68f943935b59fd62b1263c07",
+    "description": "Prise de test originale : caisse claire, grosse caisse, hats et note/accord à partir des cycles w13/w8 de la banque compact v1. Pas de rendu moteur EAST/WEST ni une prise utilisateur.",
+    "bank": {
+      "git_blob": "e170af4ca545ff0639c55be16d73e219a16e66d6",
+      "c_sha256": "fc7479425628e34f85e945c115e7340540717a0c47857cbafc042723d6989fba",
+      "ids": [
+        "w13",
+        "w8"
+      ]
+    }
+  },
+  "profiles": [
+    {
+      "id": "normal",
+      "name": "NORMAL",
+      "sample_rate": 48000,
+      "codec": "pcm16",
+      "payload_bytes": 576000,
+      "container_bytes": 576016,
+      "container_sha256": "044e88b85490eb86d9c13611cc6f8ba17a51134818a794254b043b69483880f1",
+      "pcm16_native_bytes": 576000,
+      "saving_pct": 0.0,
+      "encode_ms_host": 7.911,
+      "decode_median_ms_host": 0.155,
+      "snr_db": null,
+      "tone": null,
+      "same_byte_budget_duration_s": 6.0
+    },
+    {
+      "id": "eco",
+      "name": "ECO",
+      "sample_rate": 32000,
+      "codec": "mu8",
+      "payload_bytes": 192000,
+      "container_bytes": 192016,
+      "container_sha256": "77faa2350fa8413fc312c672f59949dabd66115fa9a867b8fe5aa61b214f2b2a",
+      "pcm16_native_bytes": 384000,
+      "saving_pct": 66.66,
+      "encode_ms_host": 6.225,
+      "decode_median_ms_host": 1.195,
+      "snr_db": 19.23,
+      "tone": {
+        "cutoff": 8000,
+        "blend": 0.19,
+        "drive": 1.25,
+        "ratio": 1.5,
+        "threshold": -16.0,
+        "attack_ms": 12,
+        "release_ms": 115
+      },
+      "same_byte_budget_duration_s": 18.0
+    },
+    {
+      "id": "lofi",
+      "name": "LO-FI",
+      "sample_rate": 16000,
+      "codec": "mu8",
+      "payload_bytes": 96000,
+      "container_bytes": 96016,
+      "container_sha256": "7e26ddeaafd1d4b3b6fe0e4c0e75e5adc42fd5b7eb88bf9cfe096b3926c422e0",
+      "pcm16_native_bytes": 192000,
+      "saving_pct": 83.33,
+      "encode_ms_host": 0.682,
+      "decode_median_ms_host": 0.359,
+      "snr_db": 15.91,
+      "tone": {
+        "cutoff": 4200,
+        "blend": 0.27,
+        "drive": 1.9,
+        "ratio": 2.0,
+        "threshold": -17.0,
+        "attack_ms": 9,
+        "release_ms": 105
+      },
+      "same_byte_budget_duration_s": 36.0
+    }
+  ],
+  "note": "Stockage mesuré dans un format de banc (entête 16 octets), sans index réel, code, buffers FX, RAM de transition ni empreinte moteur. PCM 16 bits natif = buffer décodé intégral théorique. Décodage hôte numpy, pas FM-1. Profil fixe hors paliers automatiques ; amplitudes égalisables par RMS, à confirmer à l'écoute. Lecture WAV 48 kHz, coloration non inscrite dans le stockage.",
+  "variants": {
+    "normal-raw": {
+      "file": "normal-raw.wav",
+      "rms": 0.12661739181045853,
+      "peak": 0.819976806640625,
+      "sha256_wav": "80afb770940dcd45579ad6a51be8586fb229b1a7c441f35915c2a9e2e42b0491",
+      "match_gain": 0.7755789040484626
+    },
+    "eco-raw": {
+      "file": "eco-raw.wav",
+      "rms": 0.1258054321330139,
+      "peak": 0.7396240234375,
+      "sha256_wav": "8fe6184a3519dfaaadff91aefd288724b910b57f915552a818de98efb52e3e1a",
+      "match_gain": 0.7805845606889344
+    },
+    "eco-tone": {
+      "file": "eco-tone.wav",
+      "rms": 0.11116226422678416,
+      "peak": 0.5782470703125,
+      "sha256_wav": "ba89f8f668f5c29ebbc8764feed45616d662cb078df054a898311ea3490c7611",
+      "match_gain": 0.8834092995217062
+    },
+    "lofi-raw": {
+      "file": "lofi-raw.wav",
+      "rms": 0.1249354667627855,
+      "peak": 0.67376708984375,
+      "sha256_wav": "a1c935d4838fd4ba7daaddc7c81eec401f6442ba340e5464856f7dd2fa7d1f53",
+      "match_gain": 0.7860200191214363
+    },
+    "lofi-tone": {
+      "file": "lofi-tone.wav",
+      "rms": 0.09820177797383021,
+      "peak": 0.428131103515625,
+      "sha256_wav": "f9ecd82c4a8e71dc98c2dfeff8a79392df698ecee26b3973105f401435e85ab2",
+      "match_gain": 1.0
+    }
+  }
+}
