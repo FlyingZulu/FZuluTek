@@ -1,0 +1,4 @@
+# Tools R07 — variante grand format uniquement
+R06 est rejetée visuellement (détails décoratifs). Nouvelle demande de Flying Zulu : détails réalistes comme le marteau/tournevis originel, marteau de mécanicien à petite panne en bec, faucille avec un manche distinct.
+R07 : dessin vectoriel de profil noir/blanc : tête avec face de frappe, œil et panne effilée en bec, manche galbé, faucille avec virole, poignée et biseau de lame. Silhouette grand format volontairement redessinée; composition croisée conservée. Miniatures R05 et états No Input intacts, aucun raccord d'interface.
+Les deux images maîtresses et la planche sont sauvegardées dans Ressources graphiques/EAST-WEST/03 - Essais et stickers. Nouvelle proposition visuelle en attente de validation ; aucune intégration firmware, compilation, ou essai Redmi/FM-1.
