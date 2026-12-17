@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Zulu Garage · Comparatif audio</title>
+<style>
+:root{--bg:#181a1b;--panel:#202223;--edge:#424647;--ivory:#f6f1e7;--muted:#a9aaa4;--accent:#eea96a;--eco:#a6caa7;--normal:#e6e2d5;--lofi:#efad68}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ivory);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:970px;margin:0 auto;padding:24px 18px 48px}header{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;border-bottom:1px solid var(--edge);padding-bottom:18px;margin-bottom:20px}.brand{font-size:.77rem;letter-spacing:.13em;color:var(--muted);font-weight:750;margin:0 0 7px}h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.04;margin:0;font-weight:800;letter-spacing:-.04em}p{margin:.5em 0}.meta{color:var(--muted);font-size:.89rem}.tag{border:1px solid #6e6c63;border-radius:4px;padding:8px 11px;text-align:right;font-size:.75rem;line-height:1.25;color:var(--ivory);white-space:nowrap;letter-spacing:.05em}
+.profiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}.profile{font:inherit;position:relative;text-align:left;background:var(--panel);color:var(--ivory);border:1px solid var(--edge);border-radius:8px;padding:16px;cursor:pointer;min-height:145px;transition:border-color .15s,background .15s}.profile:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:3px}.profile[data-id="normal"]{--tone:var(--normal)}.profile[data-id="eco"]{--tone:var(--eco)}.profile[data-id="lofi"]{--tone:var(--lofi)}.profile[aria-pressed=true]{border:2px solid var(--tone);padding:15px;background:#282c2d}.profile .mode{font-size:1.04rem;letter-spacing:.045em;font-weight:850;color:var(--tone);display:block}.profile .format{font-size:.82rem;color:#c2c3bd;margin:5px 0;display:block}.profile .quant{display:flex;align-items:baseline;gap:5px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.12;margin-top:12px}.profile .quant strong{font-size:clamp(1.3rem,4vw,2.25rem);letter-spacing:-.06em}.profile .quant small{font-size:.8rem;color:var(--muted);font-weight:600}.track{display:block;height:6px;border-radius:3px;background:#444846;overflow:hidden;margin:12px 0 5px}.track span{height:100%;display:block;background:var(--tone)}.saving{display:block;font-size:.84rem;color:var(--tone);font-weight:650}.player{border:1px solid var(--edge);background:#111314;border-radius:10px;overflow:hidden}.player-top{display:flex;align-items:center;justify-content:space-between;padding:15px 16px 3px;gap:10px}.active{font-weight:800;letter-spacing:.05em}.time{font-variant-numeric:tabular-nums;color:#c4c6bf;font-size:.84rem}.wave{height:104px;width:100%;position:relative;padding:4px 14px;cursor:pointer}.wave canvas{width:100%;height:100%;display:block}.indicators{display:flex;justify-content:space-between;color:#979a98;font-size:.7rem;padding:0 16px 12px}.transport{border-top:1px solid #333637;display:flex;align-items:center;gap:15px;padding:13px 15px;flex-wrap:wrap}.play{min-width:132px;background:var(--ivory);color:#141615;font:inherit;font-weight:850;border:0;border-radius:5px;padding:11px 15px;text-align:left;cursor:pointer}.play:disabled{opacity:.5;cursor:progress}.smallbutton{background:#242829;color:var(--ivory);border:1px solid var(--edge);font:inherit;padding:10px 12px;border-radius:5px;cursor:pointer}.volume{display:flex;align-items:center;gap:8px;font-size:.83rem;margin-left:auto}.volume input{width:95px;accent-color:var(--ivory)}.options{display:flex;gap:12px;flex-wrap:wrap;margin:13px 0 20px}.toggle{display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--edge);padding:10px 12px;border-radius:5px;cursor:pointer;font-size:.9rem}.toggle input{height:17px;width:17px;accent-color:var(--eco)}.toggle small{color:var(--muted);font-size:.78rem}
+.stats-panel{border:1px solid var(--edge);background:var(--panel);border-radius:8px;padding:16px;margin-top:15px}.stat-head{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:11px}.stat-head h2{font-size:1.02rem;margin:0}.stat-head small{color:var(--muted);font-size:.77rem}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.89rem}td,th{padding:9px 5px;border-bottom:1px solid #3c4242;white-space:nowrap;text-align:right}td:first-child,th:first-child{text-align:left;padding-left:0}th{font-size:.79rem;color:var(--muted);font-weight:600}tbody tr:last-child td{border-bottom:0}.info{font-size:.82rem;color:#acafa8;line-height:1.5;margin-top:12px}.info strong{color:var(--ivory)}.status{font-size:.83rem;color:var(--muted);min-height:1.4em;margin-top:10px}.error{color:#ffb9ab}.disabled{opacity:.5;pointer-events:none}.keyboard{color:var(--muted);font-size:.78rem;margin:15px 0 0}
+@media(max-width:550px){main{padding:17px 11px 30px}.tag{display:none}.profiles{gap:5px}.profile{min-height:150px;padding:11px 8px}.profile[aria-pressed=true]{padding:10px 7px}.profile .format{font-size:.75rem;line-height:1.2;min-height:34px}.profile .mode{font-size:1rem}.profile .quant{gap:3px}.profile .quant strong{font-size:1.75rem}.profile .quant small{font-size:.7rem}.saving{display:block;font-size:.74rem}.transport{gap:9px;padding:11px}.play{min-width:112px}.volume{margin-left:0}.volume input{width:76px}.options{gap:8px}.toggle{padding:9px;font-size:.86rem}.stats-panel{padding:12px}table{font-size:.78rem}th{font-size:.74rem}.wave{height:90px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><div class="brand">ZULU GARAGE · EAST / WEST</div><h1>Trois profils, une seule prise.</h1><p class="meta">160 BPM · 4 mesures · 6 secondes · mono</p></div>
+<div class="tag">BANC HÔTE<br>PROFILS CANDIDATS</div>
+</header>
+<section class="profiles" aria-label="Sélection du profil audio">
+<button class="profile" data-id="normal" aria-pressed="true"><span class="mode">NORMAL</span><span class="format">48 kHz · PCM 16 bits</span><span class="quant"><strong>576</strong><small>Ko</small></span><span class="track"><span style="width:100%"></span></span><span class="saving">Référence</span></button>
+<button class="profile" data-id="eco" aria-pressed="false"><span class="mode">ECO</span><span class="format">32 kHz · 8 bits compandé</span><span class="quant"><strong>192</strong><small>Ko</small></span><span class="track"><span style="width:33.333%"></span></span><span class="saving">−66,7 %</span></button>
+<button class="profile" data-id="lofi" aria-pressed="false"><span class="mode">LO-FI</span><span class="format">16 kHz · 8 bits compandé</span><span class="quant"><strong>96</strong><small>Ko</small></span><span class="track"><span style="width:16.667%"></span></span><span class="saving">−83,3 %</span></button>
+</section>
+<section class="player" aria-label="Lecture comparative">
+<div class="player-top"><span id="active" class="active">NORMAL</span><span class="time" id="time">0.00 / 6.00 s</span></div>
+<div class="wave" id="seek" aria-hidden="true"><canvas id="wave"></canvas></div>
+<div class="indicators"><span>0 s</span><span>3 s</span><span>6 s</span></div>
+<div class="transport">
+<button id="play" class="play" disabled>Lecture</button>
+<button id="restart" class="smallbutton" aria-label="Revenir au début">Rejouer</button>
+<label class="volume">Volume <input type="range" min="0" max="1" step=".01" value=".72" id="volume" aria-label="Volume"></label>
+</div>
+</section>
+<div class="options">
+<label class="toggle"><input id="tone" type="checkbox" checked> Couleur ECO / LO-FI</label>
+<label class="toggle"><input id="match" type="checkbox" checked> Niveau égalisé <small>(RMS)</small></label>
+</div>
+<p class="status" id="status" role="status" aria-live="polite">Chargement du banc…</p>
+<section class="stats-panel">
+<div class="stat-head"><h2>Occupation audio</h2><small>Ko décimaux</small></div>
+<div class="table-wrap">
+<table aria-label="Taille et durée comparative">
+<thead><tr><th>Profil</th><th>Stockage</th><th>RAM PCM16*</th><th>Durée**</th></tr></thead>
+<tbody id="stats">
+<tr><td>NORMAL</td><td>576 Ko</td><td>576 Ko</td><td>6 s</td></tr>
+<tr><td>ECO</td><td>192 Ko</td><td>384 Ko</td><td>18 s</td></tr>
+<tr><td>LO-FI</td><td>96 Ko</td><td>192 Ko</td><td>36 s</td></tr>
+</tbody></table>
+</div>
+<p class="info">* Taille d'un buffer intégralement décompressé au taux natif. ** Durée théorique dans les mêmes 576 Ko de données stockées, pas une autonomie mesurée sur le FM-1. Ni les buffers FX, ni la mémoire du moteur, ni les paliers automatiques ne sont inclus.</p>
+<p class="info"><strong>Écoute :</strong> même prise test originale pour tous les profils. Les WAV sont rendus à 48 kHz pour le comparatif. Désactive la couleur pour isoler la compression de stockage ; le traitement Tone / Drive / Comp est uniquement en lecture. Référence hôte, pas un rendu du moteur EAST/WEST.</p>
+</section>
+<p class="keyboard">Raccourcis : Espace lecture/pause · 1 NORMAL · 2 ECO · 3 LO-FI</p>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const profiles=[...document.querySelectorAll(".profile")];
+const colors={normal:"#eee9db",eco:"#a6caa7",lofi:"#efad68"};
+let data, ctx, master, sources={}, gains={}, current="normal", playing=false, loading=null;
+let start=0,offset=0, raf=0;
+const duration=6, allKeys=["normal-raw","eco-raw","eco-tone","lofi-raw","lofi-tone"];
+const variant=()=>current==="normal"?"normal-raw":current+($("tone").checked?"-tone":"-raw");
+function fmt(n){return n.toLocaleString("fr-FR",{maximumFractionDigits:2});}
+function updateLabels(){
+ profiles.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.id===current)));
+ $("active").textContent=({normal:"NORMAL",eco:"ECO",lofi:"LO-FI"})[current]+(current!=="normal"&&$("tone").checked?" · COLORÉ":"");
+ $("active").style.color=colors[current];
+}
+function status(s,error=false){$("status").textContent=s;$("status").classList.toggle("error",error);}
+function position(){return playing&&ctx?((Math.max(0,ctx.currentTime-start)+offset)%duration+duration)%duration:offset;}
+function graph(){
+ const cv=$("wave"),bb=cv.getBoundingClientRect(),dpr=Math.max(1,window.devicePixelRatio||1);
+ const w=Math.round(bb.width*dpr),h=Math.round(bb.height*dpr);if(!w||!h)return;
+ if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
+ const g=cv.getContext("2d");g.clearRect(0,0,w,h);
+ g.strokeStyle="#2e3332";g.lineWidth=dpr;
+ for(let i=0;i<=4;i++){const x=i*w/4;g.beginPath();g.moveTo(x,0);g.lineTo(x,h);g.stroke()}
+ const peak=data?.variants?.[variant()]?.peaks||[];
+ const color=colors[current];g.fillStyle=color;
+ if(peak.length)for(let i=0;i<peak.length;i++){const bw=w/peak.length;const level=Math.max(2*dpr,peak[i]*h*.92);g.globalAlpha=.72;g.fillRect(i*bw,(h-level)/2,Math.max(dpr,bw-1.3*dpr),level)}
+ const pos=position();g.globalAlpha=1;g.fillStyle="#fff";g.fillRect(pos/duration*w,0,1.8*dpr,h);
+ $("time").textContent=pos.toFixed(2)+" / 6.00 s";
+}
+function loop(){graph();raf=requestAnimationFrame(loop)}
+function route(){
+ if(!ctx||!master)return;
+ const key=variant(),now=ctx.currentTime;
+ for(const k of allKeys){const gain=gains[k]?.gain;if(!gain)continue;
+ const wanted=k===key?($("match").checked?data.variants[k].match_gain:1):0;
+ gain.cancelScheduledValues(now);gain.setValueAtTime(gain.value,now);gain.linearRampToValueAtTime(wanted,now+.025)}
+}
+function switchProfile(id){current=id;updateLabels();route();graph();}
+profiles.forEach(b=>b.addEventListener("click",()=>switchProfile(b.dataset.id)));
+$("tone").addEventListener("change",()=>{updateLabels();route();graph()});
+$("match").addEventListener("change",route);
+$("volume").addEventListener("input",()=>{if(master)master.gain.setTargetAtTime(Number($("volume").value),ctx.currentTime,.015)});
+let buffers={};
+async function initAudio(){
+ if(loading)return loading;
+ loading=(async()=>{
+   const Context=window.AudioContext||window.webkitAudioContext;if(!Context)throw Error("Web Audio indisponible sur ce navigateur");
+   ctx=new Context();await ctx.resume();
+   master=ctx.createGain();master.gain.value=Number($("volume").value);master.connect(ctx.destination);
+   status("Chargement des cinq rendus audio…");
+   const loaded=await Promise.all(allKeys.map(async k=>{
+     const response=await fetch(data.variants[k].file);if(!response.ok)throw Error("Fichier audio introuvable");
+     const ab=await response.arrayBuffer();const buf=await ctx.decodeAudioData(ab);
+     if(Math.abs(buf.duration-6)>.005)throw Error("Durée audio inattendue");return [k,buf]}));
+   buffers=Object.fromEntries(loaded);status("Change de profil pendant la lecture, au même instant de la boucle.");
+ })().catch(e=>{loading=null;ctx=null;throw e});
+ return loading;
+}
+function stopSources(){
+ for(const s of Object.values(sources)){try{s.stop()}catch(_){}s.disconnect()}
+ for(const g of Object.values(gains))g.disconnect();
+ sources={};gains={};
+}
+function begin(){
+ stopSources();
+ start=ctx.currentTime+.035;
+ for(const k of allKeys){
+   const s=ctx.createBufferSource(),g=ctx.createGain();
+   s.buffer=buffers[k];s.loop=true;s.loopEnd=duration;g.gain.value=0;
+   s.connect(g).connect(master);sources[k]=s;gains[k]=g;
+   s.start(start,Math.min(offset,duration-.001));
+ }
+ playing=true;route();$("play").textContent="Pause";$("play").setAttribute("aria-label","Pause");
+}
+function pause(){
+ offset=position();playing=false;stopSources();$("play").textContent="Lecture";$("play").setAttribute("aria-label","Lecture");graph();
+}
+async function togglePlay(){
+ if(playing){pause();return}
+ $("play").disabled=true;
+ try{await initAudio();await ctx.resume();begin()}catch(e){status("Lecture impossible : "+e.message,true)}
+ finally{$("play").disabled=false}
+}
+$("play").addEventListener("click",togglePlay);
+$("restart").addEventListener("click",()=>{offset=0;if(playing)begin();else graph()});
+$("seek").addEventListener("pointerdown",e=>{const b=$("seek").getBoundingClientRect();offset=Math.min(5.999,Math.max(0,(e.clientX-b.left-14)/(b.width-28)*6));if(playing)begin();else graph()});
+document.addEventListener("keydown",e=>{
+ if(["INPUT","BUTTON"].includes(e.target.tagName)||e.repeat)return;
+ if(e.code==="Space"){e.preventDefault();if(!$("play").disabled)togglePlay()}
+ if(["1","2","3"].includes(e.key))switchProfile(["normal","eco","lofi"][Number(e.key)-1]);
+});
+window.addEventListener("pagehide",()=>{if(playing)pause()});
+fetch("results.json").then(r=>{if(!r.ok)throw Error("résultats indisponibles");return r.json()}).then(x=>{
+ data=x;
+ document.querySelectorAll(".profile").forEach((b,i)=>{
+   const p=data.profiles[i];b.querySelector(".quant strong").textContent=fmt(p.payload_bytes/1000);
+   b.querySelector(".track span").style.width=p.payload_bytes/data.profiles[0].payload_bytes*100+"%";
+   b.querySelector(".saving").textContent=p.id==="normal"?"Référence":"−"+fmt(Math.round(p.saving_pct*10)/10)+" %";
+ });
+ $("stats").innerHTML=data.profiles.map(p=>"<tr><td>"+p.name+"</td><td>"+fmt(p.payload_bytes/1000)+" Ko</td><td>"+fmt(p.pcm16_native_bytes/1000)+" Ko</td><td>"+fmt(p.same_byte_budget_duration_s)+" s</td></tr>").join("");
+ $("play").disabled=false;status("Prêt. Lance la boucle puis passe d'un profil à l'autre.");updateLabels();loop();
+}).catch(e=>status(e.message,true));
+</script>
+</body></html>
