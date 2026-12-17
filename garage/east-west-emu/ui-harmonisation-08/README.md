@@ -1,0 +1,3 @@
+# Tools R08 — proposition grand format uniquement
+Sur demande de Flying Zulu : marteau de mécanicien R07 légèrement grossi (échelle locale X +5,5 %, Y +2,5 %), manche prolongé de 6,5 unités locales, deux rainures de préhension sur le manche de la faucille, comme l'ancien tournevis. Silhouette de la faucille intacte hors rainures et découpe de superposition naturelle ; cadrage adapté pour éviter le rognage. Miniatures R05 et états No Input non modifiés. PNG maîtres en inversion exacte, aperçu contrôlé visuellement, empreintes des tuiles R05 vérifiées.
+Bibliothèque : Ressources graphiques/EAST-WEST/03 - Essais et stickers. Nouvelle proposition en attente de validation; aucun firmware, APK, moteur, geste ou module modifié, aucun essai Redmi/FM-1.
