@@ -1,0 +1,71 @@
+{
+  "provenance": {
+    "c_sha256": "fc7479425628e34f85e945c115e7340540717a0c47857cbafc042723d6989fba",
+    "h_sha256": "1d9907148f1f0e7eed3edb892a6ea78d69d35c130ee0d806cca96e0635c840fa"
+  },
+  "host": "Python 3.12/audioop; host wall time, not FM-1",
+  "caveat": "grain comparison uses PCM16 decoded from the v1 companded source, not master files; no listening validation",
+  "groups": {
+    "cycle": {
+      "frames": 14848,
+      "pcm16_bytes": 29696,
+      "v1_or_raw_bytes": 29696,
+      "lossless_bytes": 26827,
+      "adpcm_bytes": 7656,
+      "assets": 58,
+      "illustrative_index_bytes": 522,
+      "snr_median_db": 33.80159727686728,
+      "snr_min_db": 12.59016394244277,
+      "adpcm_decode_median_us_host": 1.873,
+      "adpcm_decode_max_median_us_host": 2.6135,
+      "lossless_decode_median_us_host": 28.82375,
+      "worst_snr_id": "tac"
+    },
+    "grain": {
+      "frames": 92800,
+      "pcm16_bytes": 185600,
+      "v1_or_raw_bytes": 92800,
+      "lossless_bytes": 78611,
+      "adpcm_bytes": 48024,
+      "assets": 58,
+      "illustrative_index_bytes": 522,
+      "snr_median_db": 16.29491144251012,
+      "snr_min_db": 7.216327714394623,
+      "adpcm_decode_median_us_host": 12.163250000000001,
+      "adpcm_decode_max_median_us_host": 13.16,
+      "lossless_decode_median_us_host": 6.56225,
+      "worst_snr_id": "tac"
+    },
+    "user_24000": {
+      "frames": 144000,
+      "pcm16_bytes": 288000,
+      "v1_or_raw_bytes": 288000,
+      "lossless_bytes": 143761,
+      "adpcm_bytes": 74272,
+      "assets": 10,
+      "illustrative_index_bytes": 90,
+      "snr_median_db": 25.347683901948898,
+      "snr_min_db": 7.043289874499186,
+      "adpcm_decode_median_us_host": 75.89675,
+      "adpcm_decode_max_median_us_host": 325.0795,
+      "lossless_decode_median_us_host": 1040.755,
+      "worst_snr_id": "U04"
+    },
+    "user_48000": {
+      "frames": 288000,
+      "pcm16_bytes": 576000,
+      "v1_or_raw_bytes": 576000,
+      "lossless_bytes": 216794,
+      "adpcm_bytes": 148516,
+      "assets": 10,
+      "illustrative_index_bytes": 90,
+      "snr_median_db": 33.209035767162206,
+      "snr_min_db": 9.856904636325176,
+      "adpcm_decode_median_us_host": 171.30575,
+      "adpcm_decode_max_median_us_host": 675.192,
+      "lossless_decode_median_us_host": 1827.12475,
+      "worst_snr_id": "U08"
+    }
+  },
+  "assertions": "PASS: 58 IDs incl. w0-w19, original readers, lossless bit exact, ADPCM length+determinism+edge cases"
+}
