@@ -1,0 +1,88 @@
+{
+  "source": "FlyingZulu/FZuluTek at 7d53e2da42758ad689639126f26d897480fdf1cc; review13 Zulu-Hand-v06-candidate.json",
+  "font_letter_variants": 129,
+  "v06_letter_variants": 94,
+  "additions_by_letter": {
+    "A": 3,
+    "B": 1,
+    "D": 2,
+    "G": 1,
+    "J": 1,
+    "M": 5,
+    "N": 5,
+    "O": 1,
+    "Q": 1,
+    "R": 2,
+    "S": 1,
+    "T": 4,
+    "V": 4,
+    "W": 2,
+    "Y": 1,
+    "Z": 1
+  },
+  "r09_sources": {
+    "effets": "1796145072109-01(2).webp",
+    "carnet": "IMG_20261113_100835.webp",
+    "graffiti": "IMG_20261009_015824.webp"
+  },
+  "r09_new_by_letter": {
+    "A": 2,
+    "M": 2,
+    "N": 2,
+    "T": 2,
+    "R": 2,
+    "D": 1,
+    "W": 1,
+    "S": 1
+  },
+  "r09_retired_candidates": {
+    "A": [
+      5
+    ],
+    "T": [
+      6
+    ]
+  },
+  "font_total_variants": 132,
+  "font_native_sizes": [
+    9,
+    12,
+    16
+  ],
+  "font_weights": [
+    "positive",
+    "negative heavier"
+  ],
+  "font_coverage_bytes": 63266,
+  "source_sha256": {
+    "Zulu-Cassette-pleine-blanc-sur-noir.png": "4cbcf9f3dc15e55f0b0ce85d7b2be75b0fd4a458e37e9a2cac9e594a4c51d605",
+    "Zulu-Cassette-pleine-noir-sur-blanc.png": "40b0456bb6fc390e3d78462bb5cb394f7e9fb156085510f12ff65c3b71655efb",
+    "Zulu-Hand-A-anarchie-proposition.svg": "87e998c77ba720415c7d83a0ae68ef987147d46d7e1129d4fd9eded50a763db5",
+    "Zulu-Hand-v06-candidate.json": "161ac50e77ec7f3e50d5ed97f15ff31331bdc8ebc831ecc13aafea58f0b9149a",
+    "Zulu-Hand-v07-ajouts-candidat.json": "d1030b9adf01caa7f6993c190c65981718cdcfd0f5f314155cb39cf55c82aca0",
+    "Zulu-Hand-v08-A-ajouts-candidat.json": "1895175ea90f3348a3a4b2482ab36efd46e6b59ffe4eb4ad8e1c78792cff066b",
+    "Zulu-Hand-v09-photos-candidat.json": "df886c14d78756bc8ce601e249df2d90d968eba55a6a0b27033870796c87ac2d",
+    "Zulu-KIT-mini-20px-blanc-sur-noir.png": "3469378b5d4a52dc600c3ca303e186613247b3dafe20f1a84f323aab0d1d20cb",
+    "Zulu-KIT-mini-20px-noir-sur-blanc.png": "5f3020ffd47eab1ea061e7a354c632c184a454e83899c3060595f1ecab1999e6",
+    "Zulu-LFO-mini-20px-blanc-sur-noir.png": "5db14ac4693d0c3638ed5db5c921f3d773274722b3a27329c8d5295b252ce1b6",
+    "Zulu-LFO-mini-20px-noir-sur-blanc.png": "416242225ad98ed95c05c9adb3ede23280f6eb38cfbe07dcc91daa79c47404df",
+    "Zulu-Labos-mini-20px-blanc-sur-noir.png": "b2ac354d8a78bcecbe791a5e736dc16ddd9b9dcbac4cdaedb079eebb8a3559df",
+    "Zulu-Labos-mini-20px-noir-sur-blanc.png": "dbfc4db290c084df549b8c3648a5c3984525c0e8ad1390cca3e7fbec3ecfd615",
+    "Zulu-No-Input-fleche-orange-32x24.png": "1d16cd7db437ce89016f86389f8810193e196daa03cc6defd9cba160b694fd9b",
+    "Zulu-POW-mini-20px-contour-blanc.png": "8653289f37fb12231bd96c81efa8d8840670d27f9235cff61b2facc57cc9a7fb",
+    "Zulu-POW-mini-20px-contour-noir.png": "62ab755877eb8fb056befba1083efc9f8cad0add648bff605558a6f1aff9913f",
+    "Zulu-Pedalboard-mini-20px-blanc-sur-noir.png": "31b6c13529d72b907c38c1ca24441789d223b441c2954c34195c13ffd3e53a48",
+    "Zulu-Pedalboard-mini-20px-noir-sur-blanc.png": "adf08c9ec159fe8119a9c639fbd1d8c5d5fa6aa270b0fb20ccf7fa8dda0cc0a3",
+    "Zulu-Tools-marteau-faucille-candidat.svg": "d7c200353d7957b0dd111d2adb9fc90351adc8bd1ca7f82446e4fa6289c5947b",
+    "Zulu-Tools-mini-20px-blanc-sur-noir.png": "d6192f8ecd7992c795967ef411de626e6c93f308a6301be949386a12eec2bac2",
+    "Zulu-Tools-mini-20px-noir-sur-blanc.png": "7f9a3715d223377f35c54b73305a32c6c8305d20f54194c1c5761c6d1e672bb8"
+  },
+  "asset_header_sha256": "8ea01efc51ee462eaeb510549d8497620dace301ee2990eb1c6173aa2141a55e",
+  "no_input_on_white_rgb": [
+    198,
+    83,
+    0
+  ],
+  "kit_hint": "9x9 pan rim, handle and highlight; native 20 px; large master unchanged",
+  "status": "native candidate on host; screens and hardware not validated"
+}

@@ -1,0 +1,8 @@
+PASS 8001531 assertions (bounds, state independence, inversion, stable allographs, unsupported characters)
+PASS 8001531 assertions (bounds, state independence, inversion, stable allographs, unsupported characters)
+   text	   data	    bss	    dec	    hex	filename
+  85000	    800	 230464	 316264	  4d368	out/test_common
+PASS: 8 exact reference RGB565 miniatures (6 R03 + 2 Tools R04); 4 No Input tiles unchanged outside shifted arrow mask; font blob and asset hashes exact.
+PASS: native KIT/POW polarity, geometry and POW height 16 px
+PASS: only 4 Tools tiles modified vs R03; all other existing assets byte-identical; exact inverse master
+PASS: 119 retained previous glyphs pixel-identical in 6 size/polarity combinations; 2 unapproved candidates retired from active set; 13 new photo-inspired forms.
