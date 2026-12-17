@@ -1,0 +1,1 @@
+PASS direct mu8 == decoded native int16 for every frame and 2x96000 granular frames/profile; deterministic, finite, non-silent renders; grain state 72 B, WEST voice 576 B, params 104 B, shared LUT 512 B
