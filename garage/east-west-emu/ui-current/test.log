@@ -1,0 +1,7 @@
+PASS: original atlas R05 unchanged except 20 R11 Tools rows; VU shares surface API and RGB565 converter.
+PASS 8001531 assertions (bounds, state independence, inversion, stable allographs, unsupported characters)
+PASS 8001531 assertions (bounds, state independence, inversion, stable allographs, unsupported characters)
+   text	   data	    bss	    dec	    hex	filename
+  85000	    800	 230464	 316264	  4d368	out/test_common
+PASS 13023981 assertions; state 1926 bytes; host draw 12.91 us/call (20000 iterations)
+PASS 13023981 assertions; state 1926 bytes; host draw 24.69 us/call (20000 iterations)

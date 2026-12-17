@@ -1,0 +1,6 @@
+name = "EAST-UI-REVIEW"
+id_prefix = "FM-1_11"
+usb_manufacturer = "Zulu Garage"
+usb_product = "east UI REVIEW"
+ble = false
+words = "words.tsv"
