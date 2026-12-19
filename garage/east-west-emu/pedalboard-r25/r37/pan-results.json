@@ -1,0 +1,25 @@
+{
+  "P1": {
+    "ms": 3.9909297052154193,
+    "frames": 176,
+    "affected": 1232,
+    "actual_modified_values": 784,
+    "max_modulation_step": 0.0007406869574952386,
+    "outside_windows_exact": true
+  },
+  "P2": {
+    "ms": 8.004535147392291,
+    "frames": 353,
+    "affected": 2471,
+    "actual_modified_values": 1492,
+    "max_modulation_step": 0.00035596031597220305,
+    "outside_windows_exact": true
+  },
+  "ratio": 2.080813293673666,
+  "sha256": "12853c3366e20436772107ec9e66c200696c8b8b27bcc84e7b11facf9a59578f",
+  "slots": {
+    "P1": 0,
+    "P2": 9
+  },
+  "reference_P1_PCM_exact": true
+}

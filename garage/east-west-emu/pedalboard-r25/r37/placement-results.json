@@ -1,0 +1,561 @@
+{
+  "rate": 48000,
+  "source_frames": 288000,
+  "voice_frames": 168000,
+  "carrier_gain": 1.0,
+  "modulator_gain": 1.0,
+  "raw_input_peaks": [
+    0.4866136312484741,
+    0.4223373234272003
+  ],
+  "global_listening_gain": 3.0,
+  "raw_pcm_peak": 4857,
+  "baseline_dual_mono_exact": true,
+  "effects": 27,
+  "results": [
+    {
+      "effect": "multi",
+      "placement": "C",
+      "peak": 1241,
+      "rms_pcm": 434.5102120012064,
+      "delta_rms_pcm": 495.35379576838096,
+      "partition_exact": true
+    },
+    {
+      "effect": "multi",
+      "placement": "M",
+      "peak": 2540,
+      "rms_pcm": 927.4485960437761,
+      "delta_rms_pcm": 183.50316803415527,
+      "partition_exact": true
+    },
+    {
+      "effect": "phaser4",
+      "placement": "C",
+      "peak": 2335,
+      "rms_pcm": 731.7195889588247,
+      "delta_rms_pcm": 628.4390863457045,
+      "partition_exact": true
+    },
+    {
+      "effect": "phaser4",
+      "placement": "M",
+      "peak": 2558,
+      "rms_pcm": 934.9234621461954,
+      "delta_rms_pcm": 184.81792885805467,
+      "partition_exact": true
+    },
+    {
+      "effect": "phaser6",
+      "placement": "C",
+      "peak": 1902,
+      "rms_pcm": 530.2636724708397,
+      "delta_rms_pcm": 725.0821244763375,
+      "partition_exact": true
+    },
+    {
+      "effect": "phaser6",
+      "placement": "M",
+      "peak": 2559,
+      "rms_pcm": 931.0286970108591,
+      "delta_rms_pcm": 176.37807697866103,
+      "partition_exact": true
+    },
+    {
+      "effect": "ring24",
+      "placement": "C",
+      "peak": 2416,
+      "rms_pcm": 541.2335583805404,
+      "delta_rms_pcm": 675.1223066331688,
+      "partition_exact": true
+    },
+    {
+      "effect": "ring24",
+      "placement": "M",
+      "peak": 2542,
+      "rms_pcm": 925.9531554925803,
+      "delta_rms_pcm": 247.6135587847475,
+      "partition_exact": true
+    },
+    {
+      "effect": "ring180",
+      "placement": "C",
+      "peak": 2406,
+      "rms_pcm": 534.4903373970697,
+      "delta_rms_pcm": 667.5498162323062,
+      "partition_exact": true
+    },
+    {
+      "effect": "ring180",
+      "placement": "M",
+      "peak": 2543,
+      "rms_pcm": 929.2506502185229,
+      "delta_rms_pcm": 288.76004990241097,
+      "partition_exact": true
+    },
+    {
+      "effect": "ring880",
+      "placement": "C",
+      "peak": 1882,
+      "rms_pcm": 459.07385969769405,
+      "delta_rms_pcm": 608.9847244472713,
+      "partition_exact": true
+    },
+    {
+      "effect": "ring880",
+      "placement": "M",
+      "peak": 2556,
+      "rms_pcm": 927.2700651226799,
+      "delta_rms_pcm": 199.2770158239888,
+      "partition_exact": true
+    },
+    {
+      "effect": "od",
+      "placement": "C",
+      "peak": 3122,
+      "rms_pcm": 1276.6304816316083,
+      "delta_rms_pcm": 375.0870053591376,
+      "partition_exact": true
+    },
+    {
+      "effect": "od",
+      "placement": "M",
+      "peak": 2553,
+      "rms_pcm": 902.9589034839584,
+      "delta_rms_pcm": 574.4718275397887,
+      "partition_exact": true
+    },
+    {
+      "effect": "rat",
+      "placement": "C",
+      "peak": 4198,
+      "rms_pcm": 1823.1932233084506,
+      "delta_rms_pcm": 980.728085798408,
+      "partition_exact": true
+    },
+    {
+      "effect": "rat",
+      "placement": "M",
+      "peak": 2584,
+      "rms_pcm": 888.8264524380288,
+      "delta_rms_pcm": 881.0137839849208,
+      "partition_exact": true
+    },
+    {
+      "effect": "fuzz",
+      "placement": "C",
+      "peak": 4228,
+      "rms_pcm": 1887.1154103583344,
+      "delta_rms_pcm": 1036.3369011611683,
+      "partition_exact": true
+    },
+    {
+      "effect": "fuzz",
+      "placement": "M",
+      "peak": 2578,
+      "rms_pcm": 976.113650645349,
+      "delta_rms_pcm": 1812.3166124581176,
+      "partition_exact": true
+    },
+    {
+      "effect": "mojo",
+      "placement": "C",
+      "peak": 4857,
+      "rms_pcm": 1926.047228457807,
+      "delta_rms_pcm": 1031.626013674183,
+      "partition_exact": true
+    },
+    {
+      "effect": "mojo",
+      "placement": "M",
+      "peak": 2577,
+      "rms_pcm": 905.0085558198568,
+      "delta_rms_pcm": 383.9420460437201,
+      "partition_exact": true
+    },
+    {
+      "effect": "chorus",
+      "placement": "C",
+      "peak": 2506,
+      "rms_pcm": 620.8438903616632,
+      "delta_rms_pcm": 640.3806648546182,
+      "partition_exact": true
+    },
+    {
+      "effect": "chorus",
+      "placement": "M",
+      "peak": 2541,
+      "rms_pcm": 928.9888102557303,
+      "delta_rms_pcm": 208.27965870234823,
+      "partition_exact": true
+    },
+    {
+      "effect": "flanger",
+      "placement": "C",
+      "peak": 2891,
+      "rms_pcm": 683.2922923571163,
+      "delta_rms_pcm": 452.21621695597804,
+      "partition_exact": true
+    },
+    {
+      "effect": "flanger",
+      "placement": "M",
+      "peak": 2548,
+      "rms_pcm": 930.2061994541727,
+      "delta_rms_pcm": 140.65963434873223,
+      "partition_exact": true
+    },
+    {
+      "effect": "trem",
+      "placement": "C",
+      "peak": 2530,
+      "rms_pcm": 772.0343083027001,
+      "delta_rms_pcm": 185.85111514327807,
+      "partition_exact": true
+    },
+    {
+      "effect": "trem",
+      "placement": "M",
+      "peak": 2547,
+      "rms_pcm": 926.7890139545812,
+      "delta_rms_pcm": 88.75986256400441,
+      "partition_exact": true
+    },
+    {
+      "effect": "bbd",
+      "placement": "C",
+      "peak": 1095,
+      "rms_pcm": 232.7289959194313,
+      "delta_rms_pcm": 871.9950814013204,
+      "partition_exact": true
+    },
+    {
+      "effect": "bbd",
+      "placement": "M",
+      "peak": 2540,
+      "rms_pcm": 927.6462488053402,
+      "delta_rms_pcm": 224.31665023227447,
+      "partition_exact": true
+    },
+    {
+      "effect": "tempo",
+      "placement": "C",
+      "peak": 1764,
+      "rms_pcm": 960.1809381569705,
+      "delta_rms_pcm": 701.7712576852199,
+      "partition_exact": true
+    },
+    {
+      "effect": "tempo",
+      "placement": "M",
+      "peak": 2540,
+      "rms_pcm": 931.7027468980549,
+      "delta_rms_pcm": 192.1502305984763,
+      "partition_exact": true
+    },
+    {
+      "effect": "ping",
+      "placement": "C",
+      "peak": 1121,
+      "rms_pcm": 419.38882428424796,
+      "delta_rms_pcm": 749.9460018934378,
+      "partition_exact": true
+    },
+    {
+      "effect": "ping",
+      "placement": "M",
+      "peak": 2540,
+      "rms_pcm": 925.800438274323,
+      "delta_rms_pcm": 267.09238681074737,
+      "partition_exact": true
+    },
+    {
+      "effect": "echo",
+      "placement": "C",
+      "peak": 2770,
+      "rms_pcm": 1516.4616175080068,
+      "delta_rms_pcm": 769.7474521060849,
+      "partition_exact": true
+    },
+    {
+      "effect": "echo",
+      "placement": "M",
+      "peak": 2547,
+      "rms_pcm": 938.530743544068,
+      "delta_rms_pcm": 134.01911937161375,
+      "partition_exact": true
+    },
+    {
+      "effect": "freeverb",
+      "placement": "C",
+      "peak": 2547,
+      "rms_pcm": 929.4408748757938,
+      "delta_rms_pcm": 16.748488471245057,
+      "partition_exact": true
+    },
+    {
+      "effect": "freeverb",
+      "placement": "M",
+      "peak": 2547,
+      "rms_pcm": 927.1331159528435,
+      "delta_rms_pcm": 22.814644811110753,
+      "partition_exact": true
+    },
+    {
+      "effect": "plate",
+      "placement": "C",
+      "peak": 1478,
+      "rms_pcm": 572.3101782781032,
+      "delta_rms_pcm": 407.82513008904056,
+      "partition_exact": true
+    },
+    {
+      "effect": "plate",
+      "placement": "M",
+      "peak": 2540,
+      "rms_pcm": 929.2373934121873,
+      "delta_rms_pcm": 196.63308014760216,
+      "partition_exact": true
+    },
+    {
+      "effect": "black",
+      "placement": "C",
+      "peak": 1446,
+      "rms_pcm": 633.8261952082312,
+      "delta_rms_pcm": 426.60437078471085,
+      "partition_exact": true
+    },
+    {
+      "effect": "black",
+      "placement": "M",
+      "peak": 2540,
+      "rms_pcm": 933.8818736146834,
+      "delta_rms_pcm": 184.2582622929411,
+      "partition_exact": true
+    },
+    {
+      "effect": "gate",
+      "placement": "C",
+      "peak": 1544,
+      "rms_pcm": 493.9038657544025,
+      "delta_rms_pcm": 534.6077497634531,
+      "partition_exact": true
+    },
+    {
+      "effect": "gate",
+      "placement": "M",
+      "peak": 2540,
+      "rms_pcm": 929.2148193966289,
+      "delta_rms_pcm": 199.87289643462586,
+      "partition_exact": true
+    },
+    {
+      "effect": "espace",
+      "placement": "C",
+      "peak": 1836,
+      "rms_pcm": 714.411945459674,
+      "delta_rms_pcm": 798.8052225042097,
+      "partition_exact": true
+    },
+    {
+      "effect": "espace",
+      "placement": "M",
+      "peak": 2540,
+      "rms_pcm": 922.8889125709705,
+      "delta_rms_pcm": 103.89750346466693,
+      "partition_exact": true
+    },
+    {
+      "effect": "crush",
+      "placement": "C",
+      "peak": 4525,
+      "rms_pcm": 1636.0697944311544,
+      "delta_rms_pcm": 893.4779256373324,
+      "partition_exact": true
+    },
+    {
+      "effect": "crush",
+      "placement": "M",
+      "peak": 2574,
+      "rms_pcm": 927.4789541380698,
+      "delta_rms_pcm": 289.35001179778953,
+      "partition_exact": true
+    },
+    {
+      "effect": "deci",
+      "placement": "C",
+      "peak": 2556,
+      "rms_pcm": 911.5852865501735,
+      "delta_rms_pcm": 134.40876492731311,
+      "partition_exact": true
+    },
+    {
+      "effect": "deci",
+      "placement": "M",
+      "peak": 2548,
+      "rms_pcm": 927.9340804179952,
+      "delta_rms_pcm": 15.620015014321178,
+      "partition_exact": true
+    },
+    {
+      "effect": "feed",
+      "placement": "C",
+      "peak": 1100,
+      "rms_pcm": 338.1000921817877,
+      "delta_rms_pcm": 898.9944837183109,
+      "partition_exact": true
+    },
+    {
+      "effect": "feed",
+      "placement": "M",
+      "peak": 2549,
+      "rms_pcm": 923.9177577132377,
+      "delta_rms_pcm": 304.00056749242145,
+      "partition_exact": true
+    },
+    {
+      "effect": "matiere",
+      "placement": "C",
+      "peak": 3297,
+      "rms_pcm": 1108.1469755079336,
+      "delta_rms_pcm": 375.5863014135684,
+      "partition_exact": true
+    },
+    {
+      "effect": "matiere",
+      "placement": "M",
+      "peak": 2554,
+      "rms_pcm": 925.8906995718077,
+      "delta_rms_pcm": 87.37283582713903,
+      "partition_exact": true
+    },
+    {
+      "effect": "pulse",
+      "placement": "C",
+      "peak": 1408,
+      "rms_pcm": 451.0681658046608,
+      "delta_rms_pcm": 537.2933701666158,
+      "partition_exact": true
+    },
+    {
+      "effect": "pulse",
+      "placement": "M",
+      "peak": 2538,
+      "rms_pcm": 925.7865348840514,
+      "delta_rms_pcm": 203.35396652728699,
+      "partition_exact": true
+    }
+  ],
+  "files": [
+    {
+      "file": "Zulu-R37-01-Multibande-Phaser.wav",
+      "seconds": 28,
+      "sha256": "52d56ba1905e4fd368c422519fc2cdaa7c5d62bf0699ea185c419f33f9e67636",
+      "slots": {
+        "dry": 0,
+        "multi-C": 4,
+        "multi-M": 8,
+        "phaser4-C": 12,
+        "phaser4-M": 16,
+        "phaser6-C": 20,
+        "phaser6-M": 24
+      }
+    },
+    {
+      "file": "Zulu-R37-02-RingMod.wav",
+      "seconds": 28,
+      "sha256": "e3744610084c3365f6bbbe8f0d670269772aca7c887556d65daabf4555c24368",
+      "slots": {
+        "dry": 0,
+        "ring24-C": 4,
+        "ring24-M": 8,
+        "ring180-C": 12,
+        "ring180-M": 16,
+        "ring880-C": 20,
+        "ring880-M": 24
+      }
+    },
+    {
+      "file": "Zulu-R37-03-Saturations.wav",
+      "seconds": 36,
+      "sha256": "7f6705a6f2e0b373bdd76f5e36c6f080070e978a36632562e38236cfb285ecee",
+      "slots": {
+        "dry": 0,
+        "od-C": 4,
+        "od-M": 8,
+        "rat-C": 12,
+        "rat-M": 16,
+        "fuzz-C": 20,
+        "fuzz-M": 24,
+        "mojo-C": 28,
+        "mojo-M": 32
+      }
+    },
+    {
+      "file": "Zulu-R37-04-Modulations.wav",
+      "seconds": 28,
+      "sha256": "1d3f3170e08d05f12e4ad5b3c405bef55b3b92077078047fa1ceb41885fd36a9",
+      "slots": {
+        "dry": 0,
+        "chorus-C": 4,
+        "chorus-M": 8,
+        "flanger-C": 12,
+        "flanger-M": 16,
+        "trem-C": 20,
+        "trem-M": 24
+      }
+    },
+    {
+      "file": "Zulu-R37-05-Delais.wav",
+      "seconds": 36,
+      "sha256": "1f53c3abb7434a41141d7f38225f273704bcfc7592c31da083c30a76d2e8a28f",
+      "slots": {
+        "dry": 0,
+        "bbd-C": 4,
+        "bbd-M": 8,
+        "tempo-C": 12,
+        "tempo-M": 16,
+        "ping-C": 20,
+        "ping-M": 24,
+        "echo-C": 28,
+        "echo-M": 32
+      }
+    },
+    {
+      "file": "Zulu-R37-06-Reverbes.wav",
+      "seconds": 44,
+      "sha256": "79228044ebff9e47fab7d3d06e7067cb834c9fa8b0ff9862ad56060ee063b202",
+      "slots": {
+        "dry": 0,
+        "freeverb-C": 4,
+        "freeverb-M": 8,
+        "plate-C": 12,
+        "plate-M": 16,
+        "black-C": 20,
+        "black-M": 24,
+        "gate-C": 28,
+        "gate-M": 32,
+        "espace-C": 36,
+        "espace-M": 40
+      }
+    },
+    {
+      "file": "Zulu-R37-07-LoFi-Textures.wav",
+      "seconds": 44,
+      "sha256": "67c1a8cb25d2b3bb6ba601c34e980a80fd0497b2f03ac0023fba0c731ce0d1cc",
+      "slots": {
+        "dry": 0,
+        "crush-C": 4,
+        "crush-M": 8,
+        "deci-C": 12,
+        "deci-M": 16,
+        "feed-C": 20,
+        "feed-M": 24,
+        "matiere-C": 28,
+        "matiere-M": 32,
+        "pulse-C": 36,
+        "pulse-M": 40
+      }
+    }
+  ]
+}
