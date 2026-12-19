@@ -1,0 +1,74 @@
+{
+  "rate": 44100,
+  "nominal_lfo_hz": 0.9189586839976281,
+  "shape": "saw rising (K4=60)",
+  "mix": 0.6,
+  "depth": 0.6,
+  "transition_frames": 176,
+  "transition_ms": 3.9909297052154193,
+  "wraps": [
+    {
+      "sample": 47990,
+      "time_s": 1.0882086167800453,
+      "dry_at_wrap": 0.0,
+      "gain_jump": 0.37946679670008054,
+      "modulation_step_before": 0.0,
+      "modulation_peak_after_4ms": 0.0
+    },
+    {
+      "sample": 95979,
+      "time_s": 2.176394557823129,
+      "dry_at_wrap": 0.0,
+      "gain_jump": 0.37946620482374027,
+      "modulation_step_before": 0.0,
+      "modulation_peak_after_4ms": 1.3526826160072142e-07
+    },
+    {
+      "sample": 143968,
+      "time_s": 3.2645804988662133,
+      "dry_at_wrap": 0.01843501254916191,
+      "gain_jump": 0.3794656129506311,
+      "modulation_step_before": 0.0069954533367203005,
+      "modulation_peak_after_4ms": 0.00016003383126134209
+    },
+    {
+      "sample": 191957,
+      "time_s": 4.352766439909297,
+      "dry_at_wrap": 0.07236344367265701,
+      "gain_jump": 0.37946502108075286,
+      "modulation_step_before": 0.027459395678720664,
+      "modulation_peak_after_4ms": 0.0007406869574952386
+    },
+    {
+      "sample": 239946,
+      "time_s": 5.440952380952381,
+      "dry_at_wrap": 0.0,
+      "gain_jump": 0.37946442921410606,
+      "modulation_step_before": 0.0,
+      "modulation_peak_after_4ms": 0.0
+    },
+    {
+      "sample": 287935,
+      "time_s": 6.529138321995465,
+      "dry_at_wrap": 0.0,
+      "gain_jump": 0.3794650093218428,
+      "modulation_step_before": 0.0,
+      "modulation_peak_after_4ms": 0.0
+    },
+    {
+      "sample": 335924,
+      "time_s": 7.617324263038549,
+      "dry_at_wrap": 0.0,
+      "gain_jump": 0.3794656011916566,
+      "modulation_step_before": 0.0,
+      "modulation_peak_after_4ms": 0.0
+    }
+  ],
+  "bit_exact_reference": true,
+  "unchanged_outside_windows": true,
+  "affected_frames": 1232,
+  "actually_changed_values": 784,
+  "peak_modulation_before": 0.027459395678720664,
+  "peak_modulation_after": 0.0007406869574952386,
+  "float_donor_max_error": 0.061527132987976074
+}

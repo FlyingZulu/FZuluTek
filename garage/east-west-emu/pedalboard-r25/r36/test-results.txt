@@ -1,0 +1,2 @@
+PASS 32 extreme cases, 44.1/48k, partition 1/37/256 identical, MIX0 identity, invalid init atomic; max peak 0.61623043; sidebands 300/400/500 Hz 0.1999997 1.3139497e-07 0.19999971; host state phaser=104 ring=32 bytes
+PASS 32 extreme cases, 44.1/48k, partition 1/37/256 identical, MIX0 identity, invalid init atomic; max peak 0.61623043; sidebands 300/400/500 Hz 0.1999997 1.3139497e-07 0.19999971; host state phaser=104 ring=32 bytes

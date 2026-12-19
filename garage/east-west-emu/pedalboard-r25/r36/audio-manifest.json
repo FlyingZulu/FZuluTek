@@ -1,0 +1,24 @@
+{
+  "gain": 1.5465411072188258,
+  "shared_raw_peak": 0.41023632884025574,
+  "files": [
+    {
+      "file": "Zulu-R36-AutoPan-P1.wav",
+      "seconds": 27,
+      "peak_pcm16": 20789,
+      "sha256": "a633fa476fdd8ec06f0dabc6b6578c5390fc1db501738b1e64e3ae4f450c1bee"
+    },
+    {
+      "file": "Zulu-R36-Phaser-P1-P2.wav",
+      "seconds": 27,
+      "peak_pcm16": 20686,
+      "sha256": "a1363096d4f24194cbc1d1218400de9f2020df49d018032d9f48936b40374c01"
+    },
+    {
+      "file": "Zulu-R36-RingMod-R1-R2-R3.wav",
+      "seconds": 36,
+      "peak_pcm16": 19257,
+      "sha256": "4cf3f0321c177132db96ff83c5491e0772cc70e6eab713991b34e0d7d3a090f5"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+name = "r36diagnostic"
+id_prefix = "FM-1_990036"
+usb_manufacturer = "Garage Zulu"
+usb_product = "R36 DIAGNOSTIC NOT FOR FLASH"
+ble = false
+usb_audio_in = true
+usb_audio_out = true
+companion = false
+ram_layout = "packed"
+o2 = ["dsp/modfx.c"]
+tagline = "Isolated modulation DSP test, not EAST or WEST"

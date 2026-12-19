@@ -1,0 +1,4 @@
+type,blocks,max_us,max_vs_256frames_pct,pool_B,state_B,platform_xruns
+phaser4,8,175.583,3.025,0,104,0
+phaser6,8,220.083,3.791,0,104,0
+ring,8,40.542,0.698,0,32,0
