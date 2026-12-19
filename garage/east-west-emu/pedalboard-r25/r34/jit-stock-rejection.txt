@@ -1,0 +1,22 @@
+In file included from device/unity.c:501:
+device/main_fm1.c:1285:14: warning: unused variable 'supply_t' [-Wunused-variable]
+    uint32_t supply_t = 0;                          /* (the supply's: plat_battery_charging) */
+             ^
+1 warning generated.
+warning: /workspace/scratch/89c5949401fb/r34-source/jit1/fm1-base/r34diagnostic/fm1.toml has no author, licence, description, tags, install, repo, screenshot: firmware.json goes without them, and a release build refuses (docs/FIRMWARE-JSON.md)
+font T: ter-u12n.bdf 12px h 12, digit adv 6, 3840 B
+font XS: ter-u12n.bdf 12px h 12, digit adv 6, 5700 B
+font S: ter-u16n.bdf 16px h 16, digit adv 8, 9120 B
+font B: ter-u16b.bdf 16px h 16, digit adv 8, 9120 B
+font M: ter-u24b.bdf 24px h 24, digit adv 12, 12288 B
+font L: ter-u32b.bdf 32px h 32, digit adv 16, 20480 B
+font set terminus: 61810 B (approx)
+words: 1 own + 51 common -> /workspace/scratch/89c5949401fb/r34-source/jit1/fm1-base/r34diagnostic/web/words/b932160baf.json (1019 B)
+loader: image 15012 B at 0x1c0a800, bss end 0x1c15bb0
+loader: ota.bin 12903 B
+  ok    .ram_text: 1580 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    image 110928 B; SRAM 388220 B of 475136: RAM code 5100 B, .data+.bss 28868 B, pool 354244 B; free 86916 B (8192 kept spare)
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+  FAIL  soft-double routines linked: ['__adddf3', '__cmpdf2', '__divdf3', '__eqdf2', '__extendsfdf2', '__gedf2'] (a double in the code)
+build: checks failed

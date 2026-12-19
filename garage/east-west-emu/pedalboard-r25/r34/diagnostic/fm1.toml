@@ -1,0 +1,11 @@
+name = "r34diagnostic"
+id_prefix = "FM-1_990034"
+usb_manufacturer = "Garage Zulu"
+usb_product = "R34 DIAGNOSTIC NOT FOR FLASH"
+ble = false
+usb_audio_in = true
+usb_audio_out = true
+companion = false
+ram_layout = "packed"
+o2 = ["dsp/pb24.c"]
+tagline = "Isolated DSP test, not EAST or WEST"

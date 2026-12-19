@@ -1,0 +1,8 @@
+old renderer exact: 342 layouts
+profile 0: controls/SNAP/macro/KIT, DSP trace, bypass, labels PASS; pool 181244 bytes
+profile 1: controls/SNAP/macro/KIT, DSP trace, bypass, labels PASS; pool 125936 bytes
+PASS 354460 assertions (host only)
+ECHO TIME step witness: first jump 0.717862 -> 0.000000; steady/partition exact
+FREEVERB PRE profile 0: steady/partition exact, retarget settles
+FREEVERB PRE profile 1: steady/partition exact, retarget settles
+PASS 64-sample transition candidate, no native or subjective audio validation.

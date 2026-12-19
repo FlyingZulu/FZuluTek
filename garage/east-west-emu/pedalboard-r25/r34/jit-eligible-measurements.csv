@@ -1,0 +1,10 @@
+# completed callbacks=96, platform_xruns=0, done=1; 256 wet frames within 256-frame callback, 44100 @ 240 MHz model
+type,blocks,max_ticks24,avg_ticks24,pool_B,state_B,ready,platform_xruns,max_us,max_vs_measured_frame_deadline_pct
+rat,8,4476,4454.250,0,496,1,0,186.500,3.213
+fuzz,8,4511,4478.875,0,496,1,0,187.958,3.238
+tempo,8,5273,5248.125,132320,496,1,0,219.708,3.785
+plate,8,15568,15556.125,71576,496,1,0,648.667,11.174
+black,8,15463,15415.250,131656,496,1,0,644.292,11.099
+retour,8,12091,12076.750,220144,496,1,0,503.792,8.679
+espace,8,13831,13814.500,88920,496,1,0,576.292,9.928
+pulse,8,18940,18920.250,0,496,1,0,789.167,13.595

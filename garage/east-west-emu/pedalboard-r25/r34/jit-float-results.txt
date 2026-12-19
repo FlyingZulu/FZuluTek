@@ -1,0 +1,8 @@
+steady: Some(4.624045680140465)x real time; 612608 real audio frames
+starved: 51 audio halves the firmware did not refill in time
+icache: 6748 decodes for 3171300000 instructions
+loop skip: 81.5% of cycles (150940 probes, 145573 found a loop)
+audio: 1225216 samples -> out.raw
+panel at 14013 ms -> panel.ppm
+14013 ms emulated at 240 MHz in 3.12 s wall: 4.49x real time, 1016.1 M instructions/s, 6% of cycles skipped as idle
+{"emulatedMs":14013,"wallSeconds":3.121194075,"realtime":4.489627899860729,"audioFrames":612608,"steadyRealtime":4.624045680140465,"starvedHalves":51}

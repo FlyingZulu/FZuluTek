@@ -1,0 +1,2 @@
+PASS 52 independent/in-place/partitioned cases at 44.1/48 kHz; 212992 stereo frames compared
+PASS 52 independent/in-place/partitioned cases at 44.1/48 kHz; 212992 stereo frames compared

@@ -1,0 +1,1 @@
+PASS admission memory only: exact, shortage, reserve, alignment, unknown, overflow. No mutation.
