@@ -1,0 +1,47 @@
+{
+  "gain_common": 1.5465411072188258,
+  "peak_raw_max": 0.5762866139411926,
+  "rate": 44100,
+  "pcm": "PCM16 stéréo",
+  "slot_s": 9,
+  "silence_s": 1,
+  "fade_end_ms": 25,
+  "files": [
+    {
+      "file": "Zulu-R35-01-Saturations-AB.wav",
+      "seconds": 81,
+      "peak_pcm16": 22874,
+      "sha256": "cf4f40c931f7bce0a8e3503dfcab13723025718af627e678f213daf0f926f381"
+    },
+    {
+      "file": "Zulu-R35-02-Modulations-AB.wav",
+      "seconds": 81,
+      "peak_pcm16": 20797,
+      "sha256": "457b7b7f0eb71288763e53c3ec2adc6a9f4aee304021139e712b1af37dca59c5"
+    },
+    {
+      "file": "Zulu-R35-03-Delais-AB.wav",
+      "seconds": 81,
+      "peak_pcm16": 21432,
+      "sha256": "11fc00c2865a90991cab2550e2d939a36d66512c1e4890fa8a9e16ef66d3788a"
+    },
+    {
+      "file": "Zulu-R35-04-Reverbes-AB.wav",
+      "seconds": 99,
+      "peak_pcm16": 19268,
+      "sha256": "7575f54d7538eda0216be261c96a5b78b0722c0f7a8096ed8ce94af805945db6"
+    },
+    {
+      "file": "Zulu-R35-05-LoFi-AB.wav",
+      "seconds": 45,
+      "peak_pcm16": 29204,
+      "sha256": "f4549a8e2839bcb00f595184b5187d0aca667760659e7174dde045a71c1528e4"
+    },
+    {
+      "file": "Zulu-R35-06-Textures-AB.wav",
+      "seconds": 81,
+      "peak_pcm16": 22653,
+      "sha256": "2bf87b1270c2141ce515daf10a76f209545c9991391c78727a02782b7746bee6"
+    }
+  ]
+}

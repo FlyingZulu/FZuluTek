@@ -1,0 +1,43 @@
+{
+  "rate": 44100,
+  "frames": 352800,
+  "input_gain": 1.2872543050928498,
+  "peak": 0.3799999952316284,
+  "channels": "duplicated mono",
+  "resampler": "scipy.signal.resample_poly 147/160",
+  "clip_fade_ms": 12,
+  "clips": [
+    {
+      "desc": "FM percussive, correction choisie",
+      "master": "fmP.raw",
+      "sha256": "4879a29c738a4cd5f5f5b7416d68f36e143ea0e502f68df0752fecf92985fc39",
+      "source_start_s": 6.0,
+      "source_duration_s": 1.2,
+      "fixture_start_s": 0.0
+    },
+    {
+      "desc": "Fold N2 perc",
+      "master": "gateFold.raw",
+      "sha256": "d64b306f4d9762dfa1d6b6c1e78d0ba319d5655fcfa15ba6fdc4ba3613374648",
+      "source_start_s": 16.0,
+      "source_duration_s": 1.2,
+      "fixture_start_s": 1.35
+    },
+    {
+      "desc": "Modal F N2 tenue",
+      "master": "gateModal.raw",
+      "sha256": "ab64f6deb18182cdd6c3843fc98b8f6c85a1793f7d49387274f553da0c9ecaef",
+      "source_start_s": 36.0,
+      "source_duration_s": 1.2,
+      "fixture_start_s": 2.7
+    },
+    {
+      "desc": "FM profonde originale, sans correction",
+      "master": "fmT.raw",
+      "sha256": "5c949103b4e590aab471e5113522df69a1516cf7f7f946bdc78d7dfc6f9c5523",
+      "source_start_s": 12.0,
+      "source_duration_s": 1.2,
+      "fixture_start_s": 4.05
+    }
+  ]
+}

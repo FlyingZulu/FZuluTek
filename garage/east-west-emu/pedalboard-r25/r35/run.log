@@ -1,0 +1,16 @@
+./catalog.cjs: OK
+./echo.js: OK
+./r30/LICENSE-GPL-3.txt: OK
+./r30/catalog.cjs: OK
+./r30/freeverb.js: OK
+./r30/r29/fm1/fallback-r26.js: OK
+./r30/r29/fm1/pedals-r26-shimmer.js: OK
+./r30/r29/fm1/shimmer-options.js: OK
+./r30/r29/profiles.cjs: OK
+./r30/r29/reference/LICENSE-airwindows.txt: OK
+./r30/r29/reference/fallback-r26.js: OK
+./r30/r29/reference/pedals-r26-shimmer.js: OK
+./r30/r29/reference/pedals-v62.js: OK
+./r30/r29/reference/shimmer-options.js: OK
+PASS 46 donor renders, NORMAL and FM1
+PASS 46 C renders, block 256 vs 37 bit-identical
