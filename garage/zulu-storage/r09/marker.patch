@@ -1,0 +1,13 @@
+--- a/app.c
++++ b/app.c
+@@ -144,6 +144,10 @@
+         to_pcm(capture_pcm+4*i,s);to_pcm(capture_pcm+4*i+2,s);
+         lr[2*i]=lr[2*i+1]=s*(int32_t)master_q12/16;
+     }
++    #ifndef PLAT_HOST
++    /* diagnostic only: distinguish identical DMA half payloads */
++    lr[0] += (int32_t)(b%127u)*4096;
++#endif
+     if(!za_load(&storage.recorder.failed)&&zb_record_push(&storage.recorder,capture_pcm,n)!=ZB_OK)
+         za_store(&push_fail,za_load(&push_fail)+1);
+     za_store(&blocks,b+1);
