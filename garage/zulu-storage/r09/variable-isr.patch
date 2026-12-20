@@ -1,0 +1,61 @@
+--- a/app.c
++++ b/app.c
+@@ -24,18 +24,18 @@
+ static const char *names[]={"S0.WAV","S1.WAV","S2.WAV","S3.WAV"};
+ static int32_t signed_pcm(const uint8_t *p){unsigned v=p[0]|((unsigned)p[1]<<8);return v>=32768?(int32_t)v-65536:(int32_t)v;}
+ static void to_pcm(uint8_t *p,int32_t x){uint16_t v=(uint16_t)x;p[0]=(uint8_t)v;p[1]=(uint8_t)(v>>8);}
+-static int32_t fixture_word(unsigned t,unsigned f){return (int32_t)((t+1)*1000u)+(int32_t)(f%256u)-128;}
++static int32_t fixture_word(unsigned t,unsigned f){f%=35072u;return (int32_t)((t+1)*1000u)+(int32_t)((f*17u+(f>>8)*29u+t*73u)%511u)-255;}
+ #ifndef PLAT_HOST
+ /* Memory-only diagnostic backend: native JIT does NOT emulate a USB disk.
+  * Prime and refill the real R07 rings using a periodic fixture; retire
+  * captured bytes to staging. No FatFs timing or hardware inference. */
+-static uint8_t test_source[4][512];
++static volatile uint32_t r09_drained, r09_hash=2166136261u,r09_whole_peak,r09_feed_peak,r09_whole_over;
+ static void mem_service(void){
+     for(unsigned t=0;t<tracks;t++){
+         zb_ring *r=&storage.reader[t].ring;
+         uint32_t put=za_relaxed(&r->put),room=ZB_RING-zb_available(r);
+         if(room>=ZB_PAGE){
+-            for(unsigned i=0;i<ZB_PAGE;i+=512)memcpy(r->bytes+((put+i)&(ZB_RING-1)),test_source[t],512);
++            for(unsigned i=0;i<ZB_PAGE;i+=2)to_pcm(r->bytes+((put+i)&(ZB_RING-1)),fixture_word(t,(put+i)/2));
+             za_store(&r->put,put+ZB_PAGE);
+         }
+     }
+@@ -43,6 +43,7 @@
+     if(n>=ZB_PAGE){
+         uint32_t get=za_relaxed(&r->get);
+         memcpy(storage.staging,r->bytes+(get&(ZB_RING-1)),ZB_PAGE);
++        uint32_t h=r09_hash; for(unsigned i=0;i<ZB_PAGE;i++)h=(h^storage.staging[i])*16777619u; r09_hash=h; r09_drained+=ZB_PAGE;
+         za_store(&r->get,get+ZB_PAGE);
+     }
+ }
+@@ -50,7 +51,6 @@
+     for(unsigned t=0;t<tracks;t++){
+         zb_reader *r=&storage.reader[t];r->opened=1;r->channels=1;r->rate=44100;
+         zs_init(&voice[t],r);
+-        for(unsigned i=0;i<256;i++)to_pcm(test_source[t]+2*i,fixture_word(t,i));
+     }
+     storage.recorder.opened=1;storage.recorder.channels=2;storage.recorder.rate=44100;
+     for(unsigned j=0;j<4;j++)mem_service();
+@@ -124,7 +124,9 @@
+ }
+ void app_render(int32_t *lr,uint32_t n,uint32_t master_q12){
+     #ifndef PLAT_HOST
+-    if(za_load(&running))mem_service(); /* native memory fixture only, outside measured callback region */
++    uint32_t whole_start=plat_ticks24();
++    if(za_load(&running))mem_service();
++    uint32_t feed=plat_ticks24()-whole_start;if(feed>r09_feed_peak)r09_feed_peak=feed;
+ #endif
+     uint32_t start=plat_ticks24();unsigned i,t;memset(lr,0,n*2*sizeof(*lr));
+     if(!za_load(&running)||n>APP_BLOCK)return;
+@@ -160,6 +162,9 @@
+     if(z>r08_peak)r08_peak=z;
+     if(z>139319u)r08_over++; /* 24MHz ticks, 256/44100 s */
+     r08_count++;
++#ifndef PLAT_HOST
++    uint32_t whole=plat_ticks24()-whole_start;if(whole>r09_whole_peak)r09_whole_peak=whole; if(whole>139319u)r09_whole_over++;
++#endif
+ 
+ }
+ void app_panic(void){za_store(&running,0);za_store(&panic_req,1);}
