@@ -1,0 +1,166 @@
+
+native0 native essai 1
+{"blocks": 1348, "empty_blocks": 45, "push_fail": 1, "r08_badfx": 0, "r08_count": 1348, "r08_fxbytes": 3200, "r08_fxpeak": 2, "r08_over": 0, "r08_peak": 5876, "wrong": 252}
+steady: Some(20.051066149168612)x real time; 352512 real audio frames
+starved: 1293 audio halves the firmware did not refill in time
+icache: 3252 decodes for 152000000 instructions
+loop skip: 0.0% of cycles (458 probes, 0 found a loop)
+8004 ms emulated at 240 MHz in 0.59 s wall: 13.54x real time, 257.1 M instructions/s, 92% of cycles skipped as idle
+{
+ "flash": 95272,
+ "ram": 22352,
+ "pool": 95316,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+
+native0 native essai 2
+{"blocks": 1348, "empty_blocks": 0, "push_fail": 0, "r08_badfx": 0, "r08_count": 1348, "r08_fxbytes": 3200, "r08_fxpeak": 2, "r08_over": 0, "r08_peak": 3661, "wrong": 0}
+steady: Some(7.38349956549529)x real time; 352768 real audio frames
+starved: 1343 audio halves the firmware did not refill in time
+icache: 3110 decodes for 1769000000 instructions
+loop skip: 81.4% of cycles (83380 probes, 83250 found a loop)
+8008 ms emulated at 240 MHz in 1.23 s wall: 6.53x real time, 1443.6 M instructions/s, 8% of cycles skipped as idle
+{
+ "flash": 95320,
+ "ram": 24400,
+ "pool": 95316,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+
+native3 native essai 1
+{"blocks": 1346, "empty_blocks": 55, "push_fail": 1, "r08_badfx": 0, "r08_count": 1346, "r08_fxbytes": 3200, "r08_fxpeak": 35511, "r08_over": 0, "r08_peak": 41291, "wrong": 252}
+steady: Some(5.826998779669726)x real time; 352256 real audio frames
+starved: 1280 audio halves the firmware did not refill in time
+icache: 4886 decodes for 615100000 instructions
+loop skip: 0.0% of cycles (457 probes, 0 found a loop)
+8001 ms emulated at 240 MHz in 1.57 s wall: 5.10x real time, 392.1 M instructions/s, 68% of cycles skipped as idle
+{
+ "flash": 95272,
+ "ram": 22352,
+ "pool": 95316,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+
+native3 native essai 2
+{"blocks": 1347, "empty_blocks": 0, "push_fail": 0, "r08_badfx": 0, "r08_count": 1347, "r08_fxbytes": 3200, "r08_fxpeak": 35464, "r08_over": 0, "r08_peak": 39082, "wrong": 0}
+steady: Some(4.41022815629457)x real time; 352512 real audio frames
+starved: 1342 audio halves the firmware did not refill in time
+icache: 4742 decodes for 1790900000 instructions
+loop skip: 60.1% of cycles (61494 probes, 61361 found a loop)
+8002 ms emulated at 240 MHz in 1.96 s wall: 4.09x real time, 914.9 M instructions/s, 7% of cycles skipped as idle
+{
+ "flash": 95320,
+ "ram": 24400,
+ "pool": 95316,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+
+host0/profile.log
+simultaneous4 tracks=4 geom=4ka timing=1 rc=0
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok w_published == 1
+  ok w_empty == 34 (>0)
+  ok w_published == 1
+  ok w_push_fail == 0
+exit=0
+capture exact frames=2653440 master bytes=10613760 originals=4 intact loss final absent
+fixture errors=0
+
+host0/simultaneous4-run.log
+  ok w_stage == 0
+  ok w_rejects == 1
+  ok w_tracks == 4
+  ok w_stage == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_blocks == 10350 (>200)
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok r08_count == 10350 (>200)
+  ok r08_peak == 2810 (>0)
+  ok r08_fxpeak == 294 (>0)
+  ok r08_ownerpeak == 382 (>0)
+  ok r08_badfx == 0
+  ok r08_badowner == 0
+  ok r08_fxbytes == 3328 (>0)
+  ok r08_ownerbytes == 3236 (>0)
+  ok r08_over == 0 (>-1)
+  ok w_stage == 3
+  ok w_rejects == 2
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_stage == 4
+  ok w_empty == 34 (>0)
+  ok w_stage == 4
+  ok w_rejects == 3
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_push_fail == 0
+host: 63563 ms simulated, 0 blits, render 0.0% of real time (host CPU)
+exit=0
+
+host0/simultaneous4-verify.log
+capture exact frames=2653440 master bytes=10613760 originals=4 intact loss final absent
+fixture errors=0
+
+host3/profile.log
+simultaneous4 tracks=4 geom=4ka timing=1 rc=0
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok w_published == 1
+  ok w_empty == 34 (>0)
+  ok w_published == 1
+  ok w_push_fail == 0
+exit=0
+capture exact frames=2653440 master bytes=10613760 originals=4 intact loss final absent
+fixture errors=0
+
+host3/simultaneous4-run.log
+  ok w_stage == 0
+  ok w_rejects == 1
+  ok w_tracks == 4
+  ok w_stage == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_blocks == 10350 (>200)
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok r08_count == 10350 (>200)
+  ok r08_peak == 69208 (>0)
+  ok r08_fxpeak == 29221 (>0)
+  ok r08_ownerpeak == 68375 (>0)
+  ok r08_badfx == 0
+  ok r08_badowner == 0
+  ok r08_fxbytes == 3328 (>0)
+  ok r08_ownerbytes == 3236 (>0)
+  ok r08_over == 0 (>-1)
+  ok w_stage == 3
+  ok w_rejects == 2
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_stage == 4
+  ok w_empty == 34 (>0)
+  ok w_stage == 4
+  ok w_rejects == 3
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_push_fail == 0
+host: 63563 ms simulated, 0 blits, render 2.3% of real time (host CPU)
+exit=0
+
+host3/simultaneous4-verify.log
+capture exact frames=2653440 master bytes=10613760 originals=4 intact loss final absent
+fixture errors=0
