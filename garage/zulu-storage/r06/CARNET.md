@@ -1,0 +1,2 @@
+# ZS-R06-20261220 — intervention Garage
+Ouverture 2026-12-20T13:31:18.542Z UTC, ChatGPT, accord pilote « Go » après R05. Base 2b977d849124e2a1e1b99be25118e45bcbef65fb. Règles Registre/Atelier, passations, journal, Santé, Vigie et journal Bribri relus. Aucune autre branche R06 détectée, aucun changement de moteur ni de budget produit imposé. Exécuteur shell toujours 502. Périmètre : noyau candidat planification quantum et banc de modèle JS, contrats de limites par BLOK; pas de compilation C/SDK, pas d'admission/flash. R04 reste témoin réel, R05 modèle précédent intact.
