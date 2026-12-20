@@ -1,0 +1,2 @@
+# ZS-R12-20261220
+Ouverture 2026-12-20T21:35:17.599Z UTC — ChatGPT. Accord pilote « Occupe toi des priorités ». Parent R11 bcc6b86fdaf41f1eeb17a363b23e9fae8b9a61b3; R10 référence. Règles, passation, Vigie, santé, journal et R11 relus. WEST R30 D2 approuvé et EAST Ring POST candidat distinct : ne pas modifier leur son ou propriétaire. MK2 jamais compilée, R05 référence. Privilégier réserve 24/48 et marge, télémétrie/alerte sans action automatique, récupération REC et dossier de raccord. Pas de flash, fusion, APK ni intégration produit.
