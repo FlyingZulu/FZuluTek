@@ -1,0 +1,467 @@
+{
+  "negative_tests": 18,
+  "dry_exact": true,
+  "reference_wav_slots": 18,
+  "partition_exact": true,
+  "results": [
+    {
+      "effect": "ring24",
+      "placement": "C",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_west": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      }
+    },
+    {
+      "effect": "ring24",
+      "placement": "M",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_west": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      }
+    },
+    {
+      "effect": "ring180",
+      "placement": "C",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_west": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      }
+    },
+    {
+      "effect": "ring180",
+      "placement": "M",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_west": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      }
+    },
+    {
+      "effect": "ring880",
+      "placement": "C",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_west": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      }
+    },
+    {
+      "effect": "ring880",
+      "placement": "M",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_west": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      }
+    },
+    {
+      "effect": "multi",
+      "placement": "C",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 0.00244140625,
+        "rms_pcm16": 0.0005489039374082652,
+        "exact": false,
+        "pass_threshold": true
+      },
+      "candidate_west": {
+        "max_pcm16": 1.0,
+        "rms_pcm16": 0.0152362350055011,
+        "exact": false,
+        "pass_threshold": true
+      }
+    },
+    {
+      "effect": "multi",
+      "placement": "M",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 0.00048828125,
+        "rms_pcm16": 0.00016509675364119472,
+        "exact": false,
+        "pass_threshold": true
+      },
+      "candidate_west": {
+        "max_pcm16": 1.0,
+        "rms_pcm16": 0.004225771273642583,
+        "exact": false,
+        "pass_threshold": true
+      }
+    },
+    {
+      "effect": "crush",
+      "placement": "C",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 19660.47900390625,
+        "rms_pcm16": 363.55704634553217,
+        "exact": false,
+        "pass_threshold": false
+      },
+      "candidate_west": {
+        "max_pcm16": 3342.0,
+        "rms_pcm16": 41.22985294431116,
+        "exact": false,
+        "pass_threshold": false
+      }
+    },
+    {
+      "effect": "crush",
+      "placement": "M",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 6629.943542480469,
+        "rms_pcm16": 150.81016485167441,
+        "exact": false,
+        "pass_threshold": false
+      },
+      "candidate_west": {
+        "max_pcm16": 95.0,
+        "rms_pcm16": 5.498396952532533,
+        "exact": false,
+        "pass_threshold": false
+      }
+    },
+    {
+      "effect": "deci",
+      "placement": "C",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 2887.3519551455975,
+        "rms_pcm16": 359.8816442365621,
+        "exact": false,
+        "pass_threshold": false
+      },
+      "candidate_west": {
+        "max_pcm16": 636.0,
+        "rms_pcm16": 66.78522327295947,
+        "exact": false,
+        "pass_threshold": false
+      }
+    },
+    {
+      "effect": "deci",
+      "placement": "M",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 825.784423828125,
+        "rms_pcm16": 141.28182283035474,
+        "exact": false,
+        "pass_threshold": false
+      },
+      "candidate_west": {
+        "max_pcm16": 116.0,
+        "rms_pcm16": 11.229529524131157,
+        "exact": false,
+        "pass_threshold": false
+      }
+    },
+    {
+      "effect": "feed",
+      "placement": "C",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 0.00146484375,
+        "rms_pcm16": 0.0002625123093319394,
+        "exact": false,
+        "pass_threshold": true
+      },
+      "candidate_west": {
+        "max_pcm16": 1.0,
+        "rms_pcm16": 0.00944911182523068,
+        "exact": false,
+        "pass_threshold": true
+      }
+    },
+    {
+      "effect": "feed",
+      "placement": "M",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 0.0009765625,
+        "rms_pcm16": 0.00018704328138549823,
+        "exact": false,
+        "pass_threshold": true
+      },
+      "candidate_west": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      }
+    },
+    {
+      "effect": "matiere",
+      "placement": "C",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 0.0936279296875,
+        "rms_pcm16": 0.01352638011249675,
+        "exact": false,
+        "pass_threshold": true
+      },
+      "candidate_west": {
+        "max_pcm16": 1.0,
+        "rms_pcm16": 0.06319847798046738,
+        "exact": false,
+        "pass_threshold": true
+      }
+    },
+    {
+      "effect": "matiere",
+      "placement": "M",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 0.00830078125,
+        "rms_pcm16": 0.0011925086261193327,
+        "exact": false,
+        "pass_threshold": true
+      },
+      "candidate_west": {
+        "max_pcm16": 1.0,
+        "rms_pcm16": 0.03255032733358928,
+        "exact": false,
+        "pass_threshold": true
+      }
+    },
+    {
+      "effect": "pulse",
+      "placement": "C",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 0.001708984375,
+        "rms_pcm16": 0.00031015752131720726,
+        "exact": false,
+        "pass_threshold": true
+      },
+      "candidate_west": {
+        "max_pcm16": 1.0,
+        "rms_pcm16": 0.010350983390135312,
+        "exact": false,
+        "pass_threshold": true
+      }
+    },
+    {
+      "effect": "pulse",
+      "placement": "M",
+      "reference_wav_exact": true,
+      "reference_double": {
+        "max_pcm16": 0.0,
+        "rms_pcm16": 0.0,
+        "exact": true,
+        "pass_threshold": true
+      },
+      "candidate_source": {
+        "max_pcm16": 0.0009765625,
+        "rms_pcm16": 0.00019095362953397825,
+        "exact": false,
+        "pass_threshold": true
+      },
+      "candidate_west": {
+        "max_pcm16": 1.0,
+        "rms_pcm16": 0.004225771273642583,
+        "exact": false,
+        "pass_threshold": true
+      }
+    }
+  ],
+  "R35_phrase": [
+    {
+      "effect": "multi",
+      "max_pcm16": 0.0987548828125,
+      "rms_pcm16": 0.01923074318983619,
+      "exact": false,
+      "pass_threshold": true
+    },
+    {
+      "effect": "crush",
+      "max_pcm16": 12878.210205078125,
+      "rms_pcm16": 272.23421919882367,
+      "exact": false,
+      "pass_threshold": false
+    },
+    {
+      "effect": "deci",
+      "max_pcm16": 5084.35009765625,
+      "rms_pcm16": 221.17299837642653,
+      "exact": false,
+      "pass_threshold": false
+    },
+    {
+      "effect": "feed",
+      "max_pcm16": 0.00244140625,
+      "rms_pcm16": 0.00015703599432843608,
+      "exact": false,
+      "pass_threshold": true
+    },
+    {
+      "effect": "matiere",
+      "max_pcm16": 0.1051025390625,
+      "rms_pcm16": 0.022146449355870134,
+      "exact": false,
+      "pass_threshold": true
+    },
+    {
+      "effect": "pulse",
+      "max_pcm16": 0.00244140625,
+      "rms_pcm16": 0.0001201593262749402,
+      "exact": false,
+      "pass_threshold": true
+    }
+  ],
+  "notes": "R37 voice rate 48k; two independent mono fixtures, refs are NORMAL. A/B tolerances from R34, not claim of perceptual identity. No runtime owner or DSP admission."
+}

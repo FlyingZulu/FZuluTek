@@ -1,0 +1,19 @@
+44100-multi-0.bin pool=0 state=560 n=88200 exact=1127 max=2.90339813e-06 rms=6.63561886e-07 ref_rms=0.056458354 hash=173def55
+44100-multi-1.bin pool=0 state=560 n=88200 exact=18648 max=3.02642584e-05 rms=1.18608497e-06 ref_rms=0.095783537 hash=f68b24f2
+44100-multi-2.bin pool=0 state=560 n=88200 exact=70285 max=1.11758709e-08 rms=1.35187974e-09 ref_rms=0.0223734425 hash=506a4cee
+48000-multi-0.bin pool=0 state=560 n=96000 exact=704 max=5.00865281e-06 rms=1.21740418e-06 ref_rms=0.0569334096 hash=acd844b5
+48000-multi-1.bin pool=0 state=560 n=96000 exact=24395 max=4.36156988e-05 rms=1.34718992e-06 ref_rms=0.0955020923 hash=2a4f31b3
+48000-multi-2.bin pool=0 state=560 n=96000 exact=75990 max=1.11758709e-08 rms=1.37306933e-09 ref_rms=0.0223453937 hash=532dc1dc
+44100-matiere-0.bin pool=0 state=560 n=88200 exact=613 max=0.000136181712 rms=1.98314416e-05 ref_rms=0.163890308 hash=b164ed8c
+44100-matiere-1.bin pool=0 state=560 n=88200 exact=5041 max=5.63586946e-06 rms=1.35288247e-06 ref_rms=0.100152626 hash=fea66082
+44100-matiere-2.bin pool=0 state=560 n=88200 exact=1662 max=5.68032265e-05 rms=3.87701699e-06 ref_rms=0.288198442 hash=860e2b11
+48000-matiere-0.bin pool=0 state=560 n=96000 exact=141 max=0.000150501728 rms=4.04167589e-05 ref_rms=0.168235695 hash=3d56a83c
+48000-matiere-1.bin pool=0 state=560 n=96000 exact=2856 max=5.09887468e-06 rms=1.06251775e-06 ref_rms=0.10041482 hash=fd07283f
+48000-matiere-2.bin pool=0 state=560 n=96000 exact=1661 max=6.61313534e-05 rms=4.13515244e-06 ref_rms=0.296235715 hash=664e5b26
+48000-multi-0.bin pool=0 state=560 n=96000 exact=364 max=8.67247581e-06 rms=2.04077276e-06 ref_rms=0.0381403402 hash=98e963c1
+48000-multi-1.bin pool=0 state=560 n=96000 exact=13592 max=3.25590372e-06 rms=2.49471669e-07 ref_rms=0.0708399949 hash=df91d811
+48000-multi-2.bin pool=0 state=560 n=96000 exact=89166 max=3.83704901e-07 rms=1.24925359e-08 ref_rms=0.0165597188 hash=2cd51da7
+48000-matiere-0.bin pool=0 state=560 n=96000 exact=118 max=5.9902668e-05 rms=1.95619892e-05 ref_rms=0.10371354 hash=ce3fd665
+48000-matiere-1.bin pool=0 state=560 n=96000 exact=780 max=2.25566328e-06 rms=1.20154463e-06 ref_rms=0.0709839156 hash=9837b379
+48000-matiere-2.bin pool=0 state=560 n=96000 exact=806 max=9.22684558e-05 rms=6.7870221e-06 ref_rms=0.255682329 hash=2dc8d4f9
+cases=18 sample_values=3362400 failed=7 worst=0.000150501728

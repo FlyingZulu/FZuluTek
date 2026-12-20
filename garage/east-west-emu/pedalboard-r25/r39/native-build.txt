@@ -1,0 +1,10 @@
+
+/tmp/tmp.BwAvuX0ko7/probe.elf:	file format ELF32-pi32v2
+
+Sections:
+Idx Name          Size      Address          Type
+  0               00000000 0000000000000000 
+  1 .text         00005344 0000000002000000 TEXT DATA 
+  2 .shstrtab     00000021 0000000000000000 
+  3 .symtab       000005d0 0000000000000000 
+  4 .strtab       000007ce 0000000000000000 

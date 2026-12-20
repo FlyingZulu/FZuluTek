@@ -1,0 +1,20 @@
+In file included from device/unity.c:501:
+device/main_fm1.c:1285:14: warning: unused variable 'supply_t' [-Wunused-variable]
+    uint32_t supply_t = 0;                          /* (the supply's: plat_battery_charging) */
+             ^
+1 warning generated.
+r39diagnostic/build/unity.o: In function `app_render':
+device/unity.c:(.text.app_render+0x126): undefined reference to `r36_ring_process'
+device/unity.c:(.text.app_render+0x126): relocation truncated to fit: R_PI32V2_LONG_JUMP_23M2 against undefined symbol `r36_ring_process'
+warning: /workspace/scratch/89c5949401fb/r39-work/diagnostic-output/fm1-base/r39diagnostic/fm1.toml has no author, licence, description, tags, install, repo, screenshot: firmware.json goes without them, and a release build refuses (docs/FIRMWARE-JSON.md)
+font T: ter-u12n.bdf 12px h 12, digit adv 6, 3840 B
+font XS: ter-u12n.bdf 12px h 12, digit adv 6, 5700 B
+font S: ter-u16n.bdf 16px h 16, digit adv 8, 9120 B
+font B: ter-u16b.bdf 16px h 16, digit adv 8, 9120 B
+font M: ter-u24b.bdf 24px h 24, digit adv 12, 12288 B
+font L: ter-u32b.bdf 32px h 32, digit adv 16, 20480 B
+font set terminus: 61810 B (approx)
+words: 1 own + 51 common -> /workspace/scratch/89c5949401fb/r39-work/diagnostic-output/fm1-base/r39diagnostic/web/words/b932160baf.json (1019 B)
+loader: image 15012 B at 0x1c0a800, bss end 0x1c15bb0
+loader: ota.bin 12903 B
+build: pi32v2/bin/ld failed

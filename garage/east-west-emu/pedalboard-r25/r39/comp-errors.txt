@@ -1,0 +1,2 @@
+OUTSIDE threshold 44100-matiere-0.bin 0.000124890357 1.75679059e-05
+OUTSIDE threshold 48000-matiere-0.bin 2.60472298e-05 3.58056575e-06

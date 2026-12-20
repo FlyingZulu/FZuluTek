@@ -1,0 +1,10 @@
+44100-pulse-0.bin pool=0 state=624 n=88200 exact=58038 max=5.96046448e-08 rms=8.71402224e-09 ref_rms=0.124256888 hash=acbca04c
+44100-pulse-1.bin pool=0 state=624 n=88200 exact=2670 max=5.09619713e-06 rms=3.19655211e-07 ref_rms=0.156024574 hash=522d7282
+44100-pulse-2.bin pool=0 state=624 n=88200 exact=176400 max=0 rms=0 ref_rms=0.124296874 hash=72757baf
+48000-pulse-0.bin pool=0 state=624 n=96000 exact=62207 max=5.96046448e-08 rms=8.83899669e-09 ref_rms=0.124116308 hash=2c685ffe
+48000-pulse-1.bin pool=0 state=624 n=96000 exact=2626 max=5.43892384e-06 rms=3.55920322e-07 ref_rms=0.155862729 hash=b04753b1
+48000-pulse-2.bin pool=0 state=624 n=96000 exact=192000 max=0 rms=0 ref_rms=0.124141038 hash=da18fbef
+48000-pulse-0.bin pool=0 state=624 n=96000 exact=52726 max=7.4505806e-08 rms=1.09800247e-08 ref_rms=0.0847263237 hash=8fb2142f
+48000-pulse-1.bin pool=0 state=624 n=96000 exact=2934 max=2.28360295e-06 rms=2.89794217e-07 ref_rms=0.100825241 hash=f52348ef
+48000-pulse-2.bin pool=0 state=624 n=96000 exact=192000 max=0 rms=0 ref_rms=0.0919934857 hash=869d25c5
+cases=9 sample_values=1681200 failed=0 worst=5.43892384e-06

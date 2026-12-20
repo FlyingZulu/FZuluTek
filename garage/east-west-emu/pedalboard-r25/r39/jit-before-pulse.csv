@@ -1,0 +1,15 @@
+# callbacks=156 platform_xruns=0, done=1, 256 frames 44100Hz, model 240MHz
+case,blocks,max_us,avg_us,pct_256_period,pool_B,state_B,platform_xruns
+dry_scope,8,0.208,0.203,0.004,0,0,0
+ring180,8,42.750,42.656,0.736,0,32,0
+multi_comp,8,1091.792,1091.656,18.808,0,560,0
+crush_float_refused,8,325.125,324.234,5.601,0,560,0
+deci_float_refused,8,337.292,335.609,5.810,0,560,0
+feed_float_refused,8,548.042,547.359,9.441,968,560,0
+matiere_comp_refused,8,1121.500,1117.365,19.320,0,560,0
+pulse,8,791.542,790.214,13.636,0,560,0
+chain3_candidates,8,1923.542,1923.010,33.136,0,1152,0
+chain7_exploratory_NON_ADMISSIBLE,8,4252.667,4247.422,73.259,968,3392,0
+multi_mode1,8,1202.333,1195.120,20.712,0,560,0
+feed_max_pool,8,559.167,555.078,9.633,6424,560,0
+pulse_mode1,8,791.458,791.120,13.634,0,560,0

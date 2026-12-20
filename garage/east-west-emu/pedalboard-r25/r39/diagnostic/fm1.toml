@@ -1,0 +1,12 @@
+name = "r39diagnostic"
+id_prefix = "FM-1_990039"
+usb_manufacturer = "Garage Zulu"
+usb_product = "R39 DIAGNOSTIC NOT FOR FLASH"
+ble = false
+usb_audio_in = true
+usb_audio_out = true
+companion = false
+ram_layout = "packed"
+o2 = ["dsp/pb24.c","dsp/modfx.c"]
+o2_cflags = ["-DPB_REAL=float","-ffp-contract=off"]
+tagline = "Isolated full block placement test, not EAST or WEST"
