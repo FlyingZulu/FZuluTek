@@ -1,0 +1,2 @@
+# ZS-R08-20261220 — intervention Garage
+Ouverture 2026-12-20T14:01:06.422Z UTC, ChatGPT, accord pilote charge simultanée DSP/RAM et préparation EAST/WEST/Bribri MK2, pas de régression. Base R07 89a783d3960186103191b758f8a82a37c91268d9; règles, passations, journal, santé, Vigie et journal Bribri relus. Branche R08 absente avant ouverture. Aucun raccord de production, aucun flash, aucun nouveau plafond imposé. Chercher donneurs authentiques et mesurer banc simultané distinct de l'assemblage musical.
