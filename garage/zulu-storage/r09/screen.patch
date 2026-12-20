@@ -1,0 +1,21 @@
+--- a/app.c
++++ b/app.c
+@@ -29,7 +29,7 @@
+ /* Memory-only diagnostic backend: native JIT does NOT emulate a USB disk.
+  * Prime and refill the real R07 rings using a periodic fixture; retire
+  * captured bytes to staging. No FatFs timing or hardware inference. */
+-static volatile uint32_t r09_drained, r09_hash=2166136261u,r09_whole_peak,r09_feed_peak,r09_whole_over,r09_worker_calls,r09_ready;
++static volatile uint32_t r09_drained, r09_hash=2166136261u,r09_whole_peak,r09_feed_peak,r09_whole_over,r09_worker_calls,r09_ready,r09_draws;
+ static void mem_service(void){
+     for(unsigned t=0;t<tracks;t++){
+         zb_ring *r=&storage.reader[t].ring;
+@@ -176,6 +176,9 @@
+ void app_frame(void){
+ #ifdef PLAT_HOST
+ input();
++#else
++/* Garage-only strip redraw; no production facade. */
++if(za_load(&running)){r09_draws++;lcd_fill(0,0,240,16,(r09_draws&1u)?C_BLACK:APP_SPLASH_RGB);}
+ #endif
+ }
+ void app_input_only(void){
