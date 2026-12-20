@@ -1,0 +1,159 @@
+R02 actual run
+2026-12-20T05:15:03+01:00
+84b20a7ec29b798e68903ca5ced7b53123a9fff2 upstream/include/plat.h
+11f189fe54565d882eefe573345a5662df25d9de upstream/include/plat_uid.h
+ae2abf86d450ee44622c95dec29625b137ac1fb4 upstream/tests/sd_card_model.h
+bd2658ac204f99112bac256da68b6d380856d4ca upstream/tests/usbdisk_test.c
+416a24aa2f524ba943bbe04e3f22cf0247b49499 upstream/device/sd.c
+dba8503c5d0f5b262800ae4b4e50369e13ced375 upstream/device/sd_ahead.h
+42189a075e476f3ea126289301e9ee0ed7849f63 upstream/device/usbdisk.c
+79af36a8a58c39460e70b5967f91bc401255634d upstream/device/drive.c
+a8c2f5d62b7a71a0da08692b4421c5d18110e73b upstream/lib/sd_fs.c
+e6c14e94c48d7d2d0ef51b10340176e78c526c06 upstream/lib/fatfs/ff.c
+396a4e5bd0d88b11c82515f78a071661334fbd69 upstream/lib/fatfs/ff.h
+f8d38cd62b528f5132c89eee5d5258e229d28403 upstream/lib/fatfs/ffconf.h
+195f43254751577e72c434557ef9fc66970ac458 upstream/lib/fatfs/diskio.h
+e6bcacae6b36ab562910e763269fd73163d5f04c upstream/lib/fatfs/ffunicode.c
+853b343d8a67faa8a9da6cdf1504ee192d0429da upstream/lib/fatfs/ff_string.h
+14e2f777f6c395e7e04ab4aa306bbcc4b0c1120e upstream/LICENSE
+
+==== logs/boost-default.log ====
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+MODEL medium sectors=4096 FatFs type=1
+PASS 44100Hz 1 ch 1 streams capture=0 61440 frames each
+PASS 44100Hz 1 ch 1 streams capture=1 61440 frames each
+PASS 44100Hz 1 ch 2 streams capture=0 61440 frames each
+PASS 44100Hz 1 ch 2 streams capture=1 61440 frames each
+PASS 44100Hz 1 ch 4 streams capture=0 61440 frames each
+PASS 44100Hz 1 ch 4 streams capture=1 61440 frames each
+PASS 44100Hz 2 ch 1 streams capture=0 61440 frames each
+PASS 44100Hz 2 ch 1 streams capture=1 61440 frames each
+PASS 44100Hz 2 ch 2 streams capture=0 61440 frames each
+PASS 44100Hz 2 ch 2 streams capture=1 61440 frames each
+PASS 44100Hz 2 ch 4 streams capture=0 61440 frames each
+PASS 44100Hz 2 ch 4 streams capture=1 61440 frames each
+PASS 48000Hz 1 ch 1 streams capture=0 61440 frames each
+PASS 48000Hz 1 ch 1 streams capture=1 61440 frames each
+PASS 48000Hz 1 ch 2 streams capture=0 61440 frames each
+PASS 48000Hz 1 ch 2 streams capture=1 61440 frames each
+PASS 48000Hz 1 ch 4 streams capture=0 61440 frames each
+PASS 48000Hz 1 ch 4 streams capture=1 61440 frames each
+PASS 48000Hz 2 ch 1 streams capture=0 61440 frames each
+PASS 48000Hz 2 ch 1 streams capture=1 61440 frames each
+PASS 48000Hz 2 ch 2 streams capture=0 61440 frames each
+PASS 48000Hz 2 ch 2 streams capture=1 61440 frames each
+PASS 48000Hz 2 ch 4 streams capture=0 61440 frames each
+PASS 48000Hz 2 ch 4 streams capture=1 61440 frames each
+PASS missing/format refusal, empty, uint32 wrap
+PASS queue overflow cannot publish final
+PASS removal/refusal of final; master remains on remount
+PASS malformed RIFF rejected
+PASS full filesystem refuses final
+PASS explicit NORMAL/BOOST switch, live/handle rejection, loss and manual remount
+RESULT scenarios=30 reader_frames_exact=3440640 callback_blocks=5760 mean_callback_ns=424 max_callback_ns=35133
+RAM sizeof_storage=86656 ring=16392 reader=16488 recorder=16608 FIL=64 atoms_lockfree=1
+
+==== logs/boost-fat32.log ====
+usbdisk: a USB drive as the card (178 commands, 141 blocks read, 2 resets): OK
+MODEL medium sectors=131072 FatFs type=3
+PASS 44100Hz 1 ch 1 streams capture=0 61440 frames each
+PASS 44100Hz 1 ch 1 streams capture=1 61440 frames each
+PASS 44100Hz 1 ch 2 streams capture=0 61440 frames each
+PASS 44100Hz 1 ch 2 streams capture=1 61440 frames each
+PASS 44100Hz 1 ch 4 streams capture=0 61440 frames each
+PASS 44100Hz 1 ch 4 streams capture=1 61440 frames each
+PASS 44100Hz 2 ch 1 streams capture=0 61440 frames each
+PASS 44100Hz 2 ch 1 streams capture=1 61440 frames each
+PASS 44100Hz 2 ch 2 streams capture=0 61440 frames each
+PASS 44100Hz 2 ch 2 streams capture=1 61440 frames each
+PASS 44100Hz 2 ch 4 streams capture=0 61440 frames each
+PASS 44100Hz 2 ch 4 streams capture=1 61440 frames each
+PASS 48000Hz 1 ch 1 streams capture=0 61440 frames each
+PASS 48000Hz 1 ch 1 streams capture=1 61440 frames each
+PASS 48000Hz 1 ch 2 streams capture=0 61440 frames each
+PASS 48000Hz 1 ch 2 streams capture=1 61440 frames each
+PASS 48000Hz 1 ch 4 streams capture=0 61440 frames each
+PASS 48000Hz 1 ch 4 streams capture=1 61440 frames each
+PASS 48000Hz 2 ch 1 streams capture=0 61440 frames each
+PASS 48000Hz 2 ch 1 streams capture=1 61440 frames each
+PASS 48000Hz 2 ch 2 streams capture=0 61440 frames each
+PASS 48000Hz 2 ch 2 streams capture=1 61440 frames each
+PASS 48000Hz 2 ch 4 streams capture=0 61440 frames each
+PASS 48000Hz 2 ch 4 streams capture=1 61440 frames each
+PASS 48000Hz 1 ch 4 streams capture=1 2880000 frames each
+PASS missing/format refusal, empty, uint32 wrap
+PASS queue overflow cannot publish final
+PASS removal/refusal of final; master remains on remount
+PASS malformed RIFF rejected
+PASS full filesystem refuses final
+PASS explicit NORMAL/BOOST switch, live/handle rejection, loss and manual remount
+RESULT scenarios=31 reader_frames_exact=14960640 callback_blocks=17010 mean_callback_ns=910 max_callback_ns=212060
+RAM sizeof_storage=86656 ring=16392 reader=16488 recorder=16608 FIL=64 atoms_lockfree=1
+
+==== logs/boost-sanitized.log ====
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+MODEL medium sectors=4096 FatFs type=1
+PASS 44100Hz 1 ch 1 streams capture=0 61440 frames each
+PASS 44100Hz 1 ch 1 streams capture=1 61440 frames each
+PASS 44100Hz 1 ch 2 streams capture=0 61440 frames each
+PASS 44100Hz 1 ch 2 streams capture=1 61440 frames each
+PASS 44100Hz 1 ch 4 streams capture=0 61440 frames each
+PASS 44100Hz 1 ch 4 streams capture=1 61440 frames each
+PASS 44100Hz 2 ch 1 streams capture=0 61440 frames each
+PASS 44100Hz 2 ch 1 streams capture=1 61440 frames each
+PASS 44100Hz 2 ch 2 streams capture=0 61440 frames each
+PASS 44100Hz 2 ch 2 streams capture=1 61440 frames each
+PASS 44100Hz 2 ch 4 streams capture=0 61440 frames each
+PASS 44100Hz 2 ch 4 streams capture=1 61440 frames each
+PASS 48000Hz 1 ch 1 streams capture=0 61440 frames each
+PASS 48000Hz 1 ch 1 streams capture=1 61440 frames each
+PASS 48000Hz 1 ch 2 streams capture=0 61440 frames each
+PASS 48000Hz 1 ch 2 streams capture=1 61440 frames each
+PASS 48000Hz 1 ch 4 streams capture=0 61440 frames each
+PASS 48000Hz 1 ch 4 streams capture=1 61440 frames each
+PASS 48000Hz 2 ch 1 streams capture=0 61440 frames each
+PASS 48000Hz 2 ch 1 streams capture=1 61440 frames each
+PASS 48000Hz 2 ch 2 streams capture=0 61440 frames each
+PASS 48000Hz 2 ch 2 streams capture=1 61440 frames each
+PASS 48000Hz 2 ch 4 streams capture=0 61440 frames each
+PASS 48000Hz 2 ch 4 streams capture=1 61440 frames each
+PASS missing/format refusal, empty, uint32 wrap
+PASS queue overflow cannot publish final
+PASS removal/refusal of final; master remains on remount
+PASS malformed RIFF rejected
+PASS full filesystem refuses final
+PASS explicit NORMAL/BOOST switch, live/handle rejection, loss and manual remount
+RESULT scenarios=30 reader_frames_exact=3440640 callback_blocks=5760 mean_callback_ns=2178 max_callback_ns=57407
+RAM sizeof_storage=86656 ring=16392 reader=16488 recorder=16608 FIL=64 atoms_lockfree=1
+
+==== logs/compiler.txt ====
+cc (Debian 14.2.0-19) 14.2.0
+
+==== logs/upstream-O0.log ====
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+exit=0
+
+==== logs/upstream-O1-no-ipa-pure-const.log ====
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+
+==== logs/upstream-O1.log ====
+FAIL upstream/tests/usbdisk_test.c:464: (r == SD_E_TIMEOUT || r == SD_E_STATE) && plat_sd_state() == SD_E_NOCARD && !plat_drive_usb()
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): FAILED
+exit=1
+
+==== logs/upstream-O2.log ====
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+exit=0
+
+==== logs/upstream-O3.log ====
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+exit=0
+
+==== logs/upstream-Os.log ====
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+exit=0
+
+==== logs/upstream-prof.log ====
+usbdisk: a USB drive as the card (155 commands, 152 blocks read, 2 resets): OK
+R01 replay SHA256SUMS verification: OK (all five files)
+Additional upstream diagnostic: -O1 with ASan/UBSan FAIL line 464; -O0 and -O2 sanitizers OK; -O1 -fno-inline PASS; -fno-tree-fre and -fno-tree-dce FAIL; no upstream changes.
