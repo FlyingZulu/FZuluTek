@@ -1,0 +1,14 @@
+R22 archive verify.py:
+PASS 642 fichiers Git, SHA1 blob + SHA256 + taille
+PASS fm1-base: 552 blobs conformes au commit
+PASS felucca-bsp: 134 blobs conformes au commit
+PASS FM1-Animatek: 66 blobs conformes au commit
+PASS archives officielles, 3 binaires AC79 et 3 fwsc TÉMOINS seulement
+PASS tête du bundle WEST 0021. Aucun firmware musical EAST/WEST déduit.
+O2 + O1 ASan/UBSan chacune :
+PASS 1204086 assertions, 41 callback invocations (including one deliberately rejected), no DSP
+PASS 3291620 assertions; 24 PB + 9 Tools, 1..3, detail, no DSP
+PASS twice: fixture KIT recall/revision, SNAP selective route, MACRO preview/commit, manual R20, stale/unknown/duplicate/control/atomic rejection
+PASS routing and containment: 288 configurations, 2304 routed events, 864 LCD donor frames, 0 missing K4 labels, 30800971 assertions (mainly pixels)
+HOST FIXTURE ONLY; no DSP, no fm1-emu; missing labels are failures of visual coverage, not accepted.
+R01 repro : 0 AutoPan, 0 Comparatif-HD, 0 Multibande, 0 Tempo. SHA 938fdf1ff22905551d2aaad9fff7e62d77e079dcd15011a061507a8ab4299949.

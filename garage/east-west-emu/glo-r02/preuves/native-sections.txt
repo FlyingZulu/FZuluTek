@@ -1,0 +1,11 @@
+
+/workspace/scratch/89c5949401fb/work-glo-r02/native/probe.elf:	file format ELF32-pi32v2
+
+Sections:
+Idx Name          Size      Address          Type
+  0               00000000 0000000000000000 
+  1 .text         00004088 0000000002000000 TEXT DATA 
+  2 .bss          00000014 0000000001c11000 BSS
+  3 .shstrtab     00000026 0000000000000000 
+  4 .symtab       000001c0 0000000000000000 
+  5 .strtab       000000f8 0000000000000000 

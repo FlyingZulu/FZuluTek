@@ -1,0 +1,13 @@
+id,scope,semantic_event,authoritative_owner_runtime,instance_runtime,parameter_runtime,gate_condition,real_recipe
+PLACEMENT,active_instance,ALGO_ENUM,null,null,null,POST+PRE_C_or_PRE_M_verified;R44;explicit_ports,G01/G06
+CLOCK,active_instance,ALGO_ENUM,null,null,null,FREE_or_SYNC_only_if_owner_supports_both,G02
+RESTART,active_instance,ALGO_ENUM,null,null,null,independent_boolean;no_voice_reset;PLAY_STOP_owner,G03
+TEMPO,global,ACTIVATE_EXISTING,null,null,null,navigate_only;owner_screen_ACK,G04
+SWING,global,SELECT_focus_then_ALGO_STEP,null,null,null,native_delta;scope_subdivision_pending,G05
+ZULU_FLY,global,ACTIVATE_EXISTING,null,null,null,delegate_existing_menu_no_values_modified,G07
+SAUVEGARDE,global,ACTIVATE_EXISTING,null,null,null,delegate_confirmation_no_direct_write,G07
+BPM,tempo,SELECT_STEP,null,null,null,native_owner_unit_and_bounds,G04
+SIGNATURE,tempo,ALGO_STEP,null,null,null,owner_defined_signature_grouping,G04
+SWING_INFO,tempo,READ_ONLY,null,null,null,real_value_if_available;no_edit_here,G05
+TAP,tempo,GLO_TAP,null,null,null,real_tick_and_request_id;never_outside_tempo,G04
+BACK,menu,EXISTING_BACK,null,null,null,existing_route;restore_unchanged_context;no_new_shortcut,G08

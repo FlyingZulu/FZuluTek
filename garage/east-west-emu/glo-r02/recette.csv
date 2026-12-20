@@ -1,0 +1,13 @@
+id,geste,attendu,état_hôte,état_Pi32v2,état_musical,état_FM1
+G01,Multiband choix PRE C/PRE M/POST,ports réels autorisés;POST conservé;seule cible change,PASS fixture,PASS fixture,NON TESTÉ,NON TESTÉ
+G02,FX FREE/SYNC,clock individuelle;ancien défaut conservé;aucune purge,PASS garde,PASS garde,NON TESTÉ,NON TESTÉ
+G03,RESTART ON/OFF puis PLAY STOP en FREE et SYNC,indépendant;reset seulement owner à événement;anti-clic,PASS routage seul,PASS routage seul,NON TESTÉ,NON TESTÉ
+G04,TEMPO SELECT ALGO taps GLO,SELECT BPM ALGO signature;taps uniquement TEMPO;cadence vraie,PASS garde ticks inclus,PASS garde ticks inclus,NON TESTÉ,NON TESTÉ
+G05,SELECT SWING dans GLO puis ALGO,SWING dédié;TEMPO affiche valeur non éditable;musique sync selon owner,PASS garde,PASS garde,NON TESTÉ,NON TESTÉ
+G06,change contexte KIT/instance/revision entre commande et admission,refus stale/unknown/duplicate/capacité;sans mutation,PASS fixture,PASS fixture,NON TESTÉ,NON TESTÉ
+G07,ouvrir FLY et SAUVEGARDE,nav propriétaire uniquement;confirmation/rappel existants;no direct write,PASS garde,PASS garde,NON TESTÉ,NON TESTÉ
+G08,retour existant et réouverture,restauration contexte;epoch neuf;aucune interception hors GLO,PASS événement logique,PASS événement logique,NON TESTÉ,NON TESTÉ
+G09,écran 240 RGB565 GLO et retour,base R01 inchangée;contextes disponibles;scroll existant;barre 26px FX/ZU/LU;no faux état,R01 pixel exact,NON TESTÉ renderer,NON TESTÉ,NON TESTÉ
+G10,charge DSP/USB/Looper/FX et navigation,0 xrun et queues/ACK;stack/heap/DMA/cycles;R15 NO-GO,NON TESTÉ,NON TESTÉ,NON TESTÉ,NON TESTÉ
+G11,ancien patch et K1-K4/SNAP/PIKI/MACRO,son et gestes inchangés;tests A/NT/K/F/GL,anciens témoins hôte seuls,NON TESTÉ,NON TESTÉ,NON TESTÉ
+G12,Miroir/Redmi API29 après runtime authentique,aucun double ordre;états vrais;lisibilité;pas APK historique,NON TESTÉ,NON TESTÉ,NON TESTÉ,NON TESTÉ

@@ -1,0 +1,129 @@
+fm1-emu: 16520 bytes at 0x02000000, entry 0x02000000, ram 1048576 bytes at 0x01c00000
+break c0 pc=0x02000012 [1602985] sp=0x01c7a000 rets=0x02000292 irq_levels=[] r0-11=[474c4f32, 1c10000, fed, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+    r1 -> "2OLG........G........y8.(.......H......."
+    0x02000082 sp=0x01c79640 if_r_eq_i_goto_i_l4
+    0x02000086 sp=0x01c79640 if_r_eq_i_goto_i_l4
+    0x0200008a sp=0x01c79640 if_r_ne_i_goto_i_l4
+    0x0200008e sp=0x01c79640 if_r_ge_i_goto_i
+    0x02000092 sp=0x01c79640 r_mov_r_b0_u
+    0x02000094 sp=0x01c79640 r_mov_i_l2
+    0x02000096 sp=0x01c79640 r_mov_r_lsr_r
+    0x0200009a sp=0x01c79640 if_r_i_ne_i_goto_i_l4
+    0x020000cc sp=0x01c79640 r_mov_r_r_12
+    0x020000d0 sp=0x01c79640 if_r_eq_i_goto_i
+    0x020000d2 sp=0x01c79640 r_mov_r_i
+    0x020000d4 sp=0x01c79640 if_r_eq_i_goto_i
+    0x020000d6 sp=0x01c79640 r_mov_r_i
+    0x020000d8 sp=0x01c79640 if_r_eq_i_goto_i
+    0x020000da sp=0x01c79640 if_r_gt_i_goto_i
+    0x020000de sp=0x01c79640 r_mov_r_i
+    0x020000e0 sp=0x01c79640 if_r_ne_r_goto_i
+    0x020000e4 sp=0x01c79640 r_mov_r_lsl_r
+    0x020000e8 sp=0x01c79640 if_r_r_ne_i_goto_i_l4
+    0x020000ec sp=0x01c79640 if_r_eq_i_goto_i
+    0x020000ee sp=0x01c79640 r_mov_r_i_l4
+    0x020000f2 sp=0x01c79640 r_mov_i_4
+    0x020000f6 sp=0x01c79640 if_r_le_i_goto_i_l4
+    0x02000118 sp=0x01c79640 r_mov_b_r_i_u_l4
+    0x0200011c sp=0x01c79640 if_r_r_ne_i_goto_i_l4
+    0x02000120 sp=0x01c79640 r_mov_r_i
+    0x02000122 sp=0x01c79640 if_r_gt_i_goto_i
+    0x02000126 sp=0x01c79640 r_mov_r_i_lsl_r
+    0x0200012a sp=0x01c79640 if_r_eq_i_goto_i
+    0x02000170 sp=0x01c79640 r1_r0_mov_i
+    0x02000172 sp=0x01c79640 pc_r_2_mov_sp
+    0x02000292 sp=0x01c79674 if_r_eq_i_goto_i_l4
+    0x020003ec sp=0x01c79674 r_mov_i_l2
+    0x020003ee sp=0x01c79674 sp_add_i_l2
+    0x020003f0 sp=0x01c7968c pc_r_2_mov_sp
+    0x02003dda sp=0x01c796c0 r_mov_r_i
+    0x02003ddc sp=0x01c796c0 r_mov_r_i_l2
+    0x02003dde sp=0x01c796c0 r_i_mov_r
+    0x02003de0 sp=0x01c796c0 r_mov_i_l2
+    0x02003de2 sp=0x01c796c0 if_r_eq_i
+    0x02003de6 sp=0x01c796c0 r_mov_i_l2
+    0x02003de8 sp=0x01c796c0 if_r_eq_r_goto_i
+    0x02003df8 sp=0x01c796c0 r_mov_r_i_l2
+    0x02003dfa sp=0x01c796c0 r_i_mov_r
+    0x02003dfc sp=0x01c796c0 if_r_eq_i_goto_i_l4
+    0x02003e1c sp=0x01c796c0 r_mov_sp_i_l2
+    0x02003e1e sp=0x01c796c0 r_mov_r_i
+    0x02003e20 sp=0x01c796c0 if_r_eq_i_goto_i
+    0x02003e2e sp=0x01c796c0 r_i_add_i
+    0x02003e32 sp=0x01c796c0 goto_i
+    0x02003edc sp=0x01c796c0 r_mov_r_i_3
+    0x02003ee0 sp=0x01c796c0 if_r_ne_i_goto_i_3
+    0x02003ee4 sp=0x01c796c0 r_mov_r_i_3
+    0x02003ee8 sp=0x01c796c0 if_r_ne_i_goto_i_3
+    0x02003eec sp=0x01c796c0 r_add_i
+    0x02003eee sp=0x01c796c0 r_mov_sp_i_l2
+    0x02003ef0 sp=0x01c796c0 if_r_ne_r_goto_i_3
+    0x02003ef6 sp=0x01c796c0 r_add_i
+    0x02003ef8 sp=0x01c796c0 if_r_ne_i_goto_i_6
+    0x02003efe sp=0x01c796c0 r_mov_sp_i_l2
+    0x02003f00 sp=0x01c796c0 r_add_i
+    0x02003f02 sp=0x01c796c0 sp_i_mov_r
+    0x02003f04 sp=0x01c796c0 if_r_ne_i_goto_i_6
+    0x02003f0a sp=0x01c796c0 r_mov_i
+    0x02003f10 sp=0x01c796c0 r_i_mov_r
+    0x02003f12 sp=0x01c796c0 r_mov_r_i
+    0x02003f14 sp=0x01c796c0 r_i_mov_r
+    0x02003f16 sp=0x01c796c0 r_mov_r_i
+    0x02003f18 sp=0x01c796c0 r_i_mov_r
+    0x02003f1a sp=0x01c796c0 r_mov_r_i
+    0x02003f1c sp=0x01c796c0 r_i_mov_r
+    0x02003f1e sp=0x01c796c0 r_mov_r_i
+    0x02003f20 sp=0x01c796c0 r_i_mov_r
+    0x02003f22 sp=0x01c796c0 r_i_mov_h
+    0x02003f26 sp=0x01c796c0 r_i_mov_h
+    0x02003f2a sp=0x01c796c0 r_i_mov_h
+    0x02003f2e sp=0x01c796c0 r_mov_i
+    0x02003f34 sp=0x01c796c0 r_i_mov_r
+    0x02003f36 sp=0x01c796c0 sp_add_i_3
+    0x02003f3a sp=0x01c79fcc pc_r_2_mov_sp
+break c0 pc=0x02000012 [1602986] sp=0x01c7a000 rets=0x02000292 irq_levels=[] r0-11=[474c4f32, 1c10000, fed, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+    r1 -> "2OLG........G........y8.(.......H......."
+break c0 pc=0x02000012 [1602987] sp=0x01c7a000 rets=0x02000292 irq_levels=[] r0-11=[474c4f32, 1c10000, fed, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+    r1 -> "2OLG........G........y8.(.......H......."
+break c0 pc=0x02000012 [1602988] sp=0x01c7a000 rets=0x02000292 irq_levels=[] r0-11=[474c4f32, 1c10000, fed, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+    r1 -> "2OLG........G........y8.(.......H......."
+break c0 pc=0x02000012 [1602989] sp=0x01c7a000 rets=0x02000292 irq_levels=[] r0-11=[474c4f32, 1c10000, fed, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+    r1 -> "2OLG........G........y8.(.......H......."
+break c0 pc=0x02000012 [1602990] sp=0x01c7a000 rets=0x02000292 irq_levels=[] r0-11=[474c4f32, 1c10000, fed, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+    r1 -> "2OLG........G........y8.(.......H......."
+break c0 pc=0x02000012 [1602991] sp=0x01c7a000 rets=0x02000292 irq_levels=[] r0-11=[474c4f32, 1c10000, fed, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+    r1 -> "2OLG........G........y8.(.......H......."
+break c0 pc=0x02000012 [1602992] sp=0x01c7a000 rets=0x02000292 irq_levels=[] r0-11=[474c4f32, 1c10000, fed, 3, 0, 0, 0, 0, 0, 0, 0, 0]
+    (the last hit shown: FM1_BREAK_MAX=8)
+    r1 -> "2OLG........G........y8.(.......H......."
+stopped after 30000000 instructions (step limit, hist top-12 of 152 classes):
+  goto_i_l2                    28398065 ( 94.7%)
+  r_add_i_mov_r                  246678 (  0.8%)
+  r_mov_r_i                      127816 (  0.4%)
+  r_mov_r_add_i                  124437 (  0.4%)
+  if_r_eq_i_goto_i                97950 (  0.3%)
+  r_add_i                         89567 (  0.3%)
+  r_mov_i_l2                      78612 (  0.3%)
+  if_r_lt_r_goto_i                48817 (  0.2%)
+  if_r_gt_i_goto_i                44118 (  0.1%)
+  if_r_eq_i_goto_i_l4             39371 (  0.1%)
+  r_i_mov_h                       39247 (  0.1%)
+  if_r_ne_r_goto_i                37780 (  0.1%)
+last executed pcs:
+0x2000012 -> 0x2000012 -> 0x2000012 -> 0x2000012 -> 0x2000012 -> 0x2000012 -> 0x2000012 -> 0x2000012 -> 0x2000012 -> 0x2000012 -> 0x2000012 -> 0x2000012
+pc histogram top-8:
+  0x02000012  28397016
+  0x02003fca  124428
+  0x02003fcc  124428
+  0x0200407a  122250
+  0x02000142  30561
+  0x02000144  30561
+  0x0200014e  30560
+  0x02000150  30560
+cpu0: 0.0% in an ISR, 0.0% nested (0.0 M ISR instructions per emulated s)
+time 125 ms, 0 interrupts, 0 audio halves (0 samples)
+interrupts by source: 
+lcd frames=0 inverted=false display_on=false
+dump 0x01c10000 (9 words):
+  0x01c10000: 474c4f32 00000fee 00000000 00000047 0000050c fb387909 00000028 00000018
+  0x01c10020: 00000048

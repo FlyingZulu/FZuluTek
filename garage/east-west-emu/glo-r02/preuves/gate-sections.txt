@@ -1,0 +1,9 @@
+
+/workspace/scratch/89c5949401fb/work-glo-r02/native/glo_r02.o:	file format ELF32-pi32v2
+
+Sections:
+Idx Name          Size      Address          Type
+  0               00000000 0000000000000000 
+  1 .strtab       0000007f 0000000000000000 
+  2 .text         0000066a 0000000000000000 TEXT DATA 
+  3 .symtab       000000a0 0000000000000000 
