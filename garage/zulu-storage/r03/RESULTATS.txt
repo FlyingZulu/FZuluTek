@@ -1,0 +1,99 @@
+cc (Debian 14.2.0-19) 14.2.0
+R02 replay:
+../r02/logs/boost-default.log
+RESULT scenarios=30 reader_frames_exact=3440640 callback_blocks=5760 mean_callback_ns=436 max_callback_ns=45629
+RAM sizeof_storage=86656 ring=16392 reader=16488 recorder=16608 FIL=64 atoms_lockfree=1
+../r02/logs/boost-fat32.log
+RESULT scenarios=31 reader_frames_exact=14960640 callback_blocks=17010 mean_callback_ns=889 max_callback_ns=248716
+RAM sizeof_storage=86656 ring=16392 reader=16488 recorder=16608 FIL=64 atoms_lockfree=1
+../r02/logs/boost-sanitized.log
+RESULT scenarios=30 reader_frames_exact=3440640 callback_blocks=5760 mean_callback_ns=2337 max_callback_ns=61923
+RAM sizeof_storage=86656 ring=16392 reader=16488 recorder=16608 FIL=64 atoms_lockfree=1
+=== logs/O0.log ===
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+PASS selector urgent reader/recorder, rotating ties, no I/O eligible on idle
+PASS anti-click rate=44100 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=44100 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS threaded rate=44100 ch=1 frames_per_reader=245760 master_frames=245760 turns=60602 page_ops=720 idle=59882 pacing_yields=0 mean_ns=7669 max_ns=195545
+PASS threaded rate=44100 ch=2 frames_per_reader=245760 master_frames=245760 turns=84752 page_ops=1200 idle=83552 pacing_yields=0 mean_ns=8619 max_ns=187353
+PASS threaded rate=48000 ch=1 frames_per_reader=245760 master_frames=245760 turns=70975 page_ops=720 idle=70255 pacing_yields=0 mean_ns=8760 max_ns=430451
+PASS threaded rate=48000 ch=2 frames_per_reader=245760 master_frames=245760 turns=89017 page_ops=1200 idle=87817 pacing_yields=0 mean_ns=9085 max_ns=415837
+PASS global media loss: 4 readers fade, recorder refuses final, originals remain
+RESULT R03 10/10; reader_frames_exact_threaded=3932160; master_frames_exact=983040; voice_bytes=40 all4_bytes=160 fault_lock_free=1
+=== logs/O2.log ===
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+PASS selector urgent reader/recorder, rotating ties, no I/O eligible on idle
+PASS anti-click rate=44100 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=44100 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS threaded rate=44100 ch=1 frames_per_reader=245760 master_frames=245760 turns=11565 page_ops=717 idle=10848 pacing_yields=317 mean_ns=1091 max_ns=12129
+PASS threaded rate=44100 ch=2 frames_per_reader=245760 master_frames=245760 turns=12781 page_ops=1198 idle=11583 pacing_yields=0 mean_ns=1880 max_ns=129816
+PASS threaded rate=48000 ch=1 frames_per_reader=245760 master_frames=245760 turns=11749 page_ops=717 idle=11032 pacing_yields=0 mean_ns=2717 max_ns=34853
+PASS threaded rate=48000 ch=2 frames_per_reader=245760 master_frames=245760 turns=13474 page_ops=1198 idle=12276 pacing_yields=122 mean_ns=2039 max_ns=24076
+PASS global media loss: 4 readers fade, recorder refuses final, originals remain
+RESULT R03 10/10; reader_frames_exact_threaded=3932160; master_frames_exact=983040; voice_bytes=40 all4_bytes=160 fault_lock_free=1
+=== logs/O3.log ===
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+PASS selector urgent reader/recorder, rotating ties, no I/O eligible on idle
+PASS anti-click rate=44100 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=44100 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS threaded rate=44100 ch=1 frames_per_reader=245760 master_frames=245760 turns=8858 page_ops=716 idle=8142 pacing_yields=0 mean_ns=471 max_ns=212306
+PASS threaded rate=44100 ch=2 frames_per_reader=245760 master_frames=245760 turns=2432 page_ops=1185 idle=1247 pacing_yields=13441 mean_ns=1111 max_ns=2254
+PASS threaded rate=48000 ch=1 frames_per_reader=245760 master_frames=245760 turns=3229 page_ops=716 idle=2513 pacing_yields=12 mean_ns=824 max_ns=144569
+PASS threaded rate=48000 ch=2 frames_per_reader=245760 master_frames=245760 turns=2239 page_ops=1189 idle=1050 pacing_yields=9990 mean_ns=1355 max_ns=187904
+PASS global media loss: 4 readers fade, recorder refuses final, originals remain
+RESULT R03 10/10; reader_frames_exact_threaded=3932160; master_frames_exact=983040; voice_bytes=40 all4_bytes=160 fault_lock_free=1
+=== logs/Os.log ===
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+PASS selector urgent reader/recorder, rotating ties, no I/O eligible on idle
+PASS anti-click rate=44100 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=44100 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS threaded rate=44100 ch=1 frames_per_reader=245760 master_frames=245760 turns=11689 page_ops=717 idle=10972 pacing_yields=0 mean_ns=1159 max_ns=19129
+PASS threaded rate=44100 ch=2 frames_per_reader=245760 master_frames=245760 turns=7299 page_ops=1197 idle=6102 pacing_yields=0 mean_ns=1190 max_ns=13551
+PASS threaded rate=48000 ch=1 frames_per_reader=245760 master_frames=245760 turns=10130 page_ops=717 idle=9413 pacing_yields=394 mean_ns=1112 max_ns=2544
+PASS threaded rate=48000 ch=2 frames_per_reader=245760 master_frames=245760 turns=8802 page_ops=1197 idle=7605 pacing_yields=0 mean_ns=1432 max_ns=170788
+PASS global media loss: 4 readers fade, recorder refuses final, originals remain
+RESULT R03 10/10; reader_frames_exact_threaded=3932160; master_frames_exact=983040; voice_bytes=40 all4_bytes=160 fault_lock_free=1
+=== logs/o1-diagnostic.log ===
+cc (Debian 14.2.0-19) 14.2.0
+-O1 exit=1 usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): FAILED
+-O1 -fno-ipa-pure-const exit=0 usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+-O1 -fno-ipa-modref exit=0 usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+-O1 -fno-ipa-reference exit=1 usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): FAILED
+-O1 -fno-inline exit=0 usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+-O1 -fno-tree-ccp exit=1 usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): FAILED
+-O1 -fno-tree-sra exit=1 usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): FAILED
+=== logs/san.log ===
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+PASS selector urgent reader/recorder, rotating ties, no I/O eligible on idle
+PASS anti-click rate=44100 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=44100 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS threaded rate=44100 ch=1 frames_per_reader=245760 master_frames=245760 turns=32117 page_ops=717 idle=31400 pacing_yields=903 mean_ns=5829 max_ns=22975
+PASS threaded rate=44100 ch=2 frames_per_reader=245760 master_frames=245760 turns=36797 page_ops=1199 idle=35598 pacing_yields=0 mean_ns=6036 max_ns=23305
+PASS threaded rate=48000 ch=1 frames_per_reader=245760 master_frames=245760 turns=32415 page_ops=717 idle=31698 pacing_yields=1075 mean_ns=5925 max_ns=55634
+PASS threaded rate=48000 ch=2 frames_per_reader=245760 master_frames=245760 turns=38075 page_ops=1199 idle=36876 pacing_yields=423 mean_ns=6195 max_ns=60110
+PASS global media loss: 4 readers fade, recorder refuses final, originals remain
+RESULT R03 10/10; reader_frames_exact_threaded=3932160; master_frames_exact=983040; voice_bytes=40 all4_bytes=160 fault_lock_free=1
+=== logs/tsan.log ===
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+PASS selector urgent reader/recorder, rotating ties, no I/O eligible on idle
+PASS anti-click rate=44100 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=44100 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS threaded rate=44100 ch=1 frames_per_reader=245760 master_frames=245760 turns=39597 page_ops=718 idle=38879 pacing_yields=0 mean_ns=38032 max_ns=1516121
+PASS threaded rate=44100 ch=2 frames_per_reader=245760 master_frames=245760 turns=65546 page_ops=1196 idle=64350 pacing_yields=0 mean_ns=55307 max_ns=248736
+PASS threaded rate=48000 ch=1 frames_per_reader=245760 master_frames=245760 turns=36064 page_ops=717 idle=35347 pacing_yields=0 mean_ns=35533 max_ns=134693
+PASS threaded rate=48000 ch=2 frames_per_reader=245760 master_frames=245760 turns=65881 page_ops=1198 idle=64683 pacing_yields=0 mean_ns=55104 max_ns=200613
+PASS global media loss: 4 readers fade, recorder refuses final, originals remain
+RESULT R03 10/10; reader_frames_exact_threaded=3932160; master_frames_exact=983040; voice_bytes=40 all4_bytes=160 fault_lock_free=1
+exit=0
