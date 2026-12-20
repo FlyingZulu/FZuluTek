@@ -1,3 +1,8 @@
 # BOOST R04 — carnet
 
 ZS-R04-20261220, début 2026-12-20T13:57:55+01:00, agent ChatGPT. Feu vert « Ok go » après R03. Registre, fiche intervention, passation, santé, journal, Vigie, méthodes, R03 relus. Parent 65b39543966ef21b7b3a5e63659e592231dae7ad. Qualification outillage, SDK, simulateur et budgets exclusivement isolée ; pas d'assemblage musical, flash, modification moteurs ni décision de phase implicite. Statut en cours.
+
+- 13:58+01:00 — archive R22 récupérée, 642 fichiers et 752 blobs vérifiés, outil et émulateur lancés ; SDK ancien sans USB drive.
+- 13:59–14:01+01:00 — SDK exact 3a132099 et BSP gitlink 033f8279, 833 blobs vérifiés. C11 native compile échoue (headers/const), puis linker échoue helpers sync ; adaptateur CPU0 plat_lock/plat_unlock et chemins bornés après échec libc. Échecs conservés dans RESULTATS.
+- 14:04–14:08+01:00 — build natif réel témoin, simulateur hôte SDK timing réel modélisé et cas refusés. FAT32 4K + WAV JUNK aligné candidat : 2 mono + REC stereo passe, 4 mono échoue overflow. 60 s temporisées exactes 2652928 trames stereo, 10611712 octets ; 4 sources intégrales intactes, perte sticky, pas de final. 10/10 R03 rejoués O2/Os/ASan/UBSan/TSan, lock officiel 12/12. JIT 5008ms et 4500ms sans starvation, aucun média ; deux PLAY sans support refusés via RAM dump ; silence attendu. Aucun flash, aucune preuve débit matériel.
+- 2026-12-20T14:14:32+01:00 — 21 fichiers livrés exacts Git blob et comparés, 22 ajouts R04 seulement, aucune suppression ; commit sources 553893a26e817c49fb868b9083c9dc52f03757ba. README et RESULTATS indexés ; pas de firmware publié. Registre/santé à consigner, miroir Notion en attente du circuit existant. Statut banc terminé, pas admission runtime.
