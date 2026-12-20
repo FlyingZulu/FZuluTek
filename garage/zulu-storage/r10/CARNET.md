@@ -1,0 +1,2 @@
+# ZS-R10-20261220
+Ouverture 2026-12-20T18:37:56.485Z UTC — ChatGPT, accord pilote optimisation tampons et tests EAST/WEST/Bribri MK2, sans régression. Parent R09 c7052ef7e73876a43c142e6d2bb573bcce7703a9. Registre, passation, Vigie, santé, journal Bribri et R09 relus; R28 WEST et R06b Bribri identifiés (MK2 non compilée, R05 référence). Aucune intervention sur code production/sons validés, ni flash/fusion. Mesures isolées et distinction RAM/USB réel, hôte/émulateur/appareil.
