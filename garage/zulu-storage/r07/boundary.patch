@@ -1,0 +1,252 @@
+--- a/witness/app.c
++++ b/witness/app.c
+@@ -35,7 +35,13 @@
+     for(unsigned t=0;t<tracks;t++){
+         if(zb_reader_open(&storage.reader[t],names[t],44100,1)!=ZB_OK||
+            zs_init(&voice[t],&storage.reader[t])!=ZB_OK){stage=W_ERROR;stop();return;}
++        #ifdef ZB_BOUNDARY
++        for(unsigned j=0;zb_available(&storage.reader[t].ring)<ZB_RING;j++){
++            if(j>=ZB_RING/512||zb_reader_prime(&storage.reader[t],storage.staging)!=ZB_OK){stage=W_ERROR;stop();return;}
++        }
++#else
+         for(unsigned j=0;j<4;j++)if(zb_reader_fill(&storage.reader[t],storage.staging)!=ZB_OK){stage=W_ERROR;stop();return;}
++#endif
+     }
+     if(zb_record_open(&storage.recorder,partial,final,44100,2)!=ZB_OK){stage=W_ERROR;stop();return;}
+     arbiter.next=0;za_store(&blocks,0);za_store(&empty_blocks,0);za_store(&wrong,0);za_store(&push_fail,0);
+--- a/witness/port/boost.c
++++ b/witness/port/boost.c
+@@ -2,6 +2,17 @@
+ #include <string.h>
+ #include <limits.h>
+ #include "plat.h"
++#ifdef ZB_BOUNDARY
++#include "quantum.h"
++#if FF_MIN_SS != 512 || FF_MAX_SS != 512
++#error R07 requires verified 512-byte logical sectors
++#endif
++/* Exact SDK R0.16 mounted FATFS; read only, never modify FIL/FATFS. */
++static uint32_t geometry(FIL *f) {
++    uint32_t c=f->obj.fs ? (uint32_t)f->obj.fs->csize*512u : 0;
++    return zs_r06_geo(c)?c:0;
++}
++#endif
+ 
+ static void ring_init(zb_ring *r) { za_init(&r->put,0); za_init(&r->get,0); }
+ void zb_init(zb_storage *z) {
+@@ -64,10 +75,38 @@
+     if(r->opened||!format_ok(rate,ch)||!path)return ZB_INVALID;
+     if(plat_sd_state()!=1||f_open(&r->file,path,FA_READ)!=FR_OK)return ZB_IO;
+     if(!wave_header(&r->file,rate,ch,&r->start,&r->size)){f_close(&r->file);return ZB_INVALID;}
++    #ifdef ZB_BOUNDARY
++    r->cluster=(r->start%512u||r->size%512u)?0:geometry(&r->file);
++#endif
+     ring_init(&r->ring);r->pos=0;r->rate=rate;r->channels=ch;r->opened=1;r->io_error=0;
+     return ZB_OK;
+ }
++#ifdef ZB_BOUNDARY
++uint32_t zb_reader_needed(zb_reader *r){
++    return r->cluster?zs_r06_read_plan(r->start,r->size,r->pos,r->cluster,r->channels*2,ZB_PAGE):ZB_PAGE;
++}
++static int boundary_fill(zb_reader *r,uint8_t *scratch,int prime){
++    if(!r->opened||r->io_error)return ZB_IO;
++    if(plat_sd_state()!=1){r->io_error=1;return ZB_IO;}
++    uint32_t used=zb_available(&r->ring);
++    if(used>ZB_RING){r->io_error=1;return ZB_IO;}
++    uint32_t room=ZB_RING-used,n=zb_reader_needed(r);
++    if(!n){r->io_error=1;return ZB_IO;}
++    if(prime&&room<n)n=room;
++    if(!n||room<n)return ZB_FULL;
++    if(n%512u||!read_exact(&r->file,scratch,n)){r->io_error=1;return ZB_IO;}
++    r->pos+=n;
++    if(r->pos==r->size){r->pos=0;if(f_lseek(&r->file,r->start)!=FR_OK){r->io_error=1;return ZB_IO;}}
++    ring_write(&r->ring,scratch,n);return ZB_OK;
++}
++int zb_reader_prime(zb_reader *r,uint8_t scratch[ZB_PAGE]){
++    return r->cluster?boundary_fill(r,scratch,1):zb_reader_fill(r,scratch);
++}
++#endif
+ int zb_reader_fill(zb_reader *r,uint8_t scratch[ZB_PAGE]) {
++#ifdef ZB_BOUNDARY
++    if(r->cluster)return boundary_fill(r,scratch,0);
++#endif
+     if(!r->opened||r->io_error)return ZB_IO;
+     if(plat_sd_state()!=1){r->io_error=1;return ZB_IO;}
+     uint32_t room=ZB_RING-zb_available(&r->ring);
+@@ -122,6 +161,9 @@
+        path_len(final,sizeof r->final)>=sizeof r->final||path_equal(partial,final)||!format_ok(rate,ch))return ZB_INVALID;
+     if(plat_sd_state()!=1||f_stat(final,&f)!=FR_NO_FILE||f_stat(partial,&f)!=FR_NO_FILE)return ZB_IO;
+     if(f_open(&r->file,partial,FA_CREATE_NEW|FA_WRITE)!=FR_OK)return ZB_IO;
++    #ifdef ZB_BOUNDARY
++    r->cluster=ZB_CAPTURE_HEADER==512u?geometry(&r->file):0;
++#endif
+     wav(h,rate,ch,0);if(!write_exact(&r->file,h,sizeof h)){f_close(&r->file);return ZB_IO;}
+     memcpy(r->partial,partial,path_len(partial,sizeof r->partial)+1);memcpy(r->final,final,path_len(final,sizeof r->final)+1);
+     ring_init(&r->ring);za_store(&r->failed,0);r->bytes=0;r->rate=rate;r->channels=ch;r->opened=1;return ZB_OK;
+@@ -133,16 +175,35 @@
+     if(ZB_RING-zb_available(&r->ring)<n){za_store(&r->failed,1);return ZB_FULL;}
+     ring_write(&r->ring,pcm,n);return ZB_OK;
+ }
++#ifdef ZB_BOUNDARY
++uint32_t zb_record_needed(zb_recorder *r){
++    return r->cluster?zs_r06_write_plan(ZB_CAPTURE_HEADER,r->bytes,r->cluster,r->channels*2,ZB_PAGE):ZB_PAGE;
++}
++static int drain(zb_recorder *r,uint8_t scratch[ZB_PAGE],int active) {
++#else
+ int zb_record_drain(zb_recorder *r,uint8_t scratch[ZB_PAGE]) {
++#endif
+     if(!r->opened||za_load(&r->failed))return ZB_IO;
+     if(plat_sd_state()!=1){za_store(&r->failed,1);return ZB_IO;}
+-    uint32_t n=zb_available(&r->ring);if(n>ZB_PAGE)n=ZB_PAGE;
++    uint32_t n=zb_available(&r->ring);
++#ifdef ZB_BOUNDARY
++    uint32_t q=active?zb_record_needed(r):ZB_PAGE;
++    if(!q||n>ZB_RING){za_store(&r->failed,1);return ZB_IO;}
++    if(active&&n<q)return ZB_EMPTY;
++    if(n>q)n=q;
++#else
++    if(n>ZB_PAGE)n=ZB_PAGE;
++#endif
+     if(!n)return ZB_EMPTY;
+     if(n>UINT32_MAX-(ZB_CAPTURE_HEADER-8)-r->bytes){za_store(&r->failed,1);return ZB_IO;}
+     ring_copy(&r->ring,scratch,n);
+     if(!write_exact(&r->file,scratch,n)){za_store(&r->failed,1);return ZB_IO;}
+     r->bytes+=n;ring_consume(&r->ring,n);return ZB_OK;
+ }
++#ifdef ZB_BOUNDARY
++int zb_record_drain(zb_recorder *r,uint8_t scratch[ZB_PAGE]){return drain(r,scratch,0);}
++int zb_record_drain_active(zb_recorder *r,uint8_t scratch[ZB_PAGE]){return drain(r,scratch,1);}
++#endif
+ int zb_record_finish(zb_recorder *r,uint8_t scratch[ZB_PAGE]) {
+     if(!r->opened)return ZB_INVALID;
+     uint8_t h[ZB_CAPTURE_HEADER]; int ok=!za_load(&r->failed);
+--- a/witness/port/boost.h
++++ b/witness/port/boost.h
+@@ -1,5 +1,7 @@
+ #ifndef ZULU_BOOST_H
+ #define ZULU_BOOST_H
++/* Isolated witness profile, intentionally common to all translation units. */
++#define ZB_BOUNDARY 1
+ #include "boost_atomic.h"
+ #include <stdint.h>
+ #include <stddef.h>
+@@ -18,6 +20,9 @@
+     zb_ring ring;
+     uint32_t start, size, pos, rate;
+     unsigned channels;
++#ifdef ZB_BOUNDARY
++    uint32_t cluster;
++#endif
+     int opened, io_error;
+ } zb_reader;
+ typedef struct {
+@@ -25,6 +30,9 @@
+     zb_ring ring;
+     uint32_t bytes, rate;
+     unsigned channels;
++#ifdef ZB_BOUNDARY
++    uint32_t cluster;
++#endif
+     int opened;
+     za_word failed;
+     char partial[64], final[64];
+@@ -34,6 +42,12 @@
+     zb_recorder recorder;
+     uint8_t staging[ZB_PAGE]; /* strictly worker-owned */
+ } zb_storage;
++#ifdef ZB_BOUNDARY
++uint32_t zb_reader_needed(zb_reader *r);
++uint32_t zb_record_needed(zb_recorder *r);
++int zb_reader_prime(zb_reader *r,uint8_t scratch[ZB_PAGE]);
++int zb_record_drain_active(zb_recorder *r,uint8_t scratch[ZB_PAGE]);
++#endif
+ void zb_init(zb_storage *z);
+ uint32_t zb_available(zb_ring *r);
+ int zb_reader_open(zb_reader *r,const char *path,uint32_t rate,unsigned channels);
+--- a/witness/port/boost_worker.c
++++ b/witness/port/boost_worker.c
+@@ -10,13 +10,23 @@
+             zb_recorder *r=&z->recorder;
+             if(!r->opened||za_load(&r->failed))continue;
+             uint32_t used=zb_available(&r->ring);
++            #ifdef ZB_BOUNDARY
++            uint32_t q=zb_record_needed(r);
++            if(used>ZB_RING||used<q)continue;
++#else
+             if(used<ZB_PAGE||used>ZB_RING)continue;
++#endif
+             head=ZB_RING-used;rate=r->rate*r->channels*2;
+         }else{
+             zb_reader *r=&z->reader[i];
+             if(!r->opened||r->io_error)continue;
+             head=zb_available(&r->ring);
++            #ifdef ZB_BOUNDARY
++            uint32_t q=zb_reader_needed(r);
++            if(head>ZB_RING||head>ZB_RING-q)continue;
++#else
+             if(head>ZB_RING-ZB_PAGE)continue;
++#endif
+             rate=r->rate*r->channels*2;
+         }
+         /* Smaller estimated seconds-to-empty/full first. Rotating ties. */
+@@ -30,7 +40,11 @@
+     unsigned i=zs_worker_select(w,z);
+     if(i==UINT_MAX)return ZB_EMPTY;
+     w->next=(i+1)%(ZB_TRACKS+1);
++    #ifdef ZB_BOUNDARY
++    if(i==ZB_TRACKS)return zb_record_drain_active(&z->recorder,z->staging);
++#else
+     if(i==ZB_TRACKS)return zb_record_drain(&z->recorder,z->staging);
++#endif
+     int rc=zb_reader_fill(&z->reader[i],z->staging);
+     if(rc==ZB_IO)zs_media_fault(&v[i]);
+     return rc;
+--- /dev/null
++++ b/witness/port/quantum.h
+@@ -0,0 +1,46 @@
++/* BOOST R06 isolated candidate, not linked to R04 or any engine.
++ * Worker-only, pure calculations. Caller owns FatFs geometry certification.
++ * 0 means no aligned operation eligible, never automatic fallback/admission.
++ * No I/O, allocation, or lock. C99; no compiler available at authoring.
++ */
++#ifndef ZS_R06_QUANTUM_H
++#define ZS_R06_QUANTUM_H
++#include <stdint.h>
++enum { ZS_R06_PAGE=4096, ZS_R06_SECTOR=512 };
++static inline int zs_r06_geo(uint32_t cluster) {
++    return cluster>=512u && cluster<=32768u && !(cluster&(cluster-1u));
++}
++static inline uint32_t zs_r06_quantum(uint32_t offset,uint32_t remaining,
++                                     uint32_t cluster,uint32_t frame) {
++    if(!zs_r06_geo(cluster) || (frame!=2u && frame!=4u) ||
++       offset%ZS_R06_SECTOR || !remaining || remaining%frame) return 0;
++    uint32_t n=cluster-offset%cluster;
++    if(n>ZS_R06_PAGE) n=ZS_R06_PAGE;
++    if(n>remaining) n=remaining;
++    return n%frame?0:n;
++}
++/* Aligned mode is optional: ordinary 44-byte WAV and odd-sector payload
++ * remain on the existing R04 path, separately qualified, never rewritten.
++ * A read plan is valid only for a complete quantum of room. */
++static inline uint32_t zs_r06_read_plan(uint32_t start,uint32_t size,
++        uint32_t pos,uint32_t cluster,uint32_t frame,uint32_t room) {
++    if(start%512u || size%512u || pos>=size || pos>UINT32_MAX-start ||
++       size>UINT32_MAX-start || pos%512u) return 0;
++    uint32_t n=zs_r06_quantum(start+pos,size-pos,cluster,frame);
++    return n<=room?n:0;
++}
++/* Capture must wait for entire planned quantum during PLAY.
++ * The final arbitrary tail belongs to the existing STOP/finalization path.
++ * Header + payload is checked before addition, no fixed reservation policy. */
++static inline uint32_t zs_r06_write_plan(uint32_t header,uint32_t written,
++        uint32_t cluster,uint32_t frame,uint32_t available) {
++    if(header%512u || written%512u || written>UINT32_MAX-header ||
++       (frame!=2u && frame!=4u)) return 0;
++    uint32_t offset=header+written;
++    uint32_t left=(UINT32_MAX-offset);
++    left-=left%frame;
++    uint32_t n=zs_r06_quantum(offset,left,cluster,frame);
++    if(n%512u) return 0; /* no partial sector during PLAY */
++    return n<=available?n:0;
++}
++#endif
