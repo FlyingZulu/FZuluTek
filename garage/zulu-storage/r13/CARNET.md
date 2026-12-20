@@ -1,0 +1,2 @@
+# ZS-R13-20261220
+Ouverture 2026-12-20T21:54:52.122Z UTC — ChatGPT. Accord pilote qualification native, préparation FM1/Bruit!Bruit! MK2, DSP/RAM en charge simultanée sans régression. Parent R12 050b54f861b5990324721bfe14ff58b8906c730c. R10 témoin; R12 26/52 candidat. Registre, Vigie, passation et santé relus : EAST R02 demande rapprochement FLY, FLY R09 non admis; WEST R30 D2 et cadence distincts; Bribri convergence R07 non admise, MK2 jamais compilée. Sons/owners/production intacts, aucune fusion, APK ni flash. Bancs Pi32v2/JIT et hôte distincts; pas de test physique.
