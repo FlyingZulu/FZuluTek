@@ -1,0 +1,2 @@
+SPSC 1048576 exact words, wrap/refusal/empty/full PASS
+R30 vs fast exact 2609572 Q23 words / 40000 blocks, phases/state/clip/refusal PASS

@@ -1,0 +1,20 @@
+note: fm1.toml turns on USB audio options without usb_serial = true: a computer keeps treating this firmware as the same device as before (Windows binds drivers by VID/PID/serial); set usb_serial = true so the configuration is part of the serial
+In file included from east-boost-r03-input/sdk-link/device/unity.c:757:
+east-boost-r03-input/sdk-link/device/main_fm1.c:1503:14: warning: unused variable 'supply_t' [-Wunused-variable]
+    uint32_t supply_t = 0;                          /* (the supply's: plat_battery_charging) */
+             ^
+1 warning generated.
+boost-r14-input/runs/ramcode4096/witness/build/o2/east_bridge.o: In function `r14_service':
+boost-r14-input/runs/ramcode4096/witness/east/bridge.c:(.text.r14_service+0x6e): relocation truncated to fit: R_PI32V2_LONG_JUMP_23M2 against symbol `r14_fast_required' defined in .app_ram section in boost-r14-input/runs/ramcode4096/witness/build/o2/east_cadence_fast.o
+warning: /workspace/scratch/46d58a7f8491/boost-r14-input/runs/ramcode4096/witness/fm1.toml has no author, licence, tagline, description, tags, install, repo, screenshot: firmware.json goes without them, and a release build refuses (docs/FIRMWARE-JSON.md)
+font T: BarlowSemiCondensed-SemiBold.ttf 10px h 12, digit adv 5, 3600 B
+font XS: BarlowSemiCondensed-SemiBold.ttf 12px h 15, digit adv 6, 7005 B
+font S: BarlowSemiCondensed-Medium.ttf 15px h 16, digit adv 7, 8576 B
+font B: BarlowSemiCondensed-Bold.ttf 15px h 16, digit adv 8, 8752 B
+font M: BarlowSemiCondensed-SemiBold.ttf 23px h 24, digit adv 12, 11832 B
+font L: BarlowSemiCondensed-Bold.ttf 31px h 32, digit adv 16, 19776 B
+font set barlow: 60782 B (approx)
+words: 1 own + 51 common -> /workspace/scratch/46d58a7f8491/boost-r14-input/runs/ramcode4096/witness/web/words/acab1c142c.json (1008 B)
+loader: image 16048 B at 0x1c0a800, bss end 0x1c15fb0
+loader: ota.bin 13739 B
+build: pi32v2/bin/ld failed

@@ -1,0 +1,548 @@
+
+=== base
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 125492 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 25772 B of 98304; pool 195780 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    D90A37E8  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.769058413980587)x real time; 2646528 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 10334 decodes for 10833200000 instructions
+loop skip: 0.0% of cycles (3394 probes, 0 found a loop)
+60000 ms emulated at 240 MHz in 21.66 s wall: 2.77x real time, 500.2 M instructions/s, 25% of cycles skipped as idle
+
+=== base-360
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 125492 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 25772 B of 98304; pool 195780 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    D90A37E8  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.064853604966364)x real time; 2646528 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 10334 decodes for 11221300000 instructions
+loop skip: 0.0% of cycles (5115 probes, 0 found a loop)
+60000 ms emulated at 360 MHz in 29.11 s wall: 2.06x real time, 385.5 M instructions/s, 48% of cycles skipped as idle
+
+=== drain180
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 125572 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 25772 B of 98304; pool 195780 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    7A387880  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.757120740216964)x real time; 2779136 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 10355 decodes for 10930700000 instructions
+loop skip: 0.0% of cycles (3566 probes, 0 found a loop)
+63007 ms emulated at 240 MHz in 22.71 s wall: 2.77x real time, 481.2 M instructions/s, 28% of cycles skipped as idle
+
+=== drain180-360
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 125572 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 25772 B of 98304; pool 195780 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    7A387880  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.692245875825265)x real time; 2779136 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 10353 decodes for 11336100000 instructions
+loop skip: 0.0% of cycles (5373 probes, 0 found a loop)
+63009 ms emulated at 360 MHz in 23.39 s wall: 2.69x real time, 484.6 M instructions/s, 50% of cycles skipped as idle
+
+=== lean1024
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147852 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 199884 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    718C274A  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.403019176451766)x real time; 528640 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11023 decodes for 2065200000 instructions
+loop skip: 0.0% of cycles (677 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 4.77 s wall: 2.51x real time, 432.8 M instructions/s, 28% of cycles skipped as idle
+
+=== lean2048
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147852 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 203980 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    20E4BC3F  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.4173669311186887)x real time; 528896 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11023 decodes for 2065700000 instructions
+loop skip: 0.0% of cycles (677 probes, 0 found a loop)
+12001 ms emulated at 240 MHz in 4.75 s wall: 2.53x real time, 435.3 M instructions/s, 28% of cycles skipped as idle
+
+=== lean4096
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147852 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 212172 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    CD2BFD2B  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.296243820521475)x real time; 528640 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11181 decodes for 2199100000 instructions
+loop skip: 0.0% of cycles (676 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 4.98 s wall: 2.41x real time, 441.2 M instructions/s, 24% of cycles skipped as idle
+
+=== mac1024
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    64-bit multiplies inlined beside loads (felucca-bsp docs/CPU.md: may corrupt a register; move them out of line): r14_fast_process
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147676 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 199884 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    D751EFBB  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.077364619071174)x real time; 528896 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 10941 decodes for 2103000000 instructions
+loop skip: 0.0% of cycles (676 probes, 0 found a loop)
+12001 ms emulated at 240 MHz in 5.62 s wall: 2.13x real time, 373.9 M instructions/s, 27% of cycles skipped as idle
+
+=== mac4096
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    64-bit multiplies inlined beside loads (felucca-bsp docs/CPU.md: may corrupt a register; move them out of line): r14_fast_process
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147676 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 212172 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    0240D603  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(1.829400305312043)x real time; 528896 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11093 decodes for 2213400000 instructions
+loop skip: 0.0% of cycles (676 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 6.40 s wall: 1.87x real time, 345.6 M instructions/s, 23% of cycles skipped as idle
+
+=== queue-fast
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 146876 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28260 B of 98304; pool 199884 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    DE4682A4  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.2027731539477755)x real time; 528640 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 10743 decodes for 2102700000 instructions
+loop skip: 0.0% of cycles (676 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 5.35 s wall: 2.24x real time, 392.7 M instructions/s, 27% of cycles skipped as idle
+
+=== queue-fast2048
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 146892 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 203980 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    CDD892A1  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.5352383098013496)x real time; 528640 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 10746 decodes for 2105800000 instructions
+loop skip: 0.0% of cycles (676 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 4.63 s wall: 2.59x real time, 454.9 M instructions/s, 27% of cycles skipped as idle
+
+=== queue-fast256
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 146876 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 199884 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    37085E45  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(1.98042777937145)x real time; 528896 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 10746 decodes for 2105400000 instructions
+loop skip: 0.0% of cycles (676 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 6.06 s wall: 1.98x real time, 347.7 M instructions/s, 27% of cycles skipped as idle
+
+=== queue-fast4096
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 146892 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 212172 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    70976136  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.183059288334068)x real time; 528640 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 10898 decodes for 2304800000 instructions
+loop skip: 0.0% of cycles (679 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 5.38 s wall: 2.23x real time, 428.4 M instructions/s, 20% of cycles skipped as idle
+
+=== queue-ref
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 146748 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28100 B of 98304; pool 199884 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    AD055BAE  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.378645837945113)x real time; 528640 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 10715 decodes for 2101300000 instructions
+loop skip: 0.0% of cycles (677 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 4.86 s wall: 2.47x real time, 432.6 M instructions/s, 27% of cycles skipped as idle
+
+=== queue-ref256
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 146748 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28612 B of 98304; pool 199884 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    8F5764C7  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.7450022971564203)x real time; 528640 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 10717 decodes for 2109900000 instructions
+loop skip: 0.0% of cycles (677 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 4.23 s wall: 2.84x real time, 498.5 M instructions/s, 27% of cycles skipped as idle
+
+=== ramcode4096
+build.log
+boost-r14-input/runs/ramcode4096/witness/east/bridge.c:(.text.r14_service+0x6e): relocation truncated to fit: R_PI32V2_LONG_JUMP_23M2 against symbol `r14_fast_required' defined in .app_ram section in boost-r14-input/runs/ramcode4096/witness/build/o2/east_cadence_fast.o
+
+=== ramtable1024
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147772 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 219884 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    CA24A6AD  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.411237815885286)x real time; 528896 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11007 decodes for 2103700000 instructions
+loop skip: 0.0% of cycles (678 probes, 0 found a loop)
+12001 ms emulated at 240 MHz in 4.82 s wall: 2.49x real time, 436.8 M instructions/s, 27% of cycles skipped as idle
+
+=== ramtable4096
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147772 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 232172 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    6EF92A54  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.2974031555101764)x real time; 528640 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11159 decodes for 2239200000 instructions
+loop skip: 0.0% of cycles (680 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 5.06 s wall: 2.37x real time, 442.8 M instructions/s, 22% of cycles skipped as idle
+
+=== srcwet
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 146232 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 27548 B of 98304; pool 195780 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    08D74732  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.46350108427137)x real time; 528640 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 10715 decodes for 2484800000 instructions
+loop skip: 0.0% of cycles (666 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 4.71 s wall: 2.55x real time, 527.3 M instructions/s, 14% of cycles skipped as idle
+
+=== v2-fast1024
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147756 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 199884 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    0C98C7A5  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(1.9590919610399093)x real time; 528896 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11003 decodes for 2103600000 instructions
+loop skip: 0.0% of cycles (677 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 5.99 s wall: 2.00x real time, 351.1 M instructions/s, 27% of cycles skipped as idle
+
+=== v2-fast4096
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147756 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 212172 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    75C54F3C  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(1.8473847802848162)x real time; 528896 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11155 decodes for 2239300000 instructions
+loop skip: 0.0% of cycles (677 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 6.21 s wall: 1.93x real time, 360.6 M instructions/s, 22% of cycles skipped as idle
+
+=== v2-fast4096-long
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147756 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 212172 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    75C54F3C  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.264506529232178)x real time; 2646528 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11163 decodes for 11560700000 instructions
+loop skip: 0.0% of cycles (3407 probes, 0 found a loop)
+60000 ms emulated at 240 MHz in 26.35 s wall: 2.28x real time, 438.8 M instructions/s, 20% of cycles skipped as idle
+
+=== v2-fast4096extra2
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147756 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 212172 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    BEB6B5D7  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.0845367489898776)x real time; 528896 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11005 decodes for 2102600000 instructions
+loop skip: 0.0% of cycles (676 probes, 0 found a loop)
+12001 ms emulated at 240 MHz in 5.75 s wall: 2.09x real time, 365.7 M instructions/s, 27% of cycles skipped as idle
+
+=== warm1024
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147756 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 199884 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    25E0A3C8  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.4194732816827567)x real time; 528896 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11005 decodes for 2090500000 instructions
+loop skip: 0.0% of cycles (677 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 4.82 s wall: 2.49x real time, 433.4 M instructions/s, 27% of cycles skipped as idle
+
+=== warm1024-360
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147756 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 199884 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    25E0A3C8  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.3655275565847926)x real time; 528896 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11005 decodes for 2178200000 instructions
+loop skip: 0.0% of cycles (1018 probes, 0 found a loop)
+12000 ms emulated at 360 MHz in 5.00 s wall: 2.40x real time, 435.6 M instructions/s, 50% of cycles skipped as idle
+
+=== warm2048
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147756 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 203980 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    6B80C8AD  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.5076346138342966)x real time; 528640 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11005 decodes for 2091200000 instructions
+loop skip: 0.0% of cycles (680 probes, 0 found a loop)
+12000 ms emulated at 240 MHz in 4.67 s wall: 2.57x real time, 447.8 M instructions/s, 27% of cycles skipped as idle
+
+=== warm2048-360
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147756 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 203980 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    6B80C8AD  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.052499427445955)x real time; 528896 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 10999 decodes for 2367100000 instructions
+loop skip: 0.0% of cycles (1017 probes, 0 found a loop)
+12000 ms emulated at 360 MHz in 5.79 s wall: 2.07x real time, 409.0 M instructions/s, 45% of cycles skipped as idle
+
+=== warm2048-360-180a
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147804 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 203980 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    8B452098  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(1.7116872638856033)x real time; 2646528 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11021 decodes for 12230800000 instructions
+loop skip: 0.0% of cycles (5118 probes, 0 found a loop)
+60000 ms emulated at 360 MHz in 34.83 s wall: 1.72x real time, 351.2 M instructions/s, 43% of cycles skipped as idle
+
+=== warm2048-360-drain
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147852 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 203980 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    DD057504  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.683614743674427)x real time; 2822912 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11036 decodes for 12362600000 instructions
+loop skip: 0.0% of cycles (5460 probes, 0 found a loop)
+64001 ms emulated at 360 MHz in 23.73 s wall: 2.70x real time, 520.9 M instructions/s, 46% of cycles skipped as idle
+
+=== warm2048-360-long
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147756 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 203980 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    6B80C8AD  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(1.8316183206985495)x real time; 2646528 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11007 decodes for 12223500000 instructions
+loop skip: 0.0% of cycles (5116 probes, 0 found a loop)
+60000 ms emulated at 360 MHz in 32.67 s wall: 1.84x real time, 374.1 M instructions/s, 43% of cycles skipped as idle
+
+=== warm3072-360
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147804 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 212172 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    DD9ABFEF  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.0509900029271115)x real time; 528896 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11013 decodes for 2368700000 instructions
+loop skip: 0.0% of cycles (1018 probes, 0 found a loop)
+12000 ms emulated at 360 MHz in 5.69 s wall: 2.11x real time, 416.1 M instructions/s, 45% of cycles skipped as idle
+
+=== warm3072-360-drain
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147852 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 212172 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    413EDF1F  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(1.9328690439202905)x real time; 2823168 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11036 decodes for 12362600000 instructions
+loop skip: 0.0% of cycles (5459 probes, 0 found a loop)
+64008 ms emulated at 360 MHz in 32.98 s wall: 1.94x real time, 374.8 M instructions/s, 46% of cycles skipped as idle
+
+=== warm4096-360-drain
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147852 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 212172 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    8A1B63B8  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.3033787279539752)x real time; 2822912 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11036 decodes for 12362600000 instructions
+loop skip: 0.0% of cycles (5460 probes, 0 found a loop)
+64003 ms emulated at 360 MHz in 27.67 s wall: 2.31x real time, 446.8 M instructions/s, 46% of cycles skipped as idle
+
+=== warm4096-360-fault
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147804 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28776 B of 98304; pool 212172 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    CF289546  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.058957652280485)x real time; 528896 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11016 decodes for 2213600000 instructions
+loop skip: 0.0% of cycles (1018 probes, 0 found a loop)
+12000 ms emulated at 360 MHz in 5.66 s wall: 2.12x real time, 390.9 M instructions/s, 49% of cycles skipped as idle
+
+=== warm4096-360-nom
+build.log
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 147756 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 28772 B of 98304; pool 212172 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    D57534F2  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+jit.log
+steady: Some(2.1443804724522644)x real time; 2646528 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 11007 decodes for 12224300000 instructions
+loop skip: 0.0% of cycles (5117 probes, 0 found a loop)
+60000 ms emulated at 360 MHz in 27.84 s wall: 2.16x real time, 439.1 M instructions/s, 43% of cycles skipped as idle

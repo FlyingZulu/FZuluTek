@@ -1,0 +1,6 @@
+34 native runs, all oracle prefixes and memory bounds verified. 240MHz queue not admitted; 360MHz diagnostic only.
+warm2048-360-long PASS queue min 256 underruns 0 PCM empty 0 pending REC 1024 RAM 236160
+warm2048-360-180a PASS queue min 256 underruns 0 PCM empty 0 pending REC 1024 RAM 236160
+warm2048-360-drain PASS queue min 256 underruns 0 PCM empty 0 pending REC 0 RAM 236160
+warm3072-360-drain PASS queue min 256 underruns 0 PCM empty 0 pending REC 0 RAM 244352
+warm4096-360-drain PASS queue min 256 underruns 0 PCM empty 0 pending REC 0 RAM 244352
