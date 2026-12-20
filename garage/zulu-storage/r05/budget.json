@@ -1,0 +1,254 @@
+[
+  {
+    "tracks": 2,
+    "header": 512,
+    "cluster": 4096,
+    "page": 4096,
+    "policy": "fixed",
+    "commands": 10108,
+    "sectors": 41344,
+    "modelDataSeconds": 26.737,
+    "occupancyPct": 44.56,
+    "read": {
+      "calls": 1292,
+      "commands": 2470,
+      "sectors": 10336
+    },
+    "write": {
+      "calls": 2584,
+      "commands": 5168,
+      "sectors": 20672
+    }
+  },
+  {
+    "tracks": 2,
+    "header": 512,
+    "cluster": 4096,
+    "page": 4096,
+    "policy": "boundary",
+    "commands": 5301,
+    "sectors": 41344,
+    "modelDataSeconds": 23.853,
+    "occupancyPct": 39.75,
+    "read": {
+      "calls": 1358,
+      "commands": 1358,
+      "sectors": 10336
+    },
+    "write": {
+      "calls": 2585,
+      "commands": 2585,
+      "sectors": 20672
+    }
+  },
+  {
+    "tracks": 2,
+    "header": 4096,
+    "cluster": 4096,
+    "page": 4096,
+    "policy": "fixed",
+    "commands": 7524,
+    "sectors": 41344,
+    "modelDataSeconds": 25.186,
+    "occupancyPct": 41.98,
+    "read": {
+      "calls": 1292,
+      "commands": 2470,
+      "sectors": 10336
+    },
+    "write": {
+      "calls": 2584,
+      "commands": 2584,
+      "sectors": 20672
+    }
+  },
+  {
+    "tracks": 2,
+    "header": 512,
+    "cluster": 8192,
+    "page": 4096,
+    "policy": "boundary",
+    "commands": 5301,
+    "sectors": 41344,
+    "modelDataSeconds": 23.853,
+    "occupancyPct": 39.75,
+    "read": {
+      "calls": 1358,
+      "commands": 1358,
+      "sectors": 10336
+    },
+    "write": {
+      "calls": 2585,
+      "commands": 2585,
+      "sectors": 20672
+    }
+  },
+  {
+    "tracks": 2,
+    "header": 512,
+    "cluster": 8192,
+    "page": 8192,
+    "policy": "boundary",
+    "commands": 2651,
+    "sectors": 41344,
+    "modelDataSeconds": 22.263,
+    "occupancyPct": 37.1,
+    "read": {
+      "calls": 679,
+      "commands": 679,
+      "sectors": 10336
+    },
+    "write": {
+      "calls": 1293,
+      "commands": 1293,
+      "sectors": 20672
+    }
+  },
+  {
+    "tracks": 2,
+    "header": 512,
+    "cluster": 16384,
+    "page": 16384,
+    "policy": "boundary",
+    "commands": 1401,
+    "sectors": 41344,
+    "modelDataSeconds": 21.513,
+    "occupancyPct": 35.85,
+    "read": {
+      "calls": 377,
+      "commands": 377,
+      "sectors": 10336
+    },
+    "write": {
+      "calls": 647,
+      "commands": 647,
+      "sectors": 20672
+    }
+  },
+  {
+    "tracks": 4,
+    "header": 512,
+    "cluster": 4096,
+    "page": 4096,
+    "policy": "fixed",
+    "commands": 15048,
+    "sectors": 62016,
+    "modelDataSeconds": 40.037,
+    "occupancyPct": 66.73,
+    "read": {
+      "calls": 1292,
+      "commands": 2470,
+      "sectors": 10336
+    },
+    "write": {
+      "calls": 2584,
+      "commands": 5168,
+      "sectors": 20672
+    }
+  },
+  {
+    "tracks": 4,
+    "header": 512,
+    "cluster": 4096,
+    "page": 4096,
+    "policy": "boundary",
+    "commands": 8017,
+    "sectors": 62016,
+    "modelDataSeconds": 35.818,
+    "occupancyPct": 59.7,
+    "read": {
+      "calls": 1358,
+      "commands": 1358,
+      "sectors": 10336
+    },
+    "write": {
+      "calls": 2585,
+      "commands": 2585,
+      "sectors": 20672
+    }
+  },
+  {
+    "tracks": 4,
+    "header": 4096,
+    "cluster": 4096,
+    "page": 4096,
+    "policy": "fixed",
+    "commands": 12464,
+    "sectors": 62016,
+    "modelDataSeconds": 38.486,
+    "occupancyPct": 64.14,
+    "read": {
+      "calls": 1292,
+      "commands": 2470,
+      "sectors": 10336
+    },
+    "write": {
+      "calls": 2584,
+      "commands": 2584,
+      "sectors": 20672
+    }
+  },
+  {
+    "tracks": 4,
+    "header": 512,
+    "cluster": 8192,
+    "page": 4096,
+    "policy": "boundary",
+    "commands": 8017,
+    "sectors": 62016,
+    "modelDataSeconds": 35.818,
+    "occupancyPct": 59.7,
+    "read": {
+      "calls": 1358,
+      "commands": 1358,
+      "sectors": 10336
+    },
+    "write": {
+      "calls": 2585,
+      "commands": 2585,
+      "sectors": 20672
+    }
+  },
+  {
+    "tracks": 4,
+    "header": 512,
+    "cluster": 8192,
+    "page": 8192,
+    "policy": "boundary",
+    "commands": 4009,
+    "sectors": 62016,
+    "modelDataSeconds": 33.413,
+    "occupancyPct": 55.69,
+    "read": {
+      "calls": 679,
+      "commands": 679,
+      "sectors": 10336
+    },
+    "write": {
+      "calls": 1293,
+      "commands": 1293,
+      "sectors": 20672
+    }
+  },
+  {
+    "tracks": 4,
+    "header": 512,
+    "cluster": 16384,
+    "page": 16384,
+    "policy": "boundary",
+    "commands": 2155,
+    "sectors": 62016,
+    "modelDataSeconds": 32.301,
+    "occupancyPct": 53.84,
+    "read": {
+      "calls": 377,
+      "commands": 377,
+      "sectors": 10336
+    },
+    "write": {
+      "calls": 647,
+      "commands": 647,
+      "sectors": 20672
+    }
+  }
+]
