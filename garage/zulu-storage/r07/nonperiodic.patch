@@ -1,0 +1,50 @@
+--- a/witness/app.c
++++ b/witness/app.c
+@@ -18,7 +18,7 @@
+ static const char *names[]={"S0.WAV","S1.WAV","S2.WAV","S3.WAV"};
+ static int32_t signed_pcm(const uint8_t *p){unsigned v=p[0]|((unsigned)p[1]<<8);return v>=32768?(int32_t)v-65536:(int32_t)v;}
+ static void to_pcm(uint8_t *p,int32_t x){uint16_t v=(uint16_t)x;p[0]=(uint8_t)v;p[1]=(uint8_t)(v>>8);}
+-static int32_t fixture_word(unsigned t,unsigned f){return (int32_t)((t+1)*1000u)+(int32_t)(f%256u)-128;}
++static int32_t fixture_word(unsigned t,unsigned f){f%=35072u;return (int32_t)((t+1)*1000u)+(int32_t)((f*17u+(f>>8)*29u+t*73u)%511u)-255;}
+ void app_init(void){zb_init(&storage);za_init(&running,0);za_init(&blocks,0);za_init(&empty_blocks,0);za_init(&wrong,0);za_init(&push_fail,0);za_init(&panic_req,0);stage=W_NORMAL;}
+ static void loss(void){zs_worker_media_lost(&storage,voice);stage=W_LOST;}
+ static void stop(void){
+--- a/fixture.c
++++ b/fixture.c
+@@ -4,6 +4,8 @@
+ #undef main
+ static void p16_test(uint8_t *p,uint16_t v){p[0]=v;p[1]=v>>8;}
+ static void p32_test(uint8_t *p,uint32_t v){p16_test(p,v);p16_test(p+2,v>>16);}
++static unsigned word(unsigned t,unsigned f){f%=35072u;return (t+1)*1000u+((f*17u+(f>>8)*29u+t*73u)%511u)-255u;}
++static unsigned mix(unsigned tracks,unsigned f){unsigned s=0;for(unsigned t=0;t<tracks;t++)s+=word(t,f);return s;}
+ int main(int argc,char **argv){
+     if(argc<3||argc>4)return 1;
+     unsigned large=strstr(argv[1],"4k")!=0;
+@@ -27,8 +29,7 @@
+             memcpy(h+header-8,"data",4);p32_test(h+header-4,frames*2);
+             CHECK(f_open(&f,name,FA_CREATE_NEW|FA_WRITE)==FR_OK);
+             CHECK(f_write(&f,h,header,&n)==FR_OK&&n==header);
+-            for(unsigned i=0;i<256;i++)p16_test(b+2*i,(t+1)*1000+i-128);
+-            for(unsigned k=0;k<frames/256;k++)CHECK(f_write(&f,b,512,&n)==FR_OK&&n==512);
++            for(unsigned k=0;k<frames/256;k++){for(unsigned i=0;i<256;i++)p16_test(b+2*i,word(t,k*256+i));CHECK(f_write(&f,b,512,&n)==FR_OK&&n==512);}
+             CHECK(f_close(&f)==FR_OK);
+         }
+         io=fopen(argv[2],"wb");CHECK(io&&fwrite(sdm.img,512,sdm.sectors,io)==sdm.sectors);if(io)fclose(io);
+@@ -40,7 +41,7 @@
+             CHECK(f_size(&f)==header+256*137*2&&f_lseek(&f,header)==FR_OK);
+             for(unsigned k=0;k<137;k++){
+                 CHECK(f_read(&f,b,512,&got)==FR_OK&&got==512);
+-                for(unsigned i=0;i<256;i++)CHECK((unsigned)(b[2*i]|b[2*i+1]<<8)==(t+1)*1000+i-128);
++                for(unsigned i=0;i<256;i++)CHECK((unsigned)(b[2*i]|b[2*i+1]<<8)==word(t,k*256+i));
+             }CHECK(f_close(&f)==FR_OK);
+         }
+         CHECK(f_open(&f,"CAP0.WAV",FA_READ)==FR_OK);
+@@ -51,7 +52,7 @@
+         CHECK(declared==bytes);
+         for(unsigned k=0;k<frames/256;k++){
+             CHECK(f_read(&f,b,1024,&got)==FR_OK&&got==1024);
+-            for(unsigned i=0;i<256;i++)for(unsigned c=0;c<2;c++)CHECK((unsigned)(b[4*i+2*c]|b[4*i+2*c+1]<<8)==tracks*(tracks+1)*500+tracks*i-128*tracks);
++            for(unsigned i=0;i<256;i++)for(unsigned c=0;c<2;c++)CHECK((unsigned)(b[4*i+2*c]|b[4*i+2*c+1]<<8)==mix(tracks,k*256+i));
+         }
+         CHECK(f_close(&f)==FR_OK);
+         CHECK(f_stat("CAP0.PART",&st)==FR_NO_FILE);
