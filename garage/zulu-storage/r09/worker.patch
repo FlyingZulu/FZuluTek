@@ -1,0 +1,42 @@
+--- a/app.c
++++ b/app.c
+@@ -29,7 +29,7 @@
+ /* Memory-only diagnostic backend: native JIT does NOT emulate a USB disk.
+  * Prime and refill the real R07 rings using a periodic fixture; retire
+  * captured bytes to staging. No FatFs timing or hardware inference. */
+-static volatile uint32_t r09_drained, r09_hash=2166136261u,r09_whole_peak,r09_feed_peak,r09_whole_over;
++static volatile uint32_t r09_drained, r09_hash=2166136261u,r09_whole_peak,r09_feed_peak,r09_whole_over,r09_worker_calls,r09_ready;
+ static void mem_service(void){
+     for(unsigned t=0;t<tracks;t++){
+         zb_ring *r=&storage.reader[t].ring;
+@@ -55,7 +55,7 @@
+     storage.recorder.opened=1;storage.recorder.channels=2;storage.recorder.rate=44100;
+     for(unsigned j=0;j<4;j++)mem_service();
+     if(!r08_fx_start(R08_FX)){r08_badfx++;return;}
+-    r08_fxbytes=r08_fx_bytes();stage=W_ACTIVE;za_store(&running,1);
++    r08_fxbytes=r08_fx_bytes();r09_ready=1;
+ }
+ #endif
+ void app_init(void){zb_init(&storage);za_init(&running,0);za_init(&blocks,0);za_init(&empty_blocks,0);za_init(&wrong,0);za_init(&push_fail,0);za_init(&panic_req,0);stage=W_NORMAL;
+@@ -109,6 +109,11 @@
+ }
+ void app_loop(void){
+ #ifndef PLAT_HOST
++    if(r09_ready){
++        if(!za_load(&running)){stage=W_ACTIVE;za_store(&running,1);}
++        uint32_t t=plat_ticks24();mem_service();uint32_t elapsed=plat_ticks24()-t;
++        if(elapsed>r09_feed_peak)r09_feed_peak=elapsed;r09_worker_calls++;
++    }
+     return;
+ #endif
+     int msg=plat_usb_host_msg();
+@@ -125,8 +130,7 @@
+ void app_render(int32_t *lr,uint32_t n,uint32_t master_q12){
+     #ifndef PLAT_HOST
+     uint32_t whole_start=plat_ticks24();
+-    if(za_load(&running))mem_service();
+-    uint32_t feed=plat_ticks24()-whole_start;if(feed>r09_feed_peak)r09_feed_peak=feed;
++    /* Normal callback stays separate from memory worker. */
+ #endif
+     uint32_t start=plat_ticks24();unsigned i,t;memset(lr,0,n*2*sizeof(*lr));
+     if(!za_load(&running)||n>APP_BLOCK)return;
