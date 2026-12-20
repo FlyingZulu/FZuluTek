@@ -1,0 +1,4 @@
+rate=44100 blackout=1600 frames=529152 exact=65536 overflow=1 max_slots=8 pool_B=524544 callback_peak_ns=3482983 callback_mean_ns=15723 consumer_cpu_ns=129004588 host_rss_KiB=5248
+rate=44100 blackout=800 frames=529152 exact=529152 overflow=0 max_slots=4 pool_B=524544 callback_peak_ns=1935803 callback_mean_ns=18123 consumer_cpu_ns=175610125 host_rss_KiB=5248
+rate=48000 blackout=1600 frames=576000 exact=65536 overflow=1 max_slots=8 pool_B=524544 callback_peak_ns=1237960 callback_mean_ns=6674 consumer_cpu_ns=118015486 host_rss_KiB=5632
+rate=48000 blackout=800 frames=576000 exact=576000 overflow=0 max_slots=4 pool_B=524544 callback_peak_ns=829151 callback_mean_ns=8802 consumer_cpu_ns=173035262 host_rss_KiB=5632
