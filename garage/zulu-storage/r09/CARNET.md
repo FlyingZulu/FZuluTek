@@ -1,0 +1,2 @@
+# ZS-R09-20261220
+Ouverture 2026-12-20T17:20:32.100Z UTC — ChatGPT, accord pilote résolution cadence native et charge simultanée sans régression. Parent R08 2aa99fa7259e3d29acda177bde01f241e80973ba; règles, passation, santé, journal, Vigie et journal Bribri relus. Candidats Garage seuls; aucune modification de moteur, firmware de production, qualité, flash ou main. D'abord isoler le compteur JIT, puis reproduire et tester la charge. Résultats négatifs conservés.
