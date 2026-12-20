@@ -1,0 +1,3 @@
+# Carnet Zulu Storage R01
+
+- 2026-12-20T01:54:51+01:00 — début mesuré lors de la lecture des règles et du périmètre. Agent ChatGPT ; feu vert Flying Zulu « Rassemblé tout ce qui est utile et go ». Base Garage R39 `c81270c2a40345b74423cc855ab919f728b98e5f`, branche dédiée `garage/zulu-storage-r01` ; aucune modification des moteurs, ports, firmwares, APK ou références. Registre README, passation, santé, journal, mission Vigie, fiche d’intervention, méthodes et contrat Atelier consultés ; R39 et ses refus préservés. Recherche USB storage dans les dépôts Zulu sans correspondance retournée (non exhaustive). Travaux FX séparés, non recouverts. Étude des sources externes et banc hôte uniquement ; physique à qualifier.
