@@ -1,0 +1,3 @@
+# Zulu Storage R02 — carnet
+
+2026-12-20T05:07:59+01:00 — Agent ChatGPT. Feu vert « Commence le projet dès maintenant ». Base R01 5af1ca75affe609e91203909932cad848d62454d, branche isolée garage/zulu-storage-r02. Règles, passation, journal, santé et méthode relus ; morph KIT Bribri R04 exclusif à Bribri, autres travaux audio/UI indépendants. Objectif : exécuter tests C authentiques du donneur, réaliser adaptateur de streaming hôte isolé, mesures et préparation raccord. Pas de changement moteurs/ports existants/APK/firmware, ni flash. Première tentative Git proxy : certificat non reconnu, puis authentification requise avec CA ; passer par connecteur et contrôler SHA blobs, sans contourner l'authentification.
