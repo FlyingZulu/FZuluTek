@@ -1,0 +1,291 @@
+R11 — preuves brutes; contrôle hôte et JIT synthétique distincts.
+=== NATIVE r11/compact110
+  ok    image 120388 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 160932 B of 344064
+{"emulatedMs":60000,"wallSeconds":28.7000023,"realtime":2.090592166956028,"audioFrames":2646528,"steadyRealtime":2.0851884657241047,"starvedHalves":0}
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 10215, "bytes_pending": 0, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10293, 4210, 400829, 1, 0, 597269, 3167, 3931, 2774, 1, 5, 0], "hash_exact": true, "hash_expected": 1301756209, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10215, "r08_fxbytes": 3200, "r08_fxpeak": 35461, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61342, "r08_peak": 101042, "r09_drained": 10460160, "r09_draws": 3167, "r09_failat": 0, "r09_feed_peak": 107572, "r09_gap": 4431111, "r09_hash": 1301756209, "r09_last": 1439996677, "r09_next": 0, "r09_ready": 1, "r09_watermark": 33792, "r09_whole_over": 0, "r09_whole_peak": 101043, "r09_worker_calls": 35276, "r10_cap": 49152, "r10_readmin": 7168, "r10_water": 33792, "r11_lcd_calls": 12667, "r11_stall_hits": 15057, "wrong": 0}
+=== NATIVE r11/compact180
+  ok    image 120388 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 160932 B of 344064
+{"emulatedMs":12000,"wallSeconds":5.070270572,"realtime":2.3667375990284727,"audioFrames":528896,"steadyRealtime":2.3177987104397575,"starvedHalves":0}
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 1944, "bytes_pending": 1024, "empty_blocks": 0, "fm1b_dbg": [1145194289, 2021, 4210, 76258, 1, 0, 117274, 605, 3934, 2769, 1, 3, 0], "hash_exact": true, "hash_expected": 560058557, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1943, "r08_fxbytes": 3200, "r08_fxpeak": 35461, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61342, "r08_peak": 101042, "r09_drained": 1989632, "r09_draws": 605, "r09_failat": 0, "r09_feed_peak": 107572, "r09_gap": 5827681, "r09_hash": 560058557, "r09_last": 288012592, "r09_next": 3, "r09_ready": 1, "r09_watermark": 43008, "r09_whole_over": 0, "r09_whole_peak": 101043, "r09_worker_calls": 6640, "r10_cap": 49152, "r10_readmin": 2560, "r10_water": 43008, "r11_lcd_calls": 2420, "r11_stall_hits": 3496, "wrong": 0}
+=== NATIVE r11/compact180long
+  ok    image 120388 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 160932 B of 344064
+{"emulatedMs":60000,"wallSeconds":26.153638573,"realtime":2.294135855419432,"audioFrames":2646528,"steadyRealtime":2.2848572840554477,"starvedHalves":0}
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 10215, "bytes_pending": 0, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10293, 4210, 400814, 1, 0, 597269, 3168, 3931, 2774, 1, 3, 0], "hash_exact": true, "hash_expected": 1301756209, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10215, "r08_fxbytes": 3200, "r08_fxpeak": 35461, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61342, "r08_peak": 101042, "r09_drained": 10460160, "r09_draws": 3168, "r09_failat": 0, "r09_feed_peak": 107572, "r09_gap": 6100851, "r09_hash": 1301756209, "r09_last": 1440001529, "r09_next": 2, "r09_ready": 1, "r09_watermark": 45056, "r09_whole_over": 0, "r09_whole_peak": 101043, "r09_worker_calls": 34294, "r10_cap": 49152, "r10_readmin": 1536, "r10_water": 45056, "r11_lcd_calls": 12672, "r11_stall_hits": 23396, "wrong": 0}
+=== NATIVE r11/compactnormal
+  ok    image 120308 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 160932 B of 344064
+{"emulatedMs":60000,"wallSeconds":27.616608528,"realtime":2.172605660074699,"audioFrames":2646272,"steadyRealtime":2.1678836863893047,"starvedHalves":0}
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 10215, "bytes_pending": 0, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10293, 4210, 400725, 0, 0, 597266, 3169, 3931, 2774, 1, 5, 0], "hash_exact": true, "hash_expected": 1301756209, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10215, "r08_fxbytes": 3200, "r08_fxpeak": 35461, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61341, "r08_peak": 101043, "r09_drained": 10460160, "r09_draws": 3169, "r09_failat": 0, "r09_feed_peak": 107084, "r09_gap": 1955660, "r09_hash": 1301756209, "r09_last": 1439996677, "r09_next": 3, "r09_ready": 1, "r09_watermark": 15360, "r09_whole_over": 0, "r09_whole_peak": 101044, "r09_worker_calls": 37076, "r10_cap": 49152, "r10_readmin": 16896, "r10_water": 15360, "r11_lcd_calls": 12675, "wrong": 0}
+=== NATIVE r11/control
+  ok    image 120292 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 111740 B of 344064
+{"emulatedMs":12000,"wallSeconds":4.755925846,"realtime":2.5231680199750532,"audioFrames":528896,"steadyRealtime":2.498233900797292,"starvedHalves":0}
+{"audio_cpu_pct": 67, "audio_xruns": 0, "blocks": 1950, "bytes_pending": 1926144, "empty_blocks": 13, "fm1b_dbg": [1145194289, 2028, 4210, 76231, 1, 0, 117658, 610, 3911, 2756, 1, 3, 0], "hash_exact": false, "hash_expected": 2175819017, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1950, "r08_fxbytes": 3200, "r08_fxpeak": 35501, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61267, "r08_peak": 101053, "r09_drained": 70656, "r09_draws": 610, "r09_failat": 0, "r09_feed_peak": 109929, "r09_gap": 4433251, "r09_hash": 369345465, "r09_last": 288008757, "r09_next": 2, "r09_ready": 1, "r09_watermark": 31744, "r09_whole_over": 0, "r09_whole_peak": 101054, "r09_worker_calls": 7712, "r10_cap": 32768, "r10_readmin": 0, "r10_water": 31744, "r11_lcd_calls": 610, "r11_stall_hits": 2899, "wrong": 1913855}
+=== NATIVE r11/reserve32
+  ok    image 120404 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 177276 B of 344064
+{"emulatedMs":12000,"wallSeconds":4.184623792,"realtime":2.8676412973947936,"audioFrames":528896,"steadyRealtime":2.8426467123052754,"starvedHalves":0}
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 1940, "bytes_pending": 0, "empty_blocks": 0, "fm1b_dbg": [1145194289, 2019, 4210, 76139, 1, 0, 117100, 602, 3930, 2768, 1, 3, 0], "hash_exact": true, "hash_expected": 1827838725, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1940, "r08_fxbytes": 3200, "r08_fxpeak": 35460, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61266, "r08_peak": 101054, "r09_drained": 1986560, "r09_draws": 602, "r09_failat": 0, "r09_feed_peak": 107088, "r09_gap": 4322555, "r09_hash": 1827838725, "r09_last": 288015924, "r09_next": 1, "r09_ready": 1, "r09_watermark": 31744, "r09_whole_over": 0, "r09_whole_peak": 101055, "r09_worker_calls": 6713, "r10_cap": 32768, "r10_readmin": 11264, "r10_water": 31744, "r11_lcd_calls": 2408, "r11_stall_hits": 2939, "wrong": 0}
+=== NATIVE r11/reserve32long
+  ok    image 120404 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 177276 B of 344064
+{"emulatedMs":60000,"wallSeconds":25.020418874,"realtime":2.3980413878022273,"audioFrames":2646528,"steadyRealtime":2.385511720070329,"starvedHalves":0}
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 10213, "bytes_pending": 1024, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10291, 4210, 400770, 1, 0, 597099, 3167, 3933, 2774, 1, 3, 0], "hash_exact": true, "hash_expected": 728007489, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10212, "r08_fxbytes": 3200, "r08_fxpeak": 35462, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61266, "r08_peak": 101054, "r09_drained": 10457088, "r09_draws": 3167, "r09_failat": 0, "r09_feed_peak": 107088, "r09_gap": 4322555, "r09_hash": 728007489, "r09_last": 1440000640, "r09_next": 1, "r09_ready": 1, "r09_watermark": 31744, "r09_whole_over": 0, "r09_whole_peak": 101055, "r09_worker_calls": 35287, "r10_cap": 32768, "r10_readmin": 11264, "r10_water": 31744, "r11_lcd_calls": 12668, "r11_stall_hits": 15124, "wrong": 0}
+=== NATIVE r11/reserve32normal
+  ok    image 120340 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 177276 B of 344064
+{"emulatedMs":60000,"wallSeconds":25.522564553,"realtime":2.3508609362277983,"audioFrames":2646528,"steadyRealtime":2.3445969265591056,"starvedHalves":0}
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 10212, "bytes_pending": 0, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10291, 4210, 400810, 1, 0, 597095, 3165, 3933, 2774, 1, 5, 0], "hash_exact": true, "hash_expected": 728007489, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10212, "r08_fxbytes": 3200, "r08_fxpeak": 35462, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61267, "r08_peak": 101053, "r09_drained": 10457088, "r09_draws": 3165, "r09_failat": 0, "r09_feed_peak": 106606, "r09_gap": 1946932, "r09_hash": 728007489, "r09_last": 1439998840, "r09_next": 3, "r09_ready": 1, "r09_watermark": 14336, "r09_whole_over": 0, "r09_whole_peak": 101054, "r09_worker_calls": 37078, "r10_cap": 32768, "r10_readmin": 22528, "r10_water": 14336, "r11_lcd_calls": 12659, "wrong": 0}
+=== NATIVE r11/reserve64
+  ok    image 120404 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 210044 B of 344064
+{"emulatedMs":12000,"wallSeconds":4.423988587,"realtime":2.7124843936673564,"audioFrames":528896,"steadyRealtime":2.6365565794869643,"starvedHalves":0}
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 1940, "bytes_pending": 1024, "empty_blocks": 0, "fm1b_dbg": [1145194289, 2019, 4210, 76134, 1, 0, 117099, 603, 3930, 2767, 1, 3, 0], "hash_exact": true, "hash_expected": 1292137681, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1940, "r08_fxbytes": 3200, "r08_fxpeak": 35461, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61315, "r08_peak": 101054, "r09_drained": 1985536, "r09_draws": 603, "r09_failat": 0, "r09_feed_peak": 107569, "r09_gap": 4440467, "r09_hash": 1292137681, "r09_last": 288016457, "r09_next": 0, "r09_ready": 1, "r09_watermark": 33792, "r09_whole_over": 0, "r09_whole_peak": 101055, "r09_worker_calls": 6706, "r10_cap": 65536, "r10_readmin": 15360, "r10_water": 33792, "r11_lcd_calls": 2412, "r11_stall_hits": 2965, "wrong": 0}
+=== NATIVE r11/reserve64hard
+  ok    image 120404 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 210044 B of 344064
+{"emulatedMs":12001,"wallSeconds":4.183029938,"realtime":2.868973011878071,"audioFrames":528896,"steadyRealtime":2.8347158444698164,"starvedHalves":0}
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 1941, "bytes_pending": 2048, "empty_blocks": 0, "fm1b_dbg": [1145194289, 2019, 4210, 76132, 1, 0, 117101, 604, 3930, 2767, 1, 3, 0], "hash_exact": true, "hash_expected": 1292137681, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1940, "r08_fxbytes": 3200, "r08_fxpeak": 35461, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61315, "r08_peak": 101054, "r09_drained": 1985536, "r09_draws": 604, "r09_failat": 0, "r09_feed_peak": 107569, "r09_gap": 5827200, "r09_hash": 1292137681, "r09_last": 288016457, "r09_next": 1, "r09_ready": 1, "r09_watermark": 43008, "r09_whole_over": 0, "r09_whole_peak": 101055, "r09_worker_calls": 6631, "r10_cap": 65536, "r10_readmin": 11264, "r10_water": 43008, "r11_lcd_calls": 2416, "r11_stall_hits": 3509, "wrong": 0}
+=== NATIVE r11/reserve64long
+  ok    image 120404 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 210044 B of 344064
+{"emulatedMs":60000,"wallSeconds":24.51307351,"realtime":2.447673482296019,"audioFrames":2646528,"steadyRealtime":2.439082186408702,"starvedHalves":0}
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 10212, "bytes_pending": 1024, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10291, 4210, 400734, 1, 0, 597095, 3168, 3931, 2774, 1, 5, 0], "hash_exact": true, "hash_expected": 3244108949, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10212, "r08_fxbytes": 3200, "r08_fxpeak": 35461, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61315, "r08_peak": 101054, "r09_drained": 10456064, "r09_draws": 3168, "r09_failat": 0, "r09_feed_peak": 107569, "r09_gap": 5827200, "r09_hash": 3244108949, "r09_last": 1440009404, "r09_next": 3, "r09_ready": 1, "r09_watermark": 46080, "r09_whole_over": 0, "r09_whole_peak": 101055, "r09_worker_calls": 34280, "r10_cap": 65536, "r10_readmin": 9216, "r10_water": 46080, "r11_lcd_calls": 12671, "r11_stall_hits": 23575, "wrong": 0}
+=== NATIVE r11/reserve64normal
+  ok    image 120340 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 210044 B of 344064
+{"emulatedMs":60000,"wallSeconds":24.390551234,"realtime":2.4599690029293413,"audioFrames":2646528,"steadyRealtime":2.4502639886907858,"starvedHalves":0}
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 10213, "bytes_pending": 2048, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10291, 4210, 400693, 1, 0, 597097, 3165, 3931, 2774, 1, 3, 0], "hash_exact": true, "hash_expected": 3244108949, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10212, "r08_fxbytes": 3200, "r08_fxpeak": 35461, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61315, "r08_peak": 101054, "r09_drained": 10456064, "r09_draws": 3165, "r09_failat": 0, "r09_feed_peak": 107570, "r09_gap": 1946636, "r09_hash": 3244108949, "r09_last": 1440007535, "r09_next": 3, "r09_ready": 1, "r09_watermark": 15360, "r09_whole_over": 0, "r09_whole_peak": 101055, "r09_worker_calls": 37092, "r10_cap": 65536, "r10_readmin": 25088, "r10_water": 15360, "r11_lcd_calls": 12660, "wrong": 0}
+=== NATIVE r11/slice2stall
+  ok    image 120388 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 111740 B of 344064
+{"emulatedMs":12000,"wallSeconds":4.653146909,"realtime":2.5788998788733495,"audioFrames":528896,"steadyRealtime":2.5481114883429044,"starvedHalves":0}
+{"audio_cpu_pct": 67, "audio_xruns": 0, "blocks": 1946, "bytes_pending": 1926144, "empty_blocks": 7, "fm1b_dbg": [1145194289, 2025, 4209, 76016, 1, 0, 117453, 604, 3913, 2756, 1, 5, 0], "hash_exact": false, "hash_expected": 1622633361, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1946, "r08_fxbytes": 3200, "r08_fxpeak": 35474, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61264, "r08_peak": 101030, "r09_drained": 66560, "r09_draws": 604, "r09_failat": 0, "r09_feed_peak": 106334, "r09_gap": 4430568, "r09_hash": 1542597813, "r09_last": 288008712, "r09_next": 2, "r09_ready": 1, "r09_watermark": 31744, "r09_whole_over": 0, "r09_whole_peak": 101031, "r09_worker_calls": 7748, "r10_cap": 32768, "r10_readmin": 0, "r10_water": 31744, "r11_lcd_calls": 4828, "r11_stall_hits": 3047, "wrong": 1440000}
+=== NATIVE r11/slice4
+  ok    image 120260 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 111740 B of 344064
+{"emulatedMs":60000,"wallSeconds":22.053972998,"realtime":2.720598234406163,"audioFrames":2646528,"steadyRealtime":2.7093220098892052,"starvedHalves":0}
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 10223, "bytes_pending": 1024, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10300, 4210, 401132, 1, 0, 597657, 3179, 3936, 2774, 1, 3, 0], "hash_exact": true, "hash_expected": 1425886445, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10222, "r08_fxbytes": 3200, "r08_fxpeak": 35461, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61267, "r08_peak": 101053, "r09_drained": 10467328, "r09_draws": 3179, "r09_failat": 0, "r09_feed_peak": 109868, "r09_gap": 1950993, "r09_hash": 1425886445, "r09_last": 1439994359, "r09_next": 0, "r09_ready": 1, "r09_watermark": 13312, "r09_whole_over": 0, "r09_whole_peak": 101055, "r09_worker_calls": 50056, "r10_cap": 32768, "r10_readmin": 7680, "r10_water": 13312, "r11_lcd_calls": 12716, "wrong": 0}
+=== NATIVE r11/slice4stall
+  ok    image 120324 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 111740 B of 344064
+{"emulatedMs":12000,"wallSeconds":4.963787026,"realtime":2.417509038390399,"audioFrames":528896,"steadyRealtime":2.371391561009608,"starvedHalves":0}
+{"audio_cpu_pct": 67, "audio_xruns": 0, "blocks": 1950, "bytes_pending": 1926144, "empty_blocks": 7, "fm1b_dbg": [1145194289, 2028, 4210, 76188, 1, 0, 117659, 608, 3911, 2756, 1, 5, 0], "hash_exact": false, "hash_expected": 2175819017, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1950, "r08_fxbytes": 3200, "r08_fxpeak": 35503, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61267, "r08_peak": 101053, "r09_drained": 70656, "r09_draws": 608, "r09_failat": 0, "r09_feed_peak": 109929, "r09_gap": 4429487, "r09_hash": 783907989, "r09_last": 288011560, "r09_next": 0, "r09_ready": 1, "r09_watermark": 30720, "r09_whole_over": 0, "r09_whole_peak": 101054, "r09_worker_calls": 8160, "r10_cap": 32768, "r10_readmin": 0, "r10_water": 30720, "r11_lcd_calls": 2432, "r11_stall_hits": 3017, "wrong": 1920000}
+=== NATIVE r11/slice4urg
+  ok    image 120388 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 24424 B of 98304; pool 111740 B of 344064
+{"emulatedMs":12000,"wallSeconds":4.755805305,"realtime":2.523231972382015,"audioFrames":528896,"steadyRealtime":2.4607516465587222,"starvedHalves":0}
+{"audio_cpu_pct": 67, "audio_xruns": 0, "blocks": 1947, "bytes_pending": 1927168, "empty_blocks": 13, "fm1b_dbg": [1145194289, 2025, 4209, 76013, 1, 0, 117456, 605, 3912, 2755, 1, 3, 0], "hash_exact": false, "hash_expected": 1622633361, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1946, "r08_fxbytes": 3200, "r08_fxpeak": 35498, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61264, "r08_peak": 101029, "r09_drained": 66560, "r09_draws": 605, "r09_failat": 0, "r09_feed_peak": 107053, "r09_gap": 4435249, "r09_hash": 1240177069, "r09_last": 288007507, "r09_next": 1, "r09_ready": 1, "r09_watermark": 31744, "r09_whole_over": 0, "r09_whole_peak": 101031, "r09_worker_calls": 7156, "r10_cap": 32768, "r10_readmin": 0, "r10_water": 31744, "r11_lcd_calls": 2420, "r11_stall_hits": 2989, "wrong": 1914880}
+=== HOST r11/host32/
+-- r11/host32//simultaneous4-run.log
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok r10_cap == 32768 (>0)
+  ok r10_water == 28672 (>-1)
+  ok r10_readmin == 13824 (>-1)
+  ok r10_east_hash == 665956101 (>0)
+  ok r10_west_hash == 632304177 (>0)
+  ok r10_west_frames == 2282614 (>0)
+  ok r08_peak == 32437 (>0)
+  ok r08_over == 0 (>-1)
+  ok w_empty == 35 (>0)
+  ok w_push_fail == 0
+host: 63563 ms simulated, 0 blits, render 2.3% of real time (host CPU)
+exit=0
+-- r11/host32//tracks1-run.log
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok r10_cap == 65536 (>0)
+  ok r10_water == 7168 (>-1)
+  ok r10_readmin == 29184 (>-1)
+  ok r10_east_hash == 665956101 (>0)
+  ok r10_west_hash == 632304177 (>0)
+  ok r10_west_frames == 2282614 (>0)
+  ok r08_peak == 76884 (>0)
+  ok r08_over == 0 (>-1)
+  ok w_empty == 35 (>0)
+  ok w_push_fail == 0
+host: 63643 ms simulated, 0 blits, render 2.6% of real time (host CPU)
+exit=0
+-- r11/host32//tracks2-run.log
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok r10_cap == 65536 (>0)
+  ok r10_water == 15360 (>-1)
+  ok r10_readmin == 25600 (>-1)
+  ok r10_east_hash == 665956101 (>0)
+  ok r10_west_hash == 632304177 (>0)
+  ok r10_west_frames == 2282614 (>0)
+  ok r08_peak == 70296 (>0)
+  ok r08_over == 0 (>-1)
+  ok w_empty == 34 (>0)
+  ok w_push_fail == 0
+host: 63723 ms simulated, 0 blits, render 2.3% of real time (host CPU)
+exit=0
+exit=0
+capture exact frames=2653440 master bytes=10613760 originals=4 intact loss final absent
+fixture errors=0
+exit=0
+capture exact frames=2653440 master bytes=10613760 originals=4 intact loss final absent
+fixture errors=0
+exit=0
+capture exact frames=2653440 master bytes=10613760 originals=4 intact loss final absent
+fixture errors=0
+=== HOST r11/host64/
+-- r11/host64//simultaneous4-run.log
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok r10_cap == 65536 (>0)
+  ok r10_water == 31744 (>-1)
+  ok r10_readmin == 17408 (>-1)
+  ok r10_east_hash == 665956101 (>0)
+  ok r10_west_hash == 632304177 (>0)
+  ok r10_west_frames == 2282614 (>0)
+  ok r08_peak == 355368 (>0)
+  ok r08_over == 2 (>-1)
+  ok w_empty == 34 (>0)
+  ok w_push_fail == 0
+host: 603563 ms simulated, 0 blits, render 2.4% of real time (host CPU)
+exit=0
+exit=0
+capture exact frames=26467584 master bytes=105870336 originals=4 intact loss final absent
+fixture errors=0
+=== HOST r11/hostcompact/
+-- r11/hostcompact//simultaneous4-run.log
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok r10_cap == 49152 (>0)
+  ok r10_water == 24576 (>-1)
+  ok r10_readmin == 12288 (>-1)
+  ok r10_east_hash == 665956101 (>0)
+  ok r10_west_hash == 632304177 (>0)
+  ok r10_west_frames == 2282614 (>0)
+  ok r08_peak == 128578 (>0)
+  ok r08_over == 0 (>-1)
+  ok w_empty == 35 (>0)
+  ok w_push_fail == 0
+host: 63563 ms simulated, 0 blits, render 3.0% of real time (host CPU)
+exit=0
+-- r11/hostcompact//tracks1-run.log
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok r10_cap == 65536 (>0)
+  ok r10_water == 5120 (>-1)
+  ok r10_readmin == 20992 (>-1)
+  ok r10_east_hash == 665956101 (>0)
+  ok r10_west_hash == 632304177 (>0)
+  ok r10_west_frames == 2282614 (>0)
+  ok r08_peak == 51717 (>0)
+  ok r08_over == 0 (>-1)
+  ok w_empty == 35 (>0)
+  ok w_push_fail == 0
+host: 63643 ms simulated, 0 blits, render 2.5% of real time (host CPU)
+exit=0
+-- r11/hostcompact//tracks2-run.log
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok r10_cap == 65536 (>0)
+  ok r10_water == 12288 (>-1)
+  ok r10_readmin == 18944 (>-1)
+  ok r10_east_hash == 665956101 (>0)
+  ok r10_west_hash == 632304177 (>0)
+  ok r10_west_frames == 2282614 (>0)
+  ok r08_peak == 65027 (>0)
+  ok r08_over == 0 (>-1)
+  ok w_empty == 34 (>0)
+  ok w_push_fail == 0
+host: 63723 ms simulated, 0 blits, render 3.1% of real time (host CPU)
+exit=0
+exit=0
+capture exact frames=2653440 master bytes=10613760 originals=4 intact loss final absent
+fixture errors=0
+exit=0
+capture exact frames=2652928 master bytes=10611712 originals=4 intact loss final absent
+fixture errors=0
+exit=0
+capture exact frames=2653184 master bytes=10612736 originals=4 intact loss final absent
+fixture errors=0
+=== HOST r11/hostcompactfrag/
+-- r11/hostcompactfrag//simultaneous4-run.log
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok r10_cap == 49152 (>0)
+  ok r10_water == 24576 (>-1)
+  ok r10_readmin == 12288 (>-1)
+  ok r10_east_hash == 665956101 (>0)
+  ok r10_west_hash == 632304177 (>0)
+  ok r10_west_frames == 2282614 (>0)
+  ok r08_peak == 58172 (>0)
+  ok r08_over == 0 (>-1)
+  ok w_empty == 35 (>0)
+  ok w_push_fail == 0
+host: 63563 ms simulated, 0 blits, render 2.6% of real time (host CPU)
+exit=0
+exit=0
+capture exact frames=2653440 master bytes=10613760 originals=4 intact loss final absent
+fixture errors=0
+=== HOST r11/hostcompactlong/
+-- r11/hostcompactlong//simultaneous4-run.log
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok r10_cap == 49152 (>0)
+  ok r10_water == 24576 (>-1)
+  ok r10_readmin == 12288 (>-1)
+  ok r10_east_hash == 665956101 (>0)
+  ok r10_west_hash == 632304177 (>0)
+  ok r10_west_frames == 2282614 (>0)
+  ok r08_peak == 577888 (>0)
+  ok r08_over == 5 (>-1)
+  ok w_empty == 34 (>0)
+  ok w_push_fail == 0
+host: 603563 ms simulated, 0 blits, render 2.8% of real time (host CPU)
+exit=0
+exit=0
+capture exact frames=26467328 master bytes=105869312 originals=4 intact loss final absent
+fixture errors=0
+=== HOST r11/hostfrag/
+-- r11/hostfrag//simultaneous4-run.log
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok r10_cap == 32768 (>0)
+  ok r10_water == 28672 (>-1)
+  ok r10_readmin == 13824 (>-1)
+  ok r10_east_hash == 665956101 (>0)
+  ok r10_west_hash == 632304177 (>0)
+  ok r10_west_frames == 2282614 (>0)
+  ok r08_peak == 31249 (>0)
+  ok r08_over == 0 (>-1)
+  ok w_empty == 35 (>0)
+  ok w_push_fail == 0
+host: 63563 ms simulated, 0 blits, render 2.4% of real time (host CPU)
+exit=0
+exit=0
+capture exact frames=2653440 master bytes=10613760 originals=4 intact loss final absent
+fixture errors=0
+=== Unit tests
+PASS corrupt distance sealed, no overwrite
+PASS layouts 16/24/32/48/64KiB, refusal while open, no alias, uint32 wrap, full sticky, reader PCM, exact rate comparison
+PASS corrupt distance sealed, no overwrite
+PASS layouts 16/24/32/48/64KiB, refusal while open, no alias, uint32 wrap, full sticky, reader PCM, exact rate comparison
+PASS corrupt distance sealed, no overwrite
+PASS layouts 16/32/64KiB, refusal while open, no alias, uint32 wrap, full sticky, reader PCM, exact rate comparison
+PASS corrupt distance sealed, no overwrite
+PASS layouts 16/32/64KiB, refusal while open, no alias, uint32 wrap, full sticky, reader PCM, exact rate comparison
+PASS corrupt distance sealed, no overwrite
+PASS layouts 16/32/64KiB, refusal while open, no alias, uint32 wrap, full sticky, reader PCM, exact rate comparison
+PASS corrupt distance sealed, no overwrite
+PASS layouts 16/32/64KiB, refusal while open, no alias, uint32 wrap, full sticky, reader PCM, exact rate comparison
+PASS fragmented SPSC cap=24576 bytes=16777216 uint32 wrap, physical cursor wrap, exact
+PASS fragmented SPSC cap=49152 bytes=16777216 uint32 wrap, physical cursor wrap, exact
+PASS fragmented SPSC cap=24576 bytes=16777216 uint32 wrap, physical cursor wrap, exact
+PASS fragmented SPSC cap=49152 bytes=16777216 uint32 wrap, physical cursor wrap, exact
+=== Bribri relay R06b authentic source / R10 real Web output
+408c113b2379baeee8e42fcdbab5485dfa0002f4d3898094949af5582e4d95b8  r10/bb/44100.raw
+4ab0918bf730d92c43dada792c3524a47aea5f0b8bfea09ae044a54531d26761  r10/bb/48000.raw
+rate=44100 blackout=1200ms frames=529152 received=529152 maxPublishedSlots=6 overflow=0 exact=yes
+rate=44100 blackout=1400ms frames=529152 received=529152 maxPublishedSlots=8 overflow=0 exact=yes
+rate=44100 blackout=1450ms frames=529152 received=327680 maxPublishedSlots=8 overflow=1 exact=yes
+rate=44100 blackout=1500ms frames=529152 received=65536 maxPublishedSlots=8 overflow=1 exact=yes
+rate=48000 blackout=1100ms frames=576000 received=576000 maxPublishedSlots=7 overflow=0 exact=yes
+rate=48000 blackout=1200ms frames=576000 received=576000 maxPublishedSlots=7 overflow=0 exact=yes
+rate=48000 blackout=1300ms frames=576000 received=204800 maxPublishedSlots=8 overflow=1 exact=yes
+rate=48000 blackout=1350ms frames=576000 received=204800 maxPublishedSlots=8 overflow=1 exact=yes
+rate=48000 blackout=1400ms frames=576000 received=65536 maxPublishedSlots=8 overflow=1 exact=yes
+=== incidents de banc conservés : premier test guard rejeté car fixture laissait owners ouverts; corrigé en fermant explicitement, PASS. LSan indisponible sous ptrace, ASAN_OPTIONS=detect_leaks=0 pour ASan/UBSan. Trois hypothèses de seuil Bribri (44.1k/1450, 48k/1300 et 1350) ont échoué ; reprise avec saturation attendue et préfixe exact. Disque de travail temporaire saturé lors du premier passage compact long et 1/2 pistes, traces non exploitables; libération des seules images FAT générées, reruns mêmes binaires et vérification oracle. Ne pas agréger les runs interrompus.
