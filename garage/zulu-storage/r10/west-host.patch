@@ -1,0 +1,20 @@
+--- a/app.c
++++ b/app.c
+@@ -9,6 +9,7 @@
+ #include "profile.h"
+ #ifdef PLAT_HOST
+ #include "owners_host.h"
++unsigned r10_east_hash(void),r10_west_hash(void),r10_west_frames(void);
+ #endif
+ enum { W_NORMAL, W_ARMED, W_READY, W_ACTIVE, W_LOST, W_ERROR };
+ static zb_storage storage __attribute__((aligned(4))) PLAT_POOL;
+@@ -196,6 +197,9 @@
+     else if(witness_eq(what,"r10_water"))*got=(int)r10_water;
+     else if(witness_eq(what,"r10_readmin"))*got=(int)r10_readmin;
+     else if(witness_eq(what,"r10_cap"))*got=(int)r10_cap;
++    else if(witness_eq(what,"r10_east_hash"))*got=(int)r10_east_hash();
++    else if(witness_eq(what,"r10_west_hash"))*got=(int)r10_west_hash();
++    else if(witness_eq(what,"r10_west_frames"))*got=(int)r10_west_frames();
+     else if(witness_eq(what,"r08_count"))*got=(int)r08_count;
+     else if(witness_eq(what,"r08_peak"))*got=(int)r08_peak;
+     else if(witness_eq(what,"r08_fxpeak"))*got=(int)r08_fxpeak;

@@ -1,0 +1,15 @@
+--- a/run-profile.sh
++++ b/run-profile.sh
+@@ -31,6 +31,12 @@
+ expect w_wrong 0
+ expect w_push_fail 0
+ expect r08_count >200
++expect r10_cap >0
++expect r10_water >-1
++expect r10_readmin >-1
++expect r10_east_hash >0
++expect r10_west_hash >0
++expect r10_west_frames >0
+ expect r08_peak >0
+ expect r08_fxpeak >0
+ expect r08_ownerpeak >0

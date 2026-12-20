@@ -1,0 +1,35 @@
+--- a/app.c
++++ b/app.c
+@@ -40,7 +40,16 @@
+ static unsigned r09_next;
+ static void mem_service(void){
+     zb_ring *r=&storage.recorder.ring;
+-    if(zb_available(r)>=R09_QUANTUM){
++    uint32_t rec=zb_available(r),low=UINT32_MAX;
++    unsigned best=tracks;
++    for(unsigned j=0;j<tracks;j++){
++        unsigned t=(r09_next+j)%tracks;zb_ring *q=&storage.reader[t].ring;
++        uint32_t used=zb_available(q);
++        if(q->cap-used>=R09_QUANTUM&&used<low){low=used;best=t;}
++    }
++    /* 4 bytes/frame stereo capture vs 2 mono reader at same rate.
++       Exact integer time-to-full vs time-to-empty, rotate ties. */
++    if(rec>=R09_QUANTUM&&(best==tracks||r->cap-rec<=2u*low)){
+         uint32_t get=za_relaxed(&r->get);
+         memcpy(storage.staging,r->bytes+(get&(r->cap-1)),R09_QUANTUM);
+         uint32_t h=r09_hash;
+@@ -48,11 +57,11 @@
+         r09_hash=h;r09_drained+=R09_QUANTUM;za_store(&r->get,get+R09_QUANTUM);
+         return;
+     }
+-    for(unsigned j=0;j<tracks;j++){
+-        unsigned t=(r09_next+j)%tracks;
++    if(best<tracks){
++        unsigned t=best;
+         r=&storage.reader[t].ring;
+         uint32_t put=za_relaxed(&r->put),room=ZB_RING-zb_available(r);
+-        if(room<R09_QUANTUM)continue;
++        if(room<R09_QUANTUM)return;
+         /* put is page-aligned, each 256-frame block has its own phase. */
+         for(unsigned k=0;k<R09_QUANTUM/512;k++){
+             uint32_t f=(put/2+k*256u)%35072u;
