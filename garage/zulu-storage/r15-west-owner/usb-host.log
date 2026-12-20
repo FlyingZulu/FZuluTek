@@ -1,0 +1,2 @@
+PASS: boot synchronous; 999/1000ms retry; 24MHz counter wrap; >=25ms; host want/on; explicit detach; up cancellation; reconnect. Fake SIE only.
+PASS: boot synchronous; 999/1000ms retry; 24MHz counter wrap; >=25ms; host want/on; explicit detach; up cancellation; reconnect. Fake SIE only.

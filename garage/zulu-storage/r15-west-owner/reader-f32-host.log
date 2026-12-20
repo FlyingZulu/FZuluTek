@@ -1,0 +1,27 @@
+host scan 0.209s (not FM1 timing)
+all bank routes: 696/696 nonzero; peak 10379; 6 peak below 100 counts (not equal loudness); host ABI voice=576 plan=32 descriptor=24
+transaction rejects 7, no-plan mutation, 19940 same-ID/independent instance frames exact
+R30 scope: 4 invalid requests atomic, simultaneous legacy/soft/solo 19940 frames independent exactly, soft differs 15723 samples
+5 held-note source/reader changes first sample max jump=0 PCM16 (donor 4ms fade only)
+host scan 0.204s (not FM1 timing)
+all bank routes: 696/696 nonzero; peak 10379; 6 peak below 100 counts (not equal loudness); host ABI voice=576 plan=32 descriptor=24
+transaction rejects 7, no-plan mutation, 19940 same-ID/independent instance frames exact
+R30 scope: 4 invalid requests atomic, simultaneous legacy/soft/solo 19940 frames independent exactly, soft differs 15723 samples
+5 held-note source/reader changes first sample max jump=0 PCM16 (donor 4ms fade only)
+host scan 0.551s (not FM1 timing)
+all bank routes: 696/696 nonzero; peak 10379; 6 peak below 100 counts (not equal loudness); host ABI voice=576 plan=32 descriptor=24
+transaction rejects 7, no-plan mutation, 19940 same-ID/independent instance frames exact
+R30 scope: 4 invalid requests atomic, simultaneous legacy/soft/solo 19940 frames independent exactly, soft differs 15723 samples
+5 held-note source/reader changes first sample max jump=0 PCM16 (donor 4ms fade only)
+FM-Porteuse-Modulation.raw: OK
+Grain-Textures.raw: OK
+PCM-Grain-ABC.raw: OK
+Transitions-N2.raw: OK
+FM-Porteuse-Modulation.raw: OK
+Grain-Textures.raw: OK
+PCM-Grain-ABC.raw: OK
+Transitions-N2.raw: OK
+FM-Porteuse-Modulation.raw: OK
+Grain-Textures.raw: OK
+PCM-Grain-ABC.raw: OK
+Transitions-N2.raw: OK
