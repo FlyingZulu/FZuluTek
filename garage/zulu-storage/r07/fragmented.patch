@@ -1,0 +1,39 @@
+--- a/fixture.c
++++ b/fixture.c
+@@ -21,23 +21,31 @@
+         CHECK(plat_sd_start()==SD_E_NOFS);
+         CHECK(f_mkfs("",&opt,work,sizeof work)==FR_OK&&plat_sd_start()==0);
+         const unsigned frames=256*137;
++        FIL files[4]; UINT n;
+         for(unsigned t=0;t<4;t++){
+-            char name[]="S0.WAV";name[1]='0'+t;FIL f;UINT n;
++            char name[]="S0.WAV";name[1]='0'+t;FIL *f=&files[t];
+             memset(h,0,header);memcpy(h,"RIFF",4);p32_test(h+4,header-8+frames*2);memcpy(h+8,"WAVEfmt ",8);
+             p32_test(h+16,16);p16_test(h+20,1);p16_test(h+22,1);p32_test(h+24,44100);
+             p32_test(h+28,88200);p16_test(h+32,2);p16_test(h+34,16);if(aligned){memcpy(h+36,"JUNK",4);p32_test(h+40,460);}
+             memcpy(h+header-8,"data",4);p32_test(h+header-4,frames*2);
+-            CHECK(f_open(&f,name,FA_CREATE_NEW|FA_WRITE)==FR_OK);
+-            CHECK(f_write(&f,h,header,&n)==FR_OK&&n==header);
+-            for(unsigned k=0;k<frames/256;k++){for(unsigned i=0;i<256;i++)p16_test(b+2*i,word(t,k*256+i));CHECK(f_write(&f,b,512,&n)==FR_OK&&n==512);}
+-            CHECK(f_close(&f)==FR_OK);
++            CHECK(f_open(f,name,FA_CREATE_NEW|FA_WRITE)==FR_OK);
++            CHECK(f_write(f,h,header,&n)==FR_OK&&n==header);
++            }
++        for(unsigned k=0;k<frames/256;k++)for(unsigned t=0;t<4;t++){
++            for(unsigned i=0;i<256;i++)p16_test(b+2*i,word(t,k*256+i));
++            CHECK(f_write(&files[t],b,512,&n)==FR_OK&&n==512);
+         }
++        for(unsigned t=0;t<4;t++)CHECK(f_close(&files[t])==FR_OK);
+         io=fopen(argv[2],"wb");CHECK(io&&fwrite(sdm.img,512,sdm.sectors,io)==sdm.sectors);if(io)fclose(io);
+     }else if(!strncmp(argv[1],"verify",6)){
+         io=fopen(argv[2],"rb");CHECK(io&&fread(sdm.img,512,sdm.sectors,io)==sdm.sectors);if(io)fclose(io);
+         CHECK(plat_sd_start()==0);FIL f;FILINFO st;UINT got;uint8_t b[1024],h[512];
+         for(unsigned t=0;t<4;t++){
+             char name[]="S0.WAV";name[1]='0'+t;CHECK(f_open(&f,name,FA_READ)==FR_OK);
++            DWORD clmt[128]; clmt[0]=128; f.cltbl=clmt;
++            CHECK(f_lseek(&f,CREATE_LINKMAP)==FR_OK&&clmt[0]>=6);
++            printf("source %u fragments=%lu\n",t,(unsigned long)(clmt[0]/2-1));
++            f.cltbl=0;
+             CHECK(f_size(&f)==header+256*137*2&&f_lseek(&f,header)==FR_OK);
+             for(unsigned k=0;k<137;k++){
+                 CHECK(f_read(&f,b,512,&got)==FR_OK&&got==512);
