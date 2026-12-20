@@ -1,0 +1,71 @@
+{
+  "repo": "https://github.com/charlesvestal/fm1-base",
+  "commit": "3a1320992d02fc030cc195558d0dfad0368e1085",
+  "license": "MPL-2.0; FatFs separate notices embedded in sources",
+  "files": [
+    {
+      "path": "include/plat.h",
+      "sha": "84b20a7ec29b798e68903ca5ced7b53123a9fff2"
+    },
+    {
+      "path": "include/plat_uid.h",
+      "sha": "11f189fe54565d882eefe573345a5662df25d9de"
+    },
+    {
+      "path": "tests/sd_card_model.h",
+      "sha": "ae2abf86d450ee44622c95dec29625b137ac1fb4"
+    },
+    {
+      "path": "tests/usbdisk_test.c",
+      "sha": "bd2658ac204f99112bac256da68b6d380856d4ca"
+    },
+    {
+      "path": "device/sd.c",
+      "sha": "416a24aa2f524ba943bbe04e3f22cf0247b49499"
+    },
+    {
+      "path": "device/sd_ahead.h",
+      "sha": "dba8503c5d0f5b262800ae4b4e50369e13ced375"
+    },
+    {
+      "path": "device/usbdisk.c",
+      "sha": "42189a075e476f3ea126289301e9ee0ed7849f63"
+    },
+    {
+      "path": "device/drive.c",
+      "sha": "79af36a8a58c39460e70b5967f91bc401255634d"
+    },
+    {
+      "path": "lib/sd_fs.c",
+      "sha": "a8c2f5d62b7a71a0da08692b4421c5d18110e73b"
+    },
+    {
+      "path": "lib/fatfs/ff.c",
+      "sha": "e6c14e94c48d7d2d0ef51b10340176e78c526c06"
+    },
+    {
+      "path": "lib/fatfs/ff.h",
+      "sha": "396a4e5bd0d88b11c82515f78a071661334fbd69"
+    },
+    {
+      "path": "lib/fatfs/ffconf.h",
+      "sha": "f8d38cd62b528f5132c89eee5d5258e229d28403"
+    },
+    {
+      "path": "lib/fatfs/diskio.h",
+      "sha": "195f43254751577e72c434557ef9fc66970ac458"
+    },
+    {
+      "path": "lib/fatfs/ffunicode.c",
+      "sha": "e6bcacae6b36ab562910e763269fd73163d5f04c"
+    },
+    {
+      "path": "lib/fatfs/ff_string.h",
+      "sha": "853b343d8a67faa8a9da6cdf1504ee192d0429da"
+    },
+    {
+      "path": "LICENSE",
+      "sha": "14e2f777f6c395e7e04ab4aa306bbcc4b0c1120e"
+    }
+  ]
+}
