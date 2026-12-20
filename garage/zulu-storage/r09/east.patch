@@ -1,0 +1,71 @@
+--- a/app.c
++++ b/app.c
+@@ -7,6 +7,7 @@
+ #include "boost_worker.h"
+ #include "dsp/stress.h"
+ #include "profile.h"
++#include "east/bench.h"
+ #ifdef PLAT_HOST
+ #include "owners_host.h"
+ #endif
+@@ -55,7 +56,7 @@
+     storage.recorder.opened=1;storage.recorder.channels=2;storage.recorder.rate=44100;
+     for(unsigned j=0;j<4;j++)mem_service();
+     if(!r08_fx_start(R08_FX)){r08_badfx++;return;}
+-    r08_fxbytes=r08_fx_bytes();r09_ready=1;
++    r08_fxbytes=r08_fx_bytes();r09_east_init();r08_ownerbytes=r09_east_bytes();r09_ready=1;
+ }
+ #endif
+ void app_init(void){zb_init(&storage);za_init(&running,0);za_init(&blocks,0);za_init(&empty_blocks,0);za_init(&wrong,0);za_init(&push_fail,0);za_init(&panic_req,0);stage=W_NORMAL;
+@@ -162,6 +163,10 @@
+     a=plat_ticks24();if(!r08_owners_run(n))r08_badowner++;
+     z=plat_ticks24()-a;if(z>r08_ownerpeak)r08_ownerpeak=z;
+ #endif
++#ifndef PLAT_HOST
++    a=plat_ticks24();if(!r09_east_render(n))r08_badowner++;
++    z=plat_ticks24()-a;if(z>r08_ownerpeak)r08_ownerpeak=z;
++#endif
+     z=plat_ticks24()-start;
+     if(z>r08_peak)r08_peak=z;
+     if(z>139319u)r08_over++; /* 24MHz ticks, 256/44100 s */
+--- a/fm1.toml
++++ b/fm1.toml
+@@ -6,6 +6,6 @@
+ usb_drive = true
+ usb_audio_in = false
+ usb_audio_out = false
+-o2 = ["port/*.c","dsp/*.c"]
++o2 = ["port/*.c","dsp/*.c","east/*.c"]
+ o2_cflags = ["-std=c11", "-DZB_CAPTURE_HEADER=512","-DPB_REAL=float","-ffp-contract=off"]
+ include = ["port"]
+--- /dev/null
++++ b/east/bench.c
+@@ -0,0 +1,19 @@
++/* Diagnostic only. Exact historical EAST voice, native SDK fastmath. */
++#include "atek_voice.h"
++#include "bench.h"
++static at_voice_t east;
++static float e[256];
++static unsigned seq;
++void r09_east_init(void){
++ at_init(&east,44100.f);east.requested_model=2;east.east_envelope=1;east.east_attack_ms=4;east.east_sustain=.55f;east.east_decay_ms=200;east.east_release_ms=100;
++ at_set(&east,AT_CUTOFF,.70f);at_set(&east,AT_RESONANCE,.20f);at_gate(&east,1,60,0,0);seq=0;
++}
++int r09_east_render(unsigned n){
++ if(n>256)return 0;
++ if(seq%240==0)at_gate(&east,1,60,0,0);
++ if(seq%240==160)at_gate(&east,0,60,0,0);
++ at_render(&east,e,n);seq++;
++ for(unsigned i=0;i<n;i++)if(!__builtin_isfinite(e[i]))return 0;
++ return 1;
++}
++unsigned r09_east_bytes(void){return sizeof east+sizeof e+sizeof seq;}
+--- /dev/null
++++ b/east/bench.h
+@@ -0,0 +1,6 @@
++#ifndef R09_EAST_BENCH_H
++#define R09_EAST_BENCH_H
++void r09_east_init(void);
++int r09_east_render(unsigned n);
++unsigned r09_east_bytes(void);
++#endif
