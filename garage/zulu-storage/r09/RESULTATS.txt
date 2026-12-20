@@ -1,0 +1,298 @@
+R08 repeated
+steady: Some(7.147412385689047)x real time; 352768 real audio frames
+starved: 1343 audio halves the firmware did not refill in time
+icache: 3110 decodes for 1769000000 instructions
+loop skip: 81.4% of cycles (83380 probes, 83250 found a loop)
+audio: 705536 samples -> /workspace/scratch/4d79244327f1/r09/native0-witness.raw
+8008 ms emulated at 240 MHz in 1.14 s wall: 7.05x real time, 1558.3 M instructions/s, 8% of cycles skipped as idle
+{"audio_cpu_pct": 3, "audio_xruns": 0, "blocks": 1348, "empty_blocks": 0, "fm1b_dbg": [1145194289, 1348, 225, 2193, 1, 0, 78190, 451, 152, 115, 1, 6, 0], "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1348, "r08_fxbytes": 3200, "r08_fxpeak": 2, "r08_over": 0, "r08_ownerbytes": 0, "r08_ownerpeak": 0, "r08_peak": 3661, "wrong": 0}
+marker
+steady: Some(7.244884440398285)x real time; 352768 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 3116 decodes for 1769000000 instructions
+loop skip: 82.2% of cycles (83676 probes, 83546 found a loop)
+audio: 705536 samples -> /workspace/scratch/4d79244327f1/r09/r09-marker.raw
+8008 ms emulated at 240 MHz in 1.12 s wall: 7.18x real time, 1586.0 M instructions/s, 8% of cycles skipped as idle
+{"audio_cpu_pct": 3, "audio_xruns": 0, "blocks": 1348, "empty_blocks": 0, "fm1b_dbg": [1145194289, 1348, 225, 2193, 1, 0, 78190, 451, 152, 115, 1, 6, 0], "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1348, "r08_fxbytes": 3200, "r08_fxpeak": 2, "r08_over": 0, "r08_ownerbytes": 0, "r08_ownerpeak": 0, "r08_peak": 3662, "wrong": 0}
+
+native0 sizes {
+ "flash": 95480,
+ "ram": 22368,
+ "pool": 95316,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+steady: Some(6.606377123372329)x real time; 352256 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 3153 decodes for 1770900000 instructions
+loop skip: 79.8% of cycles (81548 probes, 81427 found a loop)
+audio: 704512 samples -> /workspace/scratch/4d79244327f1/r09/native0/audio8.raw
+8000 ms emulated at 240 MHz in 1.23 s wall: 6.52x real time, 1443.3 M instructions/s, 8% of cycles skipped as idle
+{"audio_cpu_pct": 6, "audio_xruns": 1, "blocks": 1346, "bytes_pending": 2048, "empty_blocks": 0, "fm1b_dbg": [1145194289, 1346, 1066, 4090, 0, 1, 78082, 450, 179, 228, 1, 6, 0], "hash_exact": true, "hash_expected": 913993893, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1346, "r08_fxbytes": 3200, "r08_fxpeak": 76, "r08_over": 0, "r08_ownerbytes": 0, "r08_ownerpeak": 0, "r08_peak": 4303, "r09_drained": 1376256, "r09_feed_peak": 21341, "r09_hash": 913993893, "r09_whole_over": 0, "r09_whole_peak": 25590, "wrong": 0}
+steady: Some(6.976529783898224)x real time; 2646784 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 3158 decodes for 13954800000 instructions
+loop skip: 85.3% of cycles (654986 probes, 654231 found a loop)
+60005 ms emulated at 240 MHz in 8.64 s wall: 6.95x real time, 1616.0 M instructions/s, 3% of cycles skipped as idle
+{"audio_cpu_pct": 5, "audio_xruns": 1, "blocks": 10308, "bytes_pending": 4096, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10308, 1066, 31341, 1, 1, 598140, 3622, 179, 215, 1, 6, 0], "hash_exact": true, "hash_expected": 1474563317, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10308, "r08_fxbytes": 3200, "r08_fxpeak": 76, "r08_over": 0, "r08_ownerbytes": 0, "r08_ownerpeak": 0, "r08_peak": 4303, "r09_drained": 10551296, "r09_feed_peak": 21341, "r09_hash": 1474563317, "r09_whole_over": 0, "r09_whole_peak": 25591, "wrong": 0}
+
+native3 sizes {
+ "flash": 95480,
+ "ram": 22368,
+ "pool": 95316,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+steady: Some(4.181925752027912)x real time; 352256 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 4785 decodes for 1789300000 instructions
+loop skip: 57.6% of cycles (59455 probes, 59330 found a loop)
+audio: 704512 samples -> /workspace/scratch/4d79244327f1/r09/native3/audio8.raw
+8000 ms emulated at 240 MHz in 1.90 s wall: 4.21x real time, 940.6 M instructions/s, 7% of cycles skipped as idle
+{"audio_cpu_pct": 31, "audio_xruns": 1, "blocks": 1346, "bytes_pending": 2048, "empty_blocks": 0, "fm1b_dbg": [1145194289, 1346, 2543, 23959, 0, 1, 78082, 441, 1655, 1268, 1, 4, 0], "hash_exact": true, "hash_expected": 913993893, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1346, "r08_fxbytes": 3200, "r08_fxpeak": 35467, "r08_over": 0, "r08_ownerbytes": 0, "r08_ownerpeak": 0, "r08_peak": 39727, "r09_drained": 1376256, "r09_feed_peak": 21342, "r09_hash": 913993893, "r09_whole_over": 0, "r09_whole_peak": 61046, "wrong": 0}
+steady: Some(4.220511808180234)x real time; 2646528 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 4790 decodes for 14010900000 instructions
+loop skip: 62.1% of cycles (478785 probes, 478036 found a loop)
+60000 ms emulated at 240 MHz in 14.26 s wall: 4.21x real time, 982.7 M instructions/s, 3% of cycles skipped as idle
+{"audio_cpu_pct": 31, "audio_xruns": 1, "blocks": 10307, "bytes_pending": 3072, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10307, 2544, 183497, 1, 1, 598082, 3579, 1657, 1262, 1, 3, 0], "hash_exact": true, "hash_expected": 1474563317, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10307, "r08_fxbytes": 3200, "r08_fxpeak": 35467, "r08_over": 0, "r08_ownerbytes": 0, "r08_ownerpeak": 0, "r08_peak": 39727, "r09_drained": 10551296, "r09_feed_peak": 21342, "r09_hash": 1474563317, "r09_whole_over": 0, "r09_whole_peak": 61053, "wrong": 0}
+
+worker0 sizes {
+ "flash": 95528,
+ "ram": 22384,
+ "pool": 95316,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+steady: Some(17.975257168957924)x real time; 352512 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 3163 decodes for 182600000 instructions
+loop skip: 0.0% of cycles (458 probes, 0 found a loop)
+8004 ms emulated at 240 MHz in 0.54 s wall: 14.75x real time, 336.4 M instructions/s, 90% of cycles skipped as idle
+{"audio_cpu_pct": 3, "audio_xruns": 0, "blocks": 1272, "bytes_pending": 4096, "empty_blocks": 0, "fm1b_dbg": [1145194289, 1348, 179, 2245, 0, 0, 78124, 451, 178, 119, 1, 6, 0], "hash_exact": true, "hash_expected": 901717457, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1272, "r08_fxbytes": 3200, "r08_fxpeak": 48, "r08_over": 0, "r08_ownerbytes": 0, "r08_ownerpeak": 0, "r08_peak": 4305, "r09_drained": 1298432, "r09_feed_peak": 35911, "r09_hash": 901717457, "r09_ready": 1, "r09_whole_over": 0, "r09_whole_peak": 4305, "r09_worker_calls": 15726, "wrong": 0}
+steady: Some(17.15007266926169)x real time; 2646784 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 3168 decodes for 1205700000 instructions
+loop skip: 0.0% of cycles (3432 probes, 0 found a loop)
+60006 ms emulated at 240 MHz in 3.65 s wall: 16.44x real time, 330.4 M instructions/s, 92% of cycles skipped as idle
+{"audio_cpu_pct": 3, "audio_xruns": 0, "blocks": 10233, "bytes_pending": 1024, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10309, 179, 18019, 1, 0, 598141, 3623, 178, 119, 1, 6, 0], "hash_exact": true, "hash_expected": 1636505497, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10233, "r08_fxbytes": 3200, "r08_fxpeak": 50, "r08_over": 0, "r08_ownerbytes": 0, "r08_ownerpeak": 0, "r08_peak": 4305, "r09_drained": 10477568, "r09_feed_peak": 36986, "r09_hash": 1636505497, "r09_ready": 1, "r09_whole_over": 0, "r09_whole_peak": 4306, "r09_worker_calls": 126457, "wrong": 0}
+
+worker3 sizes {
+ "flash": 95528,
+ "ram": 22384,
+ "pool": 95316,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+steady: Some(5.559448528113374)x real time; 352512 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 4795 decodes for 619500000 instructions
+loop skip: 0.0% of cycles (458 probes, 0 found a loop)
+8002 ms emulated at 240 MHz in 1.46 s wall: 5.47x real time, 423.7 M instructions/s, 68% of cycles skipped as idle
+{"audio_cpu_pct": 28, "audio_xruns": 0, "blocks": 1270, "bytes_pending": 2048, "empty_blocks": 0, "fm1b_dbg": [1145194289, 1347, 1655, 20990, 1, 0, 78106, 443, 1652, 1160, 1, 6, 0], "hash_exact": true, "hash_expected": 901717457, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1270, "r08_fxbytes": 3200, "r08_fxpeak": 35462, "r08_over": 0, "r08_ownerbytes": 0, "r08_ownerpeak": 0, "r08_peak": 39736, "r09_drained": 1298432, "r09_feed_peak": 73762, "r09_hash": 901717457, "r09_ready": 1, "r09_whole_over": 0, "r09_whole_peak": 39737, "r09_worker_calls": 11474, "wrong": 0}
+steady: Some(5.595563321696269)x real time; 2646528 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 4800 decodes for 4725400000 instructions
+loop skip: 0.0% of cycles (3428 probes, 0 found a loop)
+60000 ms emulated at 240 MHz in 10.79 s wall: 5.56x real time, 438.0 M instructions/s, 67% of cycles skipped as idle
+{"audio_cpu_pct": 28, "audio_xruns": 0, "blocks": 10231, "bytes_pending": 3072, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10308, 1655, 168972, 1, 0, 598082, 3557, 1653, 1160, 1, 3, 0], "hash_exact": true, "hash_expected": 419319081, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10231, "r08_fxbytes": 3200, "r08_fxpeak": 35463, "r08_over": 0, "r08_ownerbytes": 0, "r08_ownerpeak": 0, "r08_peak": 39739, "r09_drained": 10473472, "r09_feed_peak": 73792, "r09_hash": 419319081, "r09_ready": 1, "r09_whole_over": 0, "r09_whole_peak": 39740, "r09_worker_calls": 92236, "wrong": 0}
+
+screen3 sizes {
+ "flash": 95624,
+ "ram": 22384,
+ "pool": 95316,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+steady: Some(4.889056858836322)x real time; 2646528 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 4830 decodes for 5528200000 instructions
+loop skip: 0.0% of cycles (3425 probes, 0 found a loop)
+60000 ms emulated at 240 MHz in 12.34 s wall: 4.86x real time, 447.8 M instructions/s, 62% of cycles skipped as idle
+{"audio_cpu_pct": 28, "audio_xruns": 0, "blocks": 10224, "bytes_pending": 4096, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10302, 1655, 168902, 1, 0, 597751, 3545, 1652, 1160, 1, 3, 0], "hash_exact": true, "hash_expected": 2476863769, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10223, "r08_fxbytes": 3200, "r08_fxpeak": 35464, "r08_over": 0, "r08_ownerbytes": 0, "r08_ownerpeak": 0, "r08_peak": 39739, "r09_drained": 10465280, "r09_draws": 3545, "r09_feed_peak": 73678, "r09_hash": 2476863769, "r09_ready": 1, "r09_whole_over": 0, "r09_whole_peak": 39740, "r09_worker_calls": 84066, "wrong": 0}
+
+east0 sizes {
+ "flash": 119572,
+ "ram": 24376,
+ "pool": 95316,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+steady: Some(4.818292152768171)x real time; 352512 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 7479 decodes for 854000000 instructions
+loop skip: 0.0% of cycles (457 probes, 0 found a loop)
+8002 ms emulated at 240 MHz in 1.78 s wall: 4.51x real time, 480.8 M instructions/s, 56% of cycles skipped as idle
+{"audio_cpu_pct": 42, "audio_xruns": 0, "blocks": 1271, "bytes_pending": 3072, "empty_blocks": 0, "fm1b_dbg": [1145194289, 1347, 2731, 31064, 1, 0, 78107, 413, 2449, 1730, 1, 3, 0], "hash_exact": true, "hash_expected": 901717457, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1270, "r08_fxbytes": 3200, "r08_fxpeak": 50, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61266, "r08_peak": 65544, "r09_drained": 1298432, "r09_feed_peak": 92929, "r09_hash": 901717457, "r09_ready": 1, "r09_whole_over": 0, "r09_whole_peak": 65546, "r09_worker_calls": 9153, "wrong": 0}
+steady: Some(4.580142201250801)x real time; 2646528 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 7487 decodes for 6613000000 instructions
+loop skip: 0.0% of cycles (3423 probes, 0 found a loop)
+60000 ms emulated at 240 MHz in 13.23 s wall: 4.53x real time, 499.7 M instructions/s, 54% of cycles skipped as idle
+{"audio_cpu_pct": 42, "audio_xruns": 0, "blocks": 10231, "bytes_pending": 3072, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10308, 2731, 250079, 1, 0, 598083, 3322, 2451, 1730, 1, 3, 0], "hash_exact": true, "hash_expected": 419319081, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10231, "r08_fxbytes": 3200, "r08_fxpeak": 50, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61266, "r08_peak": 65544, "r09_drained": 10473472, "r09_feed_peak": 92964, "r09_hash": 419319081, "r09_ready": 1, "r09_whole_over": 0, "r09_whole_peak": 65546, "r09_worker_calls": 73493, "wrong": 0}
+
+east3 sizes {
+ "flash": 119572,
+ "ram": 24376,
+ "pool": 95316,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+steady: Some(2.931221096639416)x real time; 352256 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 9122 decodes for 1285600000 instructions
+loop skip: 0.0% of cycles (454 probes, 0 found a loop)
+8000 ms emulated at 240 MHz in 2.76 s wall: 2.89x real time, 465.0 M instructions/s, 33% of cycles skipped as idle
+{"audio_cpu_pct": 67, "audio_xruns": 0, "blocks": 1270, "bytes_pending": 514048, "empty_blocks": 0, "fm1b_dbg": [1145194289, 1346, 4206, 49691, 1, 0, 78080, 396, 3921, 2762, 1, 3, 0], "hash_exact": true, "hash_expected": 2277488349, "push_fail": 1, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1269, "r08_fxbytes": 3200, "r08_fxpeak": 35462, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61313, "r08_peak": 100955, "r09_drained": 786432, "r09_feed_peak": 128326, "r09_hash": 2277488349, "r09_ready": 1, "r09_whole_over": 0, "r09_whole_peak": 100957, "r09_worker_calls": 4841, "wrong": 0}
+
+arb3 sizes {
+ "flash": 119668,
+ "ram": 24392,
+ "pool": 95316,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+steady: Some(2.8094337673053498)x real time; 352256 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 9148 decodes for 1268000000 instructions
+loop skip: 0.0% of cycles (454 probes, 0 found a loop)
+8000 ms emulated at 240 MHz in 2.80 s wall: 2.86x real time, 453.5 M instructions/s, 34% of cycles skipped as idle
+{"audio_cpu_pct": 67, "audio_xruns": 0, "blocks": 1270, "bytes_pending": 1222656, "empty_blocks": 0, "fm1b_dbg": [1145194289, 1346, 4205, 49615, 1, 0, 78081, 396, 3923, 2761, 1, 3, 0], "hash_exact": true, "hash_expected": 1461298369, "push_fail": 1, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1269, "r08_fxbytes": 3200, "r08_fxpeak": 35457, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61303, "r08_peak": 100940, "r09_drained": 77824, "r09_feed_peak": 110833, "r09_hash": 1461298369, "r09_next": 3, "r09_ready": 1, "r09_whole_over": 0, "r09_whole_peak": 100941, "r09_worker_calls": 5382, "wrong": 0}
+
+arbsmall3 sizes {
+ "flash": 119716,
+ "ram": 24392,
+ "pool": 95316,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+steady: Some(3.0999333109575424)x real time; 352256 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 9150 decodes for 1279800000 instructions
+loop skip: 0.0% of cycles (454 probes, 0 found a loop)
+8000 ms emulated at 240 MHz in 2.57 s wall: 3.11x real time, 498.1 M instructions/s, 33% of cycles skipped as idle
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 1269, "bytes_pending": 1024, "empty_blocks": 0, "fm1b_dbg": [1145194289, 1344, 4207, 49699, 1, 0, 77987, 399, 3922, 2771, 1, 3, 0], "hash_exact": true, "hash_expected": 901717457, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 1268, "r08_fxbytes": 3200, "r08_fxpeak": 35460, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61269, "r08_peak": 100965, "r09_drained": 1298432, "r09_failat": 0, "r09_feed_peak": 109979, "r09_gap": 1949596, "r09_hash": 901717457, "r09_last": 191918271, "r09_next": 3, "r09_ready": 1, "r09_watermark": 13312, "r09_whole_over": 0, "r09_whole_peak": 100966, "r09_worker_calls": 7211, "wrong": 0}
+steady: Some(2.902709834669808)x real time; 2646528 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 9158 decodes for 10052300000 instructions
+loop skip: 0.0% of cycles (3401 probes, 0 found a loop)
+60000 ms emulated at 240 MHz in 20.72 s wall: 2.90x real time, 485.2 M instructions/s, 30% of cycles skipped as idle
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 10230, "bytes_pending": 0, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10306, 4207, 400635, 1, 0, 597986, 3203, 3932, 2771, 1, 3, 0], "hash_exact": true, "hash_expected": 2278810685, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10230, "r08_fxbytes": 3200, "r08_fxpeak": 35463, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61269, "r08_peak": 100965, "r09_drained": 10475520, "r09_failat": 0, "r09_feed_peak": 109979, "r09_gap": 1951274, "r09_hash": 2278810685, "r09_last": 1440002272, "r09_next": 3, "r09_ready": 1, "r09_watermark": 13312, "r09_whole_over": 0, "r09_whole_peak": 100966, "r09_worker_calls": 58003, "wrong": 0}
+
+arbsmall-screen3 sizes {
+ "flash": 119812,
+ "ram": 24392,
+ "pool": 95316,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+steady: Some(2.949659906425034)x real time; 2646528 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 9189 decodes for 10775800000 instructions
+loop skip: 0.0% of cycles (3399 probes, 0 found a loop)
+60000 ms emulated at 240 MHz in 20.35 s wall: 2.95x real time, 529.5 M instructions/s, 25% of cycles skipped as idle
+{"audio_cpu_pct": 68, "audio_xruns": 0, "blocks": 10222, "bytes_pending": 0, "empty_blocks": 0, "fm1b_dbg": [1145194289, 10300, 4206, 400329, 1, 0, 597654, 3192, 3932, 2772, 1, 3, 0], "hash_exact": true, "hash_expected": 1425886445, "push_fail": 0, "r08_badfx": 0, "r08_badowner": 0, "r08_count": 10222, "r08_fxbytes": 3200, "r08_fxpeak": 35461, "r08_over": 0, "r08_ownerbytes": 1992, "r08_ownerpeak": 61268, "r08_peak": 100962, "r09_drained": 10467328, "r09_draws": 3192, "r09_failat": 0, "r09_feed_peak": 105338, "r09_gap": 2070592, "r09_hash": 1425886445, "r09_last": 1440000014, "r09_next": 2, "r09_ready": 1, "r09_watermark": 14336, "r09_whole_over": 0, "r09_whole_peak": 100963, "r09_worker_calls": 50793, "wrong": 0}
+
+host3
+simultaneous10m4 tracks=4 geom=4ka timing=1 rc=0
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok w_published == 1
+  ok w_empty == 34 (>0)
+  ok w_published == 1
+  ok w_push_fail == 0
+exit=0
+capture exact frames=26467584 master bytes=105870336 originals=4 intact loss final absent
+fixture errors=0
+  ok w_stage == 0
+  ok w_rejects == 1
+  ok w_tracks == 4
+  ok w_stage == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_blocks == 103373 (>200)
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok r08_count == 103373 (>200)
+  ok r08_peak == 114768 (>0)
+  ok r08_fxpeak == 78590 (>0)
+  ok r08_ownerpeak == 113753 (>0)
+  ok r08_badfx == 0
+  ok r08_badowner == 0
+  ok r08_fxbytes == 3328 (>0)
+  ok r08_ownerbytes == 3236 (>0)
+  ok r08_over == 0 (>-1)
+  ok w_stage == 3
+  ok w_rejects == 2
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_stage == 4
+  ok w_empty == 34 (>0)
+  ok w_stage == 4
+  ok w_rejects == 3
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_push_fail == 0
+host: 603563 ms simulated, 0 blits, render 2.3% of real time (host CPU)
+exit=0
+capture exact frames=26467584 master bytes=105870336 originals=4 intact loss final absent
+fixture errors=0
+fixture errors=0
+
+frag3
+simultaneousfrag4 tracks=4 geom=4ka timing=1 rc=0
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok w_published == 1
+  ok w_empty == 34 (>0)
+  ok w_published == 1
+  ok w_push_fail == 0
+exit=0
+capture exact frames=2653440 master bytes=10613760 originals=4 intact loss final absent
+fixture errors=0
+  ok w_stage == 0
+  ok w_rejects == 1
+  ok w_tracks == 4
+  ok w_stage == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_blocks == 10350 (>200)
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok r08_count == 10350 (>200)
+  ok r08_peak == 81247 (>0)
+  ok r08_fxpeak == 10872 (>0)
+  ok r08_ownerpeak == 80503 (>0)
+  ok r08_badfx == 0
+  ok r08_badowner == 0
+  ok r08_fxbytes == 3328 (>0)
+  ok r08_ownerbytes == 3236 (>0)
+  ok r08_over == 0 (>-1)
+  ok w_stage == 3
+  ok w_rejects == 2
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_stage == 4
+  ok w_empty == 34 (>0)
+  ok w_stage == 4
+  ok w_rejects == 3
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_push_fail == 0
+host: 63563 ms simulated, 0 blits, render 2.2% of real time (host CPU)
+exit=0
+source 0 fragments=18
+source 1 fragments=18
+source 2 fragments=18
+source 3 fragments=18
+capture exact frames=2653440 master bytes=10613760 originals=4 intact loss final absent
+fixture errors=0
+fixture errors=0
