@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-20",
+  "scope": "references, not vendored; no upstream tests executed",
+  "repos": [
+    {
+      "repo": "charlesvestal/fm1-base",
+      "commit": "3a1320992d02fc030cc195558d0dfad0368e1085",
+      "license": "MPL-2.0",
+      "role": "candidate platform; no portage",
+      "files": [
+        {
+          "path": "docs/SD.md",
+          "blob": "de108239d5def6804f1a5a433b424cb489f29a5f",
+          "read": true,
+          "url": "https://github.com/charlesvestal/fm1-base/blob/3a1320992d02fc030cc195558d0dfad0368e1085/docs/SD.md"
+        },
+        {
+          "path": "device/usbdisk.c",
+          "blob": "42189a075e476f3ea126289301e9ee0ed7849f63",
+          "read": true,
+          "url": "https://github.com/charlesvestal/fm1-base/blob/3a1320992d02fc030cc195558d0dfad0368e1085/device/usbdisk.c"
+        },
+        {
+          "path": "tests/usbdisk_test.c",
+          "blob": "bd2658ac204f99112bac256da68b6d380856d4ca",
+          "read": true,
+          "url": "https://github.com/charlesvestal/fm1-base/blob/3a1320992d02fc030cc195558d0dfad0368e1085/tests/usbdisk_test.c"
+        },
+        {
+          "path": "device/drive.c",
+          "blob": "79af36a8a58c39460e70b5967f91bc401255634d",
+          "read": true,
+          "url": "https://github.com/charlesvestal/fm1-base/blob/3a1320992d02fc030cc195558d0dfad0368e1085/device/drive.c"
+        }
+      ]
+    },
+    {
+      "repo": "substatica/flutter-fm1",
+      "commit": "27bcdef17658a3ef5937696aa4f95e86138a74bf",
+      "license": "GPL-3.0-only",
+      "role": "streaming reference; no code incorporated",
+      "files": [
+        {
+          "path": "docs/DESIGN.md",
+          "blob": "593880cd025bf1e016a6a0c4ae5bf7f2d402affc",
+          "read": true,
+          "url": "https://github.com/substatica/flutter-fm1/blob/27bcdef17658a3ef5937696aa4f95e86138a74bf/docs/DESIGN.md"
+        }
+      ]
+    },
+    {
+      "repo": "mlcmgmt/fm1-usb-stick",
+      "commit": "4b7a95b71637f42cf123645ae10ef39da9f95d19",
+      "license": "MIT src/tests; MPL-2.0 patches",
+      "role": "read-only fallback",
+      "files": [
+        {
+          "path": "README.md",
+          "blob": "9e8626808b4725443868b1cfae55b1cc19c68776",
+          "read": true,
+          "url": "https://github.com/mlcmgmt/fm1-usb-stick/blob/4b7a95b71637f42cf123645ae10ef39da9f95d19/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "jvitkauskas/m-card",
+      "commit": "8c5bb65155de4e5391176a3ebe68dbbf45cc2171",
+      "license": "CC0-1.0; check footprint exceptions",
+      "role": "hardware design only, no physical proof",
+      "files": [
+        {
+          "path": "README.md",
+          "blob": "1cafc5157826de3795d296f2d588c81af7620561",
+          "read": true,
+          "url": "https://github.com/jvitkauskas/m-card/blob/8c5bb65155de4e5391176a3ebe68dbbf45cc2171/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "du-song/fm1-sizhu",
+      "commit": "8596ef24f372ed38703f3ecc6f1945e615c4875ae0fc75a5646b50ddb160a4f6",
+      "license": "AGPLv3/GPLv3 as declared; verify before reuse",
+      "role": "MIDI disk reference",
+      "files": [
+        {
+          "path": "README.md",
+          "blob": "1adc32f0e30533acb4e2cfcfc2729ca05485f8f5e257069672937c8d68fc6d02",
+          "read": true,
+          "url": "https://github.com/du-song/fm1-sizhu/blob/8596ef24f372ed38703f3ecc6f1945e615c4875ae0fc75a5646b50ddb160a4f6/README.md"
+        }
+      ]
+    }
+  ],
+  "web": [
+    {
+      "title": "SAMPLA USB",
+      "url": "https://danzaimusic.com/firmware/sampla/readme/usb-drive/"
+    },
+    {
+      "title": "SAMPLA streams",
+      "url": "https://danzaimusic.com/firmware/sampla/readme/streams/"
+    },
+    {
+      "title": "SiZhu release discussion 18 Dec",
+      "url": "https://www.reddit.com/r/MVaveFM1/comments/1yo3j5f/sizhu_firmware_update_play_mid_files_on_usb_stick/"
+    },
+    {
+      "title": "FM-1 developer wiki",
+      "url": "https://fm1-dev.github.io/wiki/MIDI-and-USB.html"
+    },
+    {
+      "title": "m-card fabrication",
+      "url": "https://jvitkauskas.github.io/m-apps/card/"
+    }
+  ],
+  "zulu": [
+    {
+      "repo": "FlyingZulu/FZuluTek",
+      "commit": "c81270c2a40345b74423cc855ab919f728b98e5f",
+      "path": "garage/east-west-emu/pedalboard-r25/r39/README.md",
+      "blob": "c8b64171d444c7a83568df5367fe3b8091e4f2db"
+    },
+    {
+      "repo": "FlyingZulu/Atelier-zulu",
+      "commit": "ff39a233bd3834977045e39b9f69735185c1890f",
+      "path": "projets/contrat-ports-patch-zulu.md"
+    },
+    {
+      "repo": "FlyingZulu/Registre",
+      "commit": "7085a1cb2a72d5033c7ed07f2578d52b50d71e0f"
+    }
+  ]
+}
