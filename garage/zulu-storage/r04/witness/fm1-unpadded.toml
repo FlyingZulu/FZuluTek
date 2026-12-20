@@ -1,0 +1,11 @@
+name = "BOOSTTEST"
+id_prefix = "FM-1_97"
+usb_manufacturer = "Zulu Garage"
+usb_product = "BOOSTTEST NOT FOR FLASH"
+sd = true
+usb_drive = true
+usb_audio_in = false
+usb_audio_out = false
+o2 = ["port/*.c"]
+o2_cflags = ["-std=c11"]
+include = ["port"]
