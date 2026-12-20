@@ -1,0 +1,2 @@
+# ZS-R11-20261220
+Ouverture 2026-12-20T21:24:04.964Z UTC — ChatGPT. Accord pilote « Continue les améliorations ». Parent R10 3afc8bce8aaed8c33a691e35fe2fe1bb897eb047. Règles, passations, Vigie, santé, journal et R10 relus. Cibler vidage des lecteurs sous retard; tester profils RAM isolés et arbitrage, conserver R10 et sons validés. Aucune activation, fusion, APK ni flash. WEST R29 traitement D ciblé en chantier distinct, non modifié. MK2 jamais compilée, R05 référence. Mesures hôte/JIT distinctes, pas USB physique.
