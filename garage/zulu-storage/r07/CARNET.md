@@ -1,0 +1,2 @@
+# ZS-R07-20261220 — intervention Garage
+Ouverture 2026-12-20T13:50:18.803Z UTC, ChatGPT, accord « Ok réessaye ». Base 9900fbb09dbb636fbd6273948e7c5e71346edc21. Règles Registre/Atelier, passations, journal, santé, Vigie, journal Bribri relus. Shell rétabli, ancien scratch purgé par maintenance. Reprise R06 et R04 à partir des commits immuables, essais C puis SDK hôte si récupérable. Aucun assemblage produit ni flash, aucun plafond ou comportement de qualité imposé. Branche R07 auparavant absente.
