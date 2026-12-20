@@ -1,0 +1,454 @@
+R22 recovery verification
+PASS 642 fichiers Git, SHA1 blob + SHA256 + taille
+PASS fm1-base: 552 blobs conformes au commit
+PASS felucca-bsp: 134 blobs conformes au commit
+PASS FM1-Animatek: 66 blobs conformes au commit
+PASS archives officielles, 3 binaires AC79 et 3 fwsc TÉMOINS seulement
+PASS tête du bundle WEST 0021. Aucun firmware musical EAST/WEST déduit.
+fm1-emu 0.6.0 (6aa022580, 2026-12-09)
+clang version 4.0.1 () ()
+Target: x86_64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /workspace/scratch/4d79244327f1/r04-sdk/jieli-linux-toolchains-20260730.1/pi32v2/bin
+Outillage prêt. Aucun firmware EAST/WEST intégré par cette commande.
+SDK archive hashes
+6baaf3ce8d6dafafa4cab97e9c404ed8dba0ee6818781499876a2f0619133d0c  r04-new-sdk/fm1-base.tar.gz
+86aee842e71033fd35e6b63e5131c7e71d9ad655cd45308cb2799b16e2edb0a4  r04-new-sdk/bsp.tar.gz
+PASS 3a1320992d02fc030cc195558d0dfad0368e1085 686
+PASS 033f8279df35af942973964fae01872be12759a1 147
+Native failure with C11 helpers
+note: fm1.toml turns on USB audio options without usb_serial = true: a computer keeps treating this firmware as the same device as before (Windows binds drivers by VID/PID/serial); set usb_serial = true so the configuration is part of the serial
+In file included from r04-new-sdk/fm1-base/device/unity.c:756:
+r04-work/witness/app.c:97:9: warning: implicit declaration of function 'strcmp' is invalid in C99 [-Wimplicit-function-declaration]
+    if(!strcmp(what,"w_stage"))*got=(int)stage;
+        ^
+In file included from r04-new-sdk/fm1-base/device/unity.c:757:
+r04-new-sdk/fm1-base/device/main_fm1.c:1503:14: warning: unused variable 'supply_t' [-Wunused-variable]
+    uint32_t supply_t = 0;                          /* (the supply's: plat_battery_charging) */
+             ^
+2 warnings generated.
+r04-work/witness/build/unity.o: In function `stop':
+r04-new-sdk/fm1-base/device/unity.c:(.text.stop+0xe): undefined reference to `__sync_lock_test_and_set_4'
+r04-new-sdk/fm1-base/device/unity.c:(.text.stop+0xe): relocation truncated to fit: R_PI32V2_LONG_JUMP_23M2 against undefined symbol `__sync_lock_test_and_set_4'
+warning: /workspace/scratch/4d79244327f1/r04-work/witness/fm1.toml has no author, licence, tagline, description, tags, install, repo, screenshot: firmware.json goes without them, and a release build refuses (docs/FIRMWARE-JSON.md)
+font T: BarlowSemiCondensed-SemiBold.ttf 10px h 12, digit adv 5, 3600 B
+font XS: BarlowSemiCondensed-SemiBold.ttf 12px h 15, digit adv 6, 7005 B
+font S: BarlowSemiCondensed-Medium.ttf 15px h 16, digit adv 7, 8576 B
+font B: BarlowSemiCondensed-Bold.ttf 15px h 16, digit adv 8, 8752 B
+font M: BarlowSemiCondensed-SemiBold.ttf 23px h 24, digit adv 12, 11832 B
+font L: BarlowSemiCondensed-Bold.ttf 31px h 32, digit adv 16, 19776 B
+font set barlow: 60782 B (approx)
+words: 1 own + 51 common -> /workspace/scratch/4d79244327f1/r04-work/witness/web/words/acab1c142c.json (1008 B)
+loader: image 16048 B at 0x1c0a800, bss end 0x1c15fb0
+loader: ota.bin 13739 B
+build: pi32v2/bin/ld failed
+Native failure with minimal-libc
+note: fm1.toml turns on USB audio options without usb_serial = true: a computer keeps treating this firmware as the same device as before (Windows binds drivers by VID/PID/serial); set usb_serial = true so the configuration is part of the serial
+In file included from r04-new-sdk/fm1-base/device/unity.c:757:
+r04-new-sdk/fm1-base/device/main_fm1.c:1503:14: warning: unused variable 'supply_t' [-Wunused-variable]
+    uint32_t supply_t = 0;                          /* (the supply's: plat_battery_charging) */
+             ^
+1 warning generated.
+r04-work/witness/build/o2/port_boost.o: In function `zb_record_open':
+r04-work/witness/port/boost.c:(.text.zb_record_open+0x22): undefined reference to `strlen'
+r04-work/witness/port/boost.c:(.text.zb_record_open+0x22): relocation truncated to fit: R_PI32V2_LONG_JUMP_23M2 against undefined symbol `strlen'
+warning: /workspace/scratch/4d79244327f1/r04-work/witness/fm1.toml has no author, licence, tagline, description, tags, install, repo, screenshot: firmware.json goes without them, and a release build refuses (docs/FIRMWARE-JSON.md)
+font T: BarlowSemiCondensed-SemiBold.ttf 10px h 12, digit adv 5, 3600 B
+font XS: BarlowSemiCondensed-SemiBold.ttf 12px h 15, digit adv 6, 7005 B
+font S: BarlowSemiCondensed-Medium.ttf 15px h 16, digit adv 7, 8576 B
+font B: BarlowSemiCondensed-Bold.ttf 15px h 16, digit adv 8, 8752 B
+font M: BarlowSemiCondensed-SemiBold.ttf 23px h 24, digit adv 12, 11832 B
+font L: BarlowSemiCondensed-Bold.ttf 31px h 32, digit adv 16, 19776 B
+font set barlow: 60782 B (approx)
+words: 1 own + 51 common -> /workspace/scratch/4d79244327f1/r04-work/witness/web/words/acab1c142c.json (1008 B)
+loader: image 16048 B at 0x1c0a800, bss end 0x1c15fb0
+loader: ota.bin 13739 B
+build: pi32v2/bin/ld failed
+Native final build
+note: fm1.toml turns on USB audio options without usb_serial = true: a computer keeps treating this firmware as the same device as before (Windows binds drivers by VID/PID/serial); set usb_serial = true so the configuration is part of the serial
+In file included from r04-new-sdk/fm1-base/device/unity.c:757:
+r04-new-sdk/fm1-base/device/main_fm1.c:1503:14: warning: unused variable 'supply_t' [-Wunused-variable]
+    uint32_t supply_t = 0;                          /* (the supply's: plat_battery_charging) */
+             ^
+1 warning generated.
+warning: /workspace/scratch/4d79244327f1/r04-work/witness/fm1.toml has no author, licence, tagline, description, tags, install, repo, screenshot: firmware.json goes without them, and a release build refuses (docs/FIRMWARE-JSON.md)
+font T: BarlowSemiCondensed-SemiBold.ttf 10px h 12, digit adv 5, 3600 B
+font XS: BarlowSemiCondensed-SemiBold.ttf 12px h 15, digit adv 6, 7005 B
+font S: BarlowSemiCondensed-Medium.ttf 15px h 16, digit adv 7, 8576 B
+font B: BarlowSemiCondensed-Bold.ttf 15px h 16, digit adv 8, 8752 B
+font M: BarlowSemiCondensed-SemiBold.ttf 23px h 24, digit adv 12, 11832 B
+font L: BarlowSemiCondensed-Bold.ttf 31px h 32, digit adv 16, 19776 B
+font set barlow: 60782 B (approx)
+words: 1 own + 51 common -> /workspace/scratch/4d79244327f1/r04-work/witness/web/words/acab1c142c.json (1008 B)
+loader: image 16048 B at 0x1c0a800, bss end 0x1c15fb0
+loader: ota.bin 13739 B
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 93356 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 19180 B of 98304; pool 95296 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, the second core, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+app      /workspace/scratch/4d79244327f1/r04-work/witness/build/boosttest.bin  93356 B
+loader   /workspace/scratch/4d79244327f1/r04-work/witness/build/loader/ota.bin  13739 B
+package  /workspace/scratch/4d79244327f1/r04-work/witness/build/boosttest.fwsc  616895 B, identity FM-1_9700
+build    1D935FBB  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
+about    /workspace/scratch/4d79244327f1/r04-work/witness/build/firmware.json  (for firmware hubs)
+4890a91e7617d58ae2a5ae7f4ea3eb1a82599e751470c1a8a54e3883eb567b6e  r04-work/witness/build/boosttest.fwsc
+{
+ "flash": 93356,
+ "ram": 19180,
+ "pool": 95296,
+ "ramtext": 3408,
+ "app_slot": 581564
+}
+01c0c104 00000004 b blocks
+01c08876 00000400 b capture_pcm
+01c0c108 00000004 b empty_blocks
+01c0c11c 00000004 b last_msg
+01c0cae0 00000004 B lock_max
+01c0c128 00000004 b published
+01c0c110 00000004 b push_fail
+01c0c12c 00000004 b rejects
+01c08076 00000800 b render_pcm
+01c0c100 00000004 b running
+01c0c118 00000004 b stage
+01c20234 00015208 b storage
+01c0c520 00000090 b voice
+01c0c10c 00000004 b wrong
+JIT arm/cancel no-media
+steady: Some(1.5082878099056933)x real time; 220160 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 2813 decodes for 1063800000 instructions
+loop skip: 0.0% of cycles (287 probes, 0 found a loop)
+audio: 440320 samples -> out.raw
+5008 ms emulated at 240 MHz in 3.07 s wall: 1.63x real time, 346.5 M instructions/s, 11% of cycles skipped as idle
+{"emulatedMs":5008,"wallSeconds":3.069696845,"realtime":1.6314314581771021,"audioFrames":220160,"steadyRealtime":1.5082878099056933,"starvedHalves":0}
+JIT two PLAY without media
+steady: Some(1.522729770741176)x real time; 197888 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 2743 decodes for 943800000 instructions
+loop skip: 0.0% of cycles (258 probes, 0 found a loop)
+audio: 395776 samples -> out.raw
+4500 ms emulated at 240 MHz in 2.74 s wall: 1.64x real time, 344.6 M instructions/s, 13% of cycles skipped as idle
+{"emulatedMs":4500,"wallSeconds":2.738800977,"realtime":1.6430547665895623,"audioFrames":197888,"steadyRealtime":1.522729770741176,"starvedHalves":0}
+blocks 0x1c0c104 0
+empty_blocks 0x1c0c108 0
+last_msg 0x1c0c11c 0
+lock_max 0x1c0cae0 0
+published 0x1c0c128 0
+push_fail 0x1c0c110 0
+rejects 0x1c0c12c 2
+running 0x1c0c100 0
+stage 0x1c0c118 0
+wrong 0x1c0c10c 0
+=== r04-work/host-run.log ===
+  ok w_stage == 0
+  ok w_rejects == 1
+  ok w_stage == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_blocks == 272 (>200)
+FAIL expect w_empty == 0, got 26
+FAIL expect w_wrong == 0, got 1323
+FAIL expect w_push_fail == 0, got 1
+  ok w_stage == 3
+  ok w_rejects == 2
+  ok w_stage == 0
+FAIL expect w_published == 1, got 0
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_stage == 4
+  ok w_empty == 40 (>0)
+  ok w_stage == 4
+  ok w_rejects == 3
+  ok w_stage == 0
+FAIL expect w_published == 1, got 0
+FAIL expect w_push_fail == 0, got 1
+host: 5063 ms simulated, 0 blits, render 0.0% of real time (host CPU), EXPECTATIONS FAILED
+=== r04-work/logical4-run.log ===
+  ok w_stage == 0
+  ok w_rejects == 1
+  ok w_tracks == 4
+  ok w_stage == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_blocks == 272 (>200)
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok w_stage == 3
+  ok w_rejects == 2
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_stage == 4
+  ok w_empty == 34 (>0)
+  ok w_stage == 4
+  ok w_rejects == 3
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_push_fail == 0
+host: 5063 ms simulated, 0 blits, render 0.0% of real time (host CPU)
+exit=0
+=== r04-work/timed1-run.log ===
+  ok w_stage == 0
+  ok w_rejects == 1
+  ok w_tracks == 1
+  ok w_stage == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_blocks == 272 (>200)
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok w_stage == 3
+  ok w_rejects == 2
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_stage == 4
+  ok w_empty == 34 (>0)
+  ok w_stage == 4
+  ok w_rejects == 3
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_push_fail == 0
+host: 5143 ms simulated, 0 blits, render 0.0% of real time (host CPU)
+exit=0
+=== r04-work/timed2-run.log ===
+  ok w_stage == 0
+  ok w_rejects == 1
+  ok w_tracks == 2
+  ok w_stage == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_blocks == 272 (>200)
+  ok w_empty == 0
+  ok w_wrong == 0
+FAIL expect w_push_fail == 0, got 1
+  ok w_stage == 3
+  ok w_rejects == 2
+  ok w_stage == 0
+FAIL expect w_published == 1, got 0
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_stage == 4
+  ok w_empty == 34 (>0)
+  ok w_stage == 4
+  ok w_rejects == 3
+  ok w_stage == 0
+FAIL expect w_published == 1, got 0
+  ok w_push_fail == 0
+host: 5223 ms simulated, 0 blits, render 0.0% of real time (host CPU), EXPECTATIONS FAILED
+exit=1
+=== r04-work/timed4-run.log ===
+  ok w_stage == 0
+  ok w_rejects == 1
+  ok w_tracks == 4
+  ok w_stage == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_blocks == 272 (>200)
+FAIL expect w_empty == 0, got 26
+FAIL expect w_wrong == 0, got 1323
+FAIL expect w_push_fail == 0, got 1
+  ok w_stage == 3
+  ok w_rejects == 2
+  ok w_stage == 0
+FAIL expect w_published == 1, got 0
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_stage == 4
+  ok w_empty == 40 (>0)
+  ok w_stage == 4
+  ok w_rejects == 3
+  ok w_stage == 0
+FAIL expect w_published == 1, got 0
+FAIL expect w_push_fail == 0, got 1
+host: 5063 ms simulated, 0 blits, render 0.0% of real time (host CPU), EXPECTATIONS FAILED
+exit=1
+=== r04-work/timed4k4-run.log ===
+  ok w_stage == 0
+  ok w_rejects == 1
+  ok w_tracks == 4
+  ok w_stage == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_blocks == 272 (>200)
+  ok w_empty == 0
+  ok w_wrong == 0
+FAIL expect w_push_fail == 0, got 1
+  ok w_stage == 3
+  ok w_rejects == 2
+  ok w_stage == 0
+FAIL expect w_published == 1, got 0
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_stage == 4
+  ok w_empty == 34 (>0)
+  ok w_stage == 4
+  ok w_rejects == 3
+  ok w_stage == 0
+FAIL expect w_published == 1, got 0
+FAIL expect w_push_fail == 0, got 1
+host: 5063 ms simulated, 0 blits, render 0.0% of real time (host CPU), EXPECTATIONS FAILED
+exit=1
+=== r04-work/aligned4k2-run.log ===
+  ok w_stage == 0
+  ok w_rejects == 1
+  ok w_tracks == 2
+  ok w_stage == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_blocks == 272 (>200)
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok w_stage == 3
+  ok w_rejects == 2
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_stage == 4
+  ok w_empty == 34 (>0)
+  ok w_stage == 4
+  ok w_rejects == 3
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_push_fail == 0
+host: 5223 ms simulated, 0 blits, render 0.0% of real time (host CPU)
+exit=0
+=== r04-work/aligned4k4-run.log ===
+  ok w_stage == 0
+  ok w_rejects == 1
+  ok w_tracks == 4
+  ok w_stage == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_blocks == 272 (>200)
+  ok w_empty == 0
+  ok w_wrong == 0
+FAIL expect w_push_fail == 0, got 1
+  ok w_stage == 3
+  ok w_rejects == 2
+  ok w_stage == 0
+FAIL expect w_published == 1, got 0
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_stage == 4
+  ok w_empty == 34 (>0)
+  ok w_stage == 4
+  ok w_rejects == 3
+  ok w_stage == 0
+FAIL expect w_published == 1, got 0
+FAIL expect w_push_fail == 0, got 1
+host: 5063 ms simulated, 0 blits, render 0.0% of real time (host CPU), EXPECTATIONS FAILED
+exit=1
+=== r04-work/aligned-long2-run.log ===
+  ok w_stage == 0
+  ok w_rejects == 1
+  ok w_tracks == 2
+  ok w_stage == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_blocks == 10349 (>200)
+  ok w_empty == 0
+  ok w_wrong == 0
+  ok w_push_fail == 0
+  ok w_stage == 3
+  ok w_rejects == 2
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_stage == 2
+  ok w_stage == 3
+  ok w_stage == 4
+  ok w_empty == 34 (>0)
+  ok w_stage == 4
+  ok w_rejects == 3
+  ok w_stage == 0
+  ok w_published == 1
+  ok w_push_fail == 0
+host: 63723 ms simulated, 0 blits, render 0.0% of real time (host CPU)
+exit=0
+=== r04-work/logical4-verify.log ===
+capture exact frames=73216 master bytes=292864 originals=4 intact loss final absent
+fixture errors=0
+=== r04-work/timed1-verify.log ===
+capture exact frames=73216 master bytes=292864 originals=4 intact loss final absent
+fixture errors=0
+=== r04-work/aligned4k2-verify.log ===
+capture exact frames=73216 master bytes=292864 originals=4 intact loss final absent
+fixture errors=0
+=== r04-work/aligned-long2-verify.log ===
+capture exact frames=2652928 master bytes=10611712 originals=4 intact loss final absent
+fixture errors=0
+=== r04-work/regression/O2.log ===
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+PASS selector urgent reader/recorder, rotating ties, no I/O eligible on idle
+PASS anti-click rate=44100 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=44100 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS threaded rate=44100 ch=1 frames_per_reader=245760 master_frames=245760 turns=10801 page_ops=718 idle=10083 pacing_yields=0 mean_ns=1892 max_ns=22304
+PASS threaded rate=44100 ch=2 frames_per_reader=245760 master_frames=245760 turns=8590 page_ops=1197 idle=7393 pacing_yields=51 mean_ns=1173 max_ns=13671
+PASS threaded rate=48000 ch=1 frames_per_reader=245760 master_frames=245760 turns=6596 page_ops=717 idle=5879 pacing_yields=0 mean_ns=1817 max_ns=26249
+PASS threaded rate=48000 ch=2 frames_per_reader=245760 master_frames=245760 turns=1186 page_ops=1186 idle=0 pacing_yields=12584 mean_ns=1752 max_ns=14052
+PASS global media loss: 4 readers fade, recorder refuses final, originals remain
+RESULT R03 10/10; reader_frames_exact_threaded=3932160; master_frames_exact=983040; voice_bytes=40 all4_bytes=160 fault_lock_free=1
+=== r04-work/regression/Os.log ===
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+PASS selector urgent reader/recorder, rotating ties, no I/O eligible on idle
+PASS anti-click rate=44100 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=44100 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS threaded rate=44100 ch=1 frames_per_reader=245760 master_frames=245760 turns=10948 page_ops=717 idle=10231 pacing_yields=772 mean_ns=1142 max_ns=17106
+PASS threaded rate=44100 ch=2 frames_per_reader=245760 master_frames=245760 turns=7387 page_ops=1197 idle=6190 pacing_yields=0 mean_ns=1177 max_ns=15693
+PASS threaded rate=48000 ch=1 frames_per_reader=245760 master_frames=245760 turns=9697 page_ops=716 idle=8981 pacing_yields=0 mean_ns=1151 max_ns=20090
+PASS threaded rate=48000 ch=2 frames_per_reader=245760 master_frames=245760 turns=7418 page_ops=1197 idle=6221 pacing_yields=0 mean_ns=1154 max_ns=16716
+PASS global media loss: 4 readers fade, recorder refuses final, originals remain
+RESULT R03 10/10; reader_frames_exact_threaded=3932160; master_frames_exact=983040; voice_bytes=40 all4_bytes=160 fault_lock_free=1
+=== r04-work/regression/lock.log ===
+  ok   a lock switches interrupts off
+  ok   the main loop's unlock switches them back on
+  ok   an inner unlock leaves them off
+  ok   the outermost unlock switches them on
+  ok   bit 8 untouched
+  ok   a lock inside an interrupt leaves them off
+  ok   a nested lock inside an interrupt leaves them off
+  ok   no sti inside the interrupt
+  ok   the depth back at 0
+  ok   the main loop's lock after an interrupt switches them back on
+  ok   lock_max: the outermost section's time (5 us)
+  ok   an unlock with no lock leaves them as they were
+lock: all passed
+=== r04-work/regression/san.log ===
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+PASS selector urgent reader/recorder, rotating ties, no I/O eligible on idle
+PASS anti-click rate=44100 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=44100 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS threaded rate=44100 ch=1 frames_per_reader=245760 master_frames=245760 turns=17994 page_ops=718 idle=17276 pacing_yields=7216 mean_ns=5904 max_ns=43696
+PASS threaded rate=44100 ch=2 frames_per_reader=245760 master_frames=245760 turns=37084 page_ops=1198 idle=35886 pacing_yields=0 mean_ns=6947 max_ns=102936
+PASS threaded rate=48000 ch=1 frames_per_reader=245760 master_frames=245760 turns=33348 page_ops=718 idle=32630 pacing_yields=0 mean_ns=5910 max_ns=45799
+PASS threaded rate=48000 ch=2 frames_per_reader=245760 master_frames=245760 turns=44708 page_ops=1199 idle=43509 pacing_yields=0 mean_ns=6604 max_ns=648851
+PASS global media loss: 4 readers fade, recorder refuses final, originals remain
+RESULT R03 10/10; reader_frames_exact_threaded=3932160; master_frames_exact=983040; voice_bytes=40 all4_bytes=160 fault_lock_free=1
+=== r04-work/regression/tsan.log ===
+usbdisk: a USB drive as the card (153 commands, 144 blocks read, 2 resets): OK
+PASS selector urgent reader/recorder, rotating ties, no I/O eligible on idle
+PASS anti-click rate=44100 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=44100 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=1 down_max_pcm_step=402 blocks=1/37/80 sticky_fault=1
+PASS anti-click rate=48000 ch=2 down_max_pcm_step=351 blocks=1/37/80 sticky_fault=1
+PASS threaded rate=44100 ch=1 frames_per_reader=245760 master_frames=245760 turns=36802 page_ops=719 idle=36083 pacing_yields=0 mean_ns=38233 max_ns=146732
+PASS threaded rate=44100 ch=2 frames_per_reader=245760 master_frames=245760 turns=61550 page_ops=1198 idle=60352 pacing_yields=0 mean_ns=57244 max_ns=151108
+PASS threaded rate=48000 ch=1 frames_per_reader=245760 master_frames=245760 turns=36921 page_ops=717 idle=36204 pacing_yields=0 mean_ns=38610 max_ns=98349
+PASS threaded rate=48000 ch=2 frames_per_reader=245760 master_frames=245760 turns=59998 page_ops=1198 idle=58800 pacing_yields=8634 mean_ns=53770 max_ns=236537
+PASS global media loss: 4 readers fade, recorder refuses final, originals remain
+RESULT R03 10/10; reader_frames_exact_threaded=3932160; master_frames_exact=983040; voice_bytes=40 all4_bytes=160 fault_lock_free=1
+exit=0
