@@ -1,0 +1,52 @@
+--- a/witness/app.c
++++ b/witness/app.c
+@@ -29,19 +29,20 @@
+ /* Memory-only diagnostic backend: native JIT does NOT emulate a USB disk.
+  * Prime and refill the real R07 rings using a periodic fixture; retire
+  * captured bytes to staging. No FatFs timing or hardware inference. */
++static uint8_t test_source[4][512];
+ static void mem_service(void){
+     for(unsigned t=0;t<tracks;t++){
+         zb_ring *r=&storage.reader[t].ring;
+         uint32_t put=za_relaxed(&r->put),room=ZB_RING-zb_available(r);
+         if(room>=ZB_PAGE){
+-            for(unsigned i=0;i<ZB_PAGE/2;i++)to_pcm(r->bytes+((put+2*i)&(ZB_RING-1)),fixture_word(t,put/2+i));
++            for(unsigned i=0;i<ZB_PAGE;i+=512)memcpy(r->bytes+((put+i)&(ZB_RING-1)),test_source[t],512);
+             za_store(&r->put,put+ZB_PAGE);
+         }
+     }
+     zb_ring *r=&storage.recorder.ring;uint32_t n=zb_available(r);
+     if(n>=ZB_PAGE){
+         uint32_t get=za_relaxed(&r->get);
+-        for(unsigned i=0;i<ZB_PAGE;i++)storage.staging[i]=r->bytes[(get+i)&(ZB_RING-1)];
++        memcpy(storage.staging,r->bytes+(get&(ZB_RING-1)),ZB_PAGE);
+         za_store(&r->get,get+ZB_PAGE);
+     }
+ }
+@@ -49,6 +50,7 @@
+     for(unsigned t=0;t<tracks;t++){
+         zb_reader *r=&storage.reader[t];r->opened=1;r->channels=1;r->rate=44100;
+         zs_init(&voice[t],r);
++        for(unsigned i=0;i<256;i++)to_pcm(test_source[t]+2*i,fixture_word(t,i));
+     }
+     storage.recorder.opened=1;storage.recorder.channels=2;storage.recorder.rate=44100;
+     for(unsigned j=0;j<4;j++)mem_service();
+@@ -107,7 +109,7 @@
+ }
+ void app_loop(void){
+ #ifndef PLAT_HOST
+-    mem_service();return;
++    return;
+ #endif
+     int msg=plat_usb_host_msg();
+     if(msg!=USBH_MSG_NONE)last_msg=(unsigned)msg;
+@@ -121,6 +123,9 @@
+     }
+ }
+ void app_render(int32_t *lr,uint32_t n,uint32_t master_q12){
++    #ifndef PLAT_HOST
++    if(za_load(&running))mem_service(); /* native memory fixture only, outside measured callback region */
++#endif
+     uint32_t start=plat_ticks24();unsigned i,t;memset(lr,0,n*2*sizeof(*lr));
+     if(!za_load(&running)||n>APP_BLOCK)return;
+     unsigned b=za_load(&blocks),bad=0,empty=0;
