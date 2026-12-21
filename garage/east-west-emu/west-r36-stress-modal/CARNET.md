@@ -1,0 +1,7 @@
+# Carnet WEST R36 · 22/12/2026
+- Ouverture 00:45:18 Europe/Paris, Registre 4c622309b3662d36b2209d7fc2d32b7b3546bff8. R35 parent, règles/passation/santé/journal relus, FLY R13 non promu, éviter doublon. 
+- 00:46 : Fast4 copie SDK et témoin, autres phases 1337/180, 2100/180 et 900/240 ; JIT 12s et strict 64s. Les deux 180ms PASS, 240ms exact mais 71 warnings (refus marge).
+- 00:47–00:50 : local-precise BOOST R15 archive manifest vérifié, 5 générés source identiques. Sonde matrice 1/5..5/1 x 16/32/64/128. 3 refus build app minimale : words.tsv absent, conflit libc include string.h dans app unity, ligne url words manquante. Corrigés seulement dans wrapper (boucle zéro, words.tsv SDK exemple, en-tête URL) ; SDK inchangé. Hôte O2/SAN, FM1 JIT/strict natifs PASS, DSP Modal isolé.
+- 00:51–00:54 : sonde bloc 279, 3/3 et chunks 16/32/64/128/279, hôte et natif JIT/strict exacts. Fix64 compile séparée, première non appariée (ci0/1 au lieu de ci4/5), puis appariement scénario (script fix-chunk.py, option unpaired archive). Pas de changement donneur.
+- Aucun nouveau geste validé, aucune APK, aucun flash, aucun essai Redmi/FM1 physique. Notion miroir en attente du circuit.
+- 00:55 : Fix64 apparié PASS natif JIT/strict + O2/SAN, 6696 floats /144 états /120 jobs. Strict Modal excité 75198→47425 ticks, −36,93%, RAM linker 38340 vs 45860 (−7520, dont −6880 buffers). Matrice 3+3 128 strict −35,3%. Recommandation chantier : short jobs et garde CRC, pas de promotion produit.

@@ -1,0 +1,12 @@
+/workspace/scratch/89c5949401fb/work-west-r36/results/modal-jit/witness/words.tsv: needs a '# url: https://.../words/' line
+warning: /workspace/scratch/89c5949401fb/work-west-r36/results/modal-jit/witness/fm1.toml has no author, licence, tagline, description, tags, install, repo, screenshot: firmware.json goes without them, and a release build refuses (docs/FIRMWARE-JSON.md)
+font T: BarlowSemiCondensed-SemiBold.ttf 10px h 12, digit adv 5, 3600 B
+font XS: BarlowSemiCondensed-SemiBold.ttf 12px h 15, digit adv 6, 7005 B
+font S: BarlowSemiCondensed-Medium.ttf 15px h 16, digit adv 7, 8576 B
+font B: BarlowSemiCondensed-Bold.ttf 15px h 16, digit adv 8, 8752 B
+font M: BarlowSemiCondensed-SemiBold.ttf 23px h 24, digit adv 12, 11832 B
+font L: BarlowSemiCondensed-Bold.ttf 31px h 32, digit adv 16, 19776 B
+font set barlow: 60782 B (approx)
+loader: image 16216 B at 0x1c0a800, bss end 0x1c16070
+loader: ota.bin 13912 B
+build: gen_words.py failed
