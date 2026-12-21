@@ -1,0 +1,115 @@
+{
+  "phase_labels": [
+    "DRY reader/mix/REC + margin",
+    "CPU2 submission",
+    "EAST/FLY inclusive",
+    "SRC consumption",
+    "join/check/FX diagnostic hash",
+    "final callback bookkeeping"
+  ],
+  "first": {
+    "block": 1,
+    "ticks": 75163,
+    "us": 3131.7916666666665,
+    "phase_ticks": {
+      "DRY reader/mix/REC + margin": 3637,
+      "CPU2 submission": 1839,
+      "EAST/FLY inclusive": 63735,
+      "SRC consumption": 330,
+      "join/check/FX diagnostic hash": 5621,
+      "final callback bookkeeping": 1
+    },
+    "phase_us": {
+      "DRY reader/mix/REC + margin": 151.54166666666666,
+      "CPU2 submission": 76.625,
+      "EAST/FLY inclusive": 2655.625,
+      "SRC consumption": 13.75,
+      "join/check/FX diagnostic hash": 234.20833333333334,
+      "final callback bookkeeping": 0.041666666666666664
+    },
+    "reserve_frames": 13056
+  },
+  "max": {
+    "block": 1,
+    "ticks": 75163,
+    "us": 3131.7916666666665,
+    "phase_ticks": {
+      "DRY reader/mix/REC + margin": 3637,
+      "CPU2 submission": 1839,
+      "EAST/FLY inclusive": 63735,
+      "SRC consumption": 330,
+      "join/check/FX diagnostic hash": 5621,
+      "final callback bookkeeping": 1
+    },
+    "phase_us": {
+      "DRY reader/mix/REC + margin": 151.54166666666666,
+      "CPU2 submission": 76.625,
+      "EAST/FLY inclusive": 2655.625,
+      "SRC consumption": 13.75,
+      "join/check/FX diagnostic hash": 234.20833333333334,
+      "final callback bookkeeping": 0.041666666666666664
+    },
+    "reserve_frames": 13056
+  },
+  "activation": {
+    "block": 1,
+    "ticks": 75163,
+    "us": 3131.7916666666665,
+    "phase_ticks": {
+      "DRY reader/mix/REC + margin": 3637,
+      "CPU2 submission": 1839,
+      "EAST/FLY inclusive": 63735,
+      "SRC consumption": 330,
+      "join/check/FX diagnostic hash": 5621,
+      "final callback bookkeeping": 1
+    },
+    "phase_us": {
+      "DRY reader/mix/REC + margin": 151.54166666666666,
+      "CPU2 submission": 76.625,
+      "EAST/FLY inclusive": 2655.625,
+      "SRC consumption": 13.75,
+      "join/check/FX diagnostic hash": 234.20833333333334,
+      "final callback bookkeeping": 0.041666666666666664
+    },
+    "reserve_frames": 13056
+  },
+  "steady": {
+    "block": 1048,
+    "ticks": 68587,
+    "us": 2857.7916666666665,
+    "phase_ticks": {
+      "DRY reader/mix/REC + margin": 3636,
+      "CPU2 submission": 1837,
+      "EAST/FLY inclusive": 57137,
+      "SRC consumption": 330,
+      "join/check/FX diagnostic hash": 5646,
+      "final callback bookkeeping": 1
+    },
+    "phase_us": {
+      "DRY reader/mix/REC + margin": 151.5,
+      "CPU2 submission": 76.54166666666667,
+      "EAST/FLY inclusive": 2380.7083333333335,
+      "SRC consumption": 13.75,
+      "join/check/FX diagnostic hash": 235.25,
+      "final callback bookkeeping": 0.041666666666666664
+    },
+    "reserve_frames": 12800
+  },
+  "individual_phase_max_ticks": {
+    "DRY reader/mix/REC + margin": 3664,
+    "CPU2 submission": 1865,
+    "EAST/FLY inclusive": 63735,
+    "SRC consumption": 405,
+    "join/check/FX diagnostic hash": 5647,
+    "final callback bookkeeping": 2
+  },
+  "individual_phase_max_block": {
+    "DRY reader/mix/REC + margin": 148,
+    "CPU2 submission": 2,
+    "EAST/FLY inclusive": 1,
+    "SRC consumption": 227,
+    "join/check/FX diagnostic hash": 114,
+    "final callback bookkeeping": 4
+  },
+  "whole_including_trace_bookkeeping_peak_ticks": 75187
+}

@@ -1,0 +1,8 @@
+# Carnet WEST R35 — 22/12/2026
+- Ouverture Registre WEST-R35-CPU2-20261222, d9f8b0d8959a5391caef46af4cf90294e3c619ad. R34 parent, notes FLY R13 et BOOST-R15 carnet relues. Pas de recouvrement, pas de promotion.
+- Rejeu strict des binaires R34 borrow et budget inchangés 64s. Nouveau SDK privé copie identique et bancs fast4, fast8, early4, trace. Tests et preuves séparés.
+- Trace JIT première activation 75163 ticks. Trace strict 118623 ticks, mais perte de stockage sans xrun SDK. Refus conservé.
+- fast4 CRC optimisé (alignement une fois, déroulage de 4 mots), fast8 (double table), early4 (déplacement du dispatch seulement dans témoin DRY). Préfixe 12s JIT égal, fast4 plus rapide sans RAM additionnelle; early4 aucun bénéfice mesuré. Tests CRC oracle/hôte O2/SAN, défauts natifs 1..4.
+- Sonde Modal : premier build refus include PCM, correction lien via vrai pcm-compact. Premier essai hôte refus (sous-dépassement MIDI unsigned du générateur de test), corrigé en signe, aucun changement donneur. Rejeu O2/SAN exact.
+- Aucun geste validé nouveau, aucune APK, aucun flash, aucun essai Redmi/FM1 physique. Miroir Notion en attente du circuit.
+- 00:38–00:39 : strict 64s borrow PASS, budget R34 REFUS (11 trous, 37 critiques, 245 warnings, REC 3201024/10485760). Fast4 64s JIT et strict PASS, 10240 jobs et 10 Mio REC exacts par essai, strict 82,11% pic, RAM 246404 B (+16 vs borrow ; -2032 vs slicing4). Strict 12s confirmé 0 warnings vs budget 77. Pas de promotion : plusieurs phases, propriétaire, vraie capture et matériel restent. Modal sonde hôte 9 830 400 floats exacts par build O2/SAN ; pré-somme worker signalée invalide au niveau double. 

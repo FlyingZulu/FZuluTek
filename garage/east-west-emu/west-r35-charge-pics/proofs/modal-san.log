@@ -1,0 +1,3 @@
+historical modal: 9830400 float samples bit-exact and all six lane states byte-exact at chunk boundaries; 5 splits x 5 sizes x 8 scenarios x 192 blocks
+incorrect pre-sum of worker group differs on 3075225 double sums and 0 float outputs (current corpus); preserve ordered terms even if float hides the difference
+lane=48 B, control=16 B; probe buffers=17408 B; 3/3 working-vector budget 3/3: for each frame 16 B controls + 8 B CPU0 subtotal + 24 B CPU2 terms; excludes state/guard/SDK

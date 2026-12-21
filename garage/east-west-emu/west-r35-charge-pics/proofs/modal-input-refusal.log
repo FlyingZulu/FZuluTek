@@ -1,0 +1,1 @@
+Initial O2 assertion failed lane state: synthetic note arithmetic used unsigned b and could underflow below MIDI 69 (NaN frequency). Fix signed test input, not donor. Re-run both.
