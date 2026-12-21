@@ -1,0 +1,5 @@
+CRC32C: known vector + 16388 lengths/offsets bit-identical to independent polynomial reference
+healthy 10240 blocks 5242880 float samples bit-exact and full local ABI state exact; host sizes state=1280 job=4376 guard=5688 B; reference 121.359 us, guarded-worker 137.571 us, submit+join 27.405 us, peak wall 908.923 us
+fault cases: exact replay=7; sticky refusal=9; self-consistent finite corruption accepted=2 (known limitation)
+CRC single-bit changes in one left block detected 8192/8192
+deadline gate 5/5 checks; no certified physical replay bound

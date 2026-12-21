@@ -1,0 +1,170 @@
+{
+  "audioFrames": 175872,
+  "audio_cpu_pct": 77,
+  "audio_xruns": 0,
+  "blocks": 529,
+  "elf_sha256": "f60a405ac407f7e7f14d0e76aabaf3fcc26cbf59ab9f8a970f7ca055dbd55e7d",
+  "empty_blocks": 0,
+  "emulatedMs": 4000,
+  "inferred_rec_pending_bytes": 19456,
+  "nonzero_or_missing": {},
+  "peak_pct": 85.00617532169117,
+  "peak_usec": 4932.625,
+  "push_fail": 0,
+  "r08_badfx": 0,
+  "r08_badowner": 0,
+  "r08_count": 529,
+  "r08_fxbytes": 5432,
+  "r08_fxpeak": 2829,
+  "r08_over": 0,
+  "r08_ownerbytes": 1992,
+  "r08_ownerpeak": 102974,
+  "r08_peak": 118381,
+  "r09_drained": 522240,
+  "r09_draws": 177,
+  "r09_failat": 0,
+  "r09_feed_peak": 109343,
+  "r09_gap": 413004,
+  "r09_hash": 1142535757,
+  "r09_last": 93490893,
+  "r09_next": 3,
+  "r09_ready": 1,
+  "r09_watermark": 29696,
+  "r09_whole_over": 0,
+  "r09_whole_peak": 118383,
+  "r09_worker_calls": 1672,
+  "r10_cap": 53248,
+  "r10_readmin": 11264,
+  "r10_water": 29696,
+  "r11_lcd_calls": 708,
+  "r11_stall_hits": 1030,
+  "r12_critical": 0,
+  "r12_firstcrit": 0,
+  "r12_invalid": 0,
+  "r12_minframes": 5376,
+  "r12_warn": 0,
+  "r13_audiohash": 3779190762,
+  "r13_dryhash": 3434769852,
+  "r13_errors": 0,
+  "r13_off": 38,
+  "r13_peak": 4105,
+  "r13_poshash": 4005085806,
+  "r13_wet": 491,
+  "r14_active": 1,
+  "r14_bad": 0,
+  "r14_consume_peak": 702,
+  "r14_made": 137472,
+  "r14_max": 2048,
+  "r14_min": 1280,
+  "r14_peak": 133241,
+  "r14_queue_bytes": 8200,
+  "r14_skip": 20275,
+  "r14_src_clips": 0,
+  "r14_src_hash": 2011238195,
+  "r14_src_in": 149569,
+  "r14_state_bytes": 332,
+  "r14_sticky": 0,
+  "r14_under": 0,
+  "r14_used": 135424,
+  "r14_worker_calls": 537,
+  "r31_ctrl_accepted": 274,
+  "r31_ctrl_calls": 274,
+  "r31_ctrl_fail": 0,
+  "r31_ctrl_peak": 108586,
+  "r31_ctrl_rejected": 548,
+  "r32_bad": 0,
+  "r32_cpu2_on": 1,
+  "r32_end_draws": 0,
+  "r32_finished": 0,
+  "r32_guard": 0,
+  "r32_hash": 3958971600,
+  "r32_job_peak": 73877,
+  "r32_jobs": 529,
+  "r32_join_peak": 7082,
+  "r32_ok": 529,
+  "r32_prefix_hash": 941467544,
+  "r32_prefix_n": 128,
+  "r32_stack": 376,
+  "r32_submit_peak": 2761,
+  "r32_wait_peak": 85,
+  "r32_why": 0,
+  "r34_active": 1,
+  "r34_late": 0,
+  "r34_quarantine": 0,
+  "r34_refused": 0,
+  "r34_submit_reject": 0,
+  "ram_sections": [
+    3668,
+    38756,
+    203980
+  ],
+  "ram_total": 246404,
+  "realtime": 0.26258274539393067,
+  "reference_equivalence": false,
+  "required_mismatches": {
+    "blocks": [
+      529,
+      10240
+    ],
+    "r08_count": [
+      529,
+      10240
+    ],
+    "r09_drained": [
+      522240,
+      10485760
+    ],
+    "r09_hash": [
+      1142535757,
+      484013653
+    ],
+    "r13_audiohash": [
+      3779190762,
+      2247980948
+    ],
+    "r13_dryhash": [
+      3434769852,
+      3004162752
+    ],
+    "r13_poshash": [
+      4005085806,
+      3613590446
+    ],
+    "r14_made": [
+      137472,
+      2621440
+    ],
+    "r14_src_hash": [
+      2011238195,
+      694287259
+    ],
+    "r14_src_in": [
+      149569,
+      2852126
+    ],
+    "r14_used": [
+      135424,
+      2621440
+    ],
+    "r32_finished": [
+      0,
+      1
+    ],
+    "r32_hash": [
+      3958971600,
+      3739238391
+    ],
+    "r32_jobs": [
+      529,
+      10240
+    ],
+    "r32_ok": [
+      529,
+      10240
+    ]
+  },
+  "starvedHalves": 0,
+  "steadyRealtime": 0.21642277017045905,
+  "wallSeconds": 15.233293391,
+  "wrong": 0
+}

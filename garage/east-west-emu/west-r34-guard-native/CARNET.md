@@ -1,0 +1,8 @@
+# Carnet WEST R34 — 22/12/2026
+- Ouverture Registre interventions/2026-12-22-west-r34-guard-native.md (2307423d06a5ff706e42c834b9ea9b7da167a83f). Lecture README, fiche, passation, santé, journal, note CPU2, R33, FLY R12. Règle : sons validés et gestes invariants, Garage isolé.
+- SDK coop exact retrouvé et base R32 reconstruite SHA identique; copies privées. Aucune modification du SDK, des donneurs FX, des maîtres ou de la production.
+- Deux builds ROM refusés par garde accès registres; diagnostic conservé, tables statiques calculées au démarrage, prototypes complétés et bornes finies équivalentes. Les quatre variantes compilent avec vérifications SDK dont soft-double et registres.
+- Banc C hôte en O2 et ASan+UBSan: CRC référence indépendante, référence série directe, altérations, budgets. LSan non disponible dans ce contexte (detect_leaks=0); pas d'allocation dans garde. Deux corruptions finies avec sceau recalculé volontairement acceptées: limite.
+- Exécutions JIT et strict à 240 MHz, défauts natifs au job 97 (bit, cookie, état, retard). Refus du résultat et arrêt prise DRY, jamais publication produit.
+- Pas de nouvel essai audio utilisateur, aucune APK, aucun changement de geste à consigner. Pas de Redmi ni FM1 réel. Étapes de reprise dans CODEX.md.
+- 5 longs JIT + slicing4 strict long : tous exacts aux empreintes R32, 61440 jobs / 60 Mio REC DRY. Strict nibble/byte refusés (trous et critiques même sans xrun). Strict long slicing4 OK, pic 85,58%. Borrow et budget 4s strict + 64s JIT OK en empreintes, mais strict long restant. Recommandation : poursuivre borrow/budget + tâches indépendantes, sans promotion.
