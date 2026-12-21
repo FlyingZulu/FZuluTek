@@ -1,0 +1,16 @@
+nibble
+  [ 2] .text             PROGBITS        00000000 000034 000872 00  AX  0   0  2
+  [ 3] .rela.text        RELA            00000000 000a48 00015c 0c      5   2  4
+  [ 4] .rodata           PROGBITS        00000000 0008a8 000040 00   A  0   0  4
+     6: 00000000     0 NOTYPE  GLOBAL DEFAULT  UND fabsf
+     7: 00000000     0 NOTYPE  GLOBAL DEFAULT  UND memcmp
+     8: 00000000     0 NOTYPE  GLOBAL DEFAULT  UND memcpy
+     9: 00000000     0 NOTYPE  GLOBAL DEFAULT  UND memset
+byte
+  [ 2] .text             PROGBITS        00000000 000034 000704 00  AX  0   0  2
+  [ 3] .rela.text        RELA            00000000 000c98 00015c 0c      5   2  4
+  [ 4] .rodata           PROGBITS        00000000 000738 000400 00   A  0   0  4
+     6: 00000000     0 NOTYPE  GLOBAL DEFAULT  UND fabsf
+     7: 00000000     0 NOTYPE  GLOBAL DEFAULT  UND memcmp
+     8: 00000000     0 NOTYPE  GLOBAL DEFAULT  UND memcpy
+     9: 00000000     0 NOTYPE  GLOBAL DEFAULT  UND memset

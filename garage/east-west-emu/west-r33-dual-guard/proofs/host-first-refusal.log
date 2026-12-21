@@ -1,0 +1,10 @@
+pb24.c: OK
+pb24.h: OK
+modfx.c: OK
+modfx.h: OK
+healthy 10240 blocks 5242880 float samples bit-exact and full local ABI state exact; host sizes state=1280 job=4376 guard=5688 B; reference 32.251 us, guarded-worker 55.263 us, submit+join 39.324 us, peak wall 916.885 us
+fault cases: exact replay=7; sticky refusal=9; self-consistent finite corruption accepted=2 (known limitation)
+CRC single-bit changes in one left block detected 8192/8192
+==43==LeakSanitizer has encountered a fatal error.
+==43==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==43==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)

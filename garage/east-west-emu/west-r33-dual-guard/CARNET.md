@@ -1,0 +1,5 @@
+# Carnet R33 — 21/12/2026
+- Ouverture : demande pilote continuation exploration de JIANT/double cœur, R32, Registre règles/fiches/Passation/Santé/Journal et Vigie consultés, entrée d'intervention ouverte. Aucune divergence de référence; pas de changement sonore. Donneurs R32 4/4 SHA, SDK R15 arborescence temporaire purgée, firmware/émulateur conservés, recherche Library non concluante. 
+- Strict 64s : 10240 jobs OK, 0 trou/xrun, 10 Mio REC et 2621440 Q23 empreintes et compteurs égaux; pic 4574,417us/78,83% période; GLO polling 9513/10240; RAM identique 241204 B. Extracteur comparé au dump JIT R32. Pas matériel, vrai WEST absent.
+- Garde C isolé : 4 runs O2/SAN exacts 5 242 880 floats chacun, recettes erreurs, checksum contrôlé, contre-exemple plausible correctement signalé, pas nouvelle validation sonore. Premier SAN échoué LSan/ptrace, repris ASan+UBSan sans LSan. Sonde ABI Pi32v2 garde 5432 B, pas liée. Aucune décision produit ni repli imposé; garde n'est pas insérée dans binaire strict.
+- NO-GO produit maintenu. Aucune APK, aucun essai Redmi, aucun firmware installé. Lire CODEX.md. Miroir Notion en attente du circuit habituel.
