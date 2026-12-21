@@ -1,0 +1,5 @@
+  ok    .ram_text: 1120 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 153144 B; RAM code .ram_text 3668 B of 32768; RAM .data+.bss 33540 B of 98304; pool 203980 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
