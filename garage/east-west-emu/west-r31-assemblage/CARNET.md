@@ -1,0 +1,7 @@
+# Carnet WEST R31 — 21/12/2026 Europe/Paris
+- Ouverture : règles, journal, santé, passation, R15 et R11, GLO R02 relus. Fiche Registre ouverte, aucune modification produit ; absence owner 0036 toujours P0.
+- Copie locale des vrais donneurs WEST, 34 Git/SHA vérifiés; 14 FLY/GLO relus GitHub exacts et 4 FX R03 exacts. Lancement replay R15 12 s 240 : défaut reproduit.
+- Création assemblage hôte : 3 instances West, SRC, FLY R09/R10, quatre FX POST, contrôle GLO R02. Premier script bloqué par /usr/bin/time absent, corrigé en builtin shell, aucun résultat de ce premier lancement compté. Trois O2 + SAN 60s chacune; 8636595 PCM16 identiques, profils chaîne sans/avec GLO et SAN exacts, pic hôte non RT 7,968ms conservé. R30 maître 12/12, FLY R10 et GLO R02 replays exacts. 
+- Sonde ABI Pi32v2 16100 B non liée. Témoin natif nouveau GLO R02 main, 12 s ; garde SDK OK mais stockage/LCD régressent dans le témoin : refus, aucun candidat promu. Source WEST entière native refuse de nouveau soft-double, preuve conservée.
+- Clôture : PASS isolé historique sur hôte, NO-GO FM1 240. Reprise directe CODEX.md et matrice des ports ASSEMBLAGE.csv. Aucun moteur/son, commande, port, façade, SDK amont, fréquence, profil, branche produit ou flash modifié. 
+- Grille des gestes : « Impec » = accord de préparation, aucun nouvel essai d'APK ni geste validé; APK n/a ; Redmi et FM-1 physique non testés. Rejouer gestes selon version après véritable build. Miroir Notion en attente du circuit habituel.

@@ -1,0 +1,36 @@
+host scan 0.205s (not FM1 timing)
+all bank routes: 696/696 nonzero; peak 10379; 6 peak below 100 counts (not equal loudness); host ABI voice=576 plan=32 descriptor=24
+transaction rejects 7, no-plan mutation, 19940 same-ID/independent instance frames exact
+R30 scope: 4 invalid requests atomic, simultaneous legacy/soft/solo 19940 frames independent exactly, soft differs 15723 samples
+5 held-note source/reader changes first sample max jump=0 PCM16 (donor 4ms fade only)
+host scan 0.212s (not FM1 timing)
+all bank routes: 696/696 nonzero; peak 10379; 6 peak below 100 counts (not equal loudness); host ABI voice=576 plan=32 descriptor=24
+transaction rejects 7, no-plan mutation, 19940 same-ID/independent instance frames exact
+R30 scope: 4 invalid requests atomic, simultaneous legacy/soft/solo 19940 frames independent exactly, soft differs 15723 samples
+5 held-note source/reader changes first sample max jump=0 PCM16 (donor 4ms fade only)
+host scan 0.514s (not FM1 timing)
+all bank routes: 696/696 nonzero; peak 10379; 6 peak below 100 counts (not equal loudness); host ABI voice=576 plan=32 descriptor=24
+transaction rejects 7, no-plan mutation, 19940 same-ID/independent instance frames exact
+R30 scope: 4 invalid requests atomic, simultaneous legacy/soft/solo 19940 frames independent exactly, soft differs 15723 samples
+5 held-note source/reader changes first sample max jump=0 PCM16 (donor 4ms fade only)
+FM-Porteuse-Modulation.raw: OK
+Grain-Textures.raw: OK
+PCM-Grain-ABC.raw: OK
+Transitions-N2.raw: OK
+FM-Porteuse-Modulation.raw: OK
+Grain-Textures.raw: OK
+PCM-Grain-ABC.raw: OK
+Transitions-N2.raw: OK
+FM-Porteuse-Modulation.raw: OK
+Grain-Textures.raw: OK
+PCM-Grain-ABC.raw: OK
+Transitions-N2.raw: OK
+125 phases: max abs passband 0-18k 0.00303 dB; max stop >=22058.824 Hz -68.33 dB
+partitions 1/37/128/256 identical; input 13599 output 12500 state 172 bytes
+tone 1000 Hz gain -0.0003 dB clips 0
+tone 18000 Hz gain 0.0008 dB clips 0
+tone 23000 Hz gain -77.7327 dB clips 0
+FM-Porteuse-Modulation in 768000 consumed 767999 out 705882 clips 0 peak Q23 2628051 sha256 ec0883f7dbbea2b3b5281ce3cf883cd8cbaa585b2e961aa6e9a53a8d3b861dbc
+Grain-Textures in 768000 consumed 767999 out 705882 clips 0 peak Q23 1724526 sha256 2d95992d31363cf9b4b294063c29bcecb799f868d2cb1adce88d66a342a461c2
+PCM-Grain-ABC in 1152000 consumed 1151999 out 1058823 clips 0 peak Q23 2662019 sha256 bc9e3725e2a22a51b5b71d0c896095488e8933baa7ba01423d12e561a23df024
+Transitions-N2 in 864000 consumed 863999 out 794117 clips 0 peak Q23 1979797 sha256 5bbf1138877af39e49548e9ecd4bbb403098dfadb531164e3b25c22e3f52a6fa

@@ -1,0 +1,6 @@
+  ok    .ram_text: 1048 insns, no calls
+  ok    no 64-bit multiply inlined beside a load
+  ok    image 270952 B; RAM code .ram_text 3408 B of 32768; RAM .data+.bss 25600 B of 98304; pool 173220 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+  FAIL  soft-double routines linked: ['__adddf3', '__cmpdf2', '__divdf3', '__eqdf2', '__extendsfdf2', '__gedf2'] (a double in the code)
+build: checks failed

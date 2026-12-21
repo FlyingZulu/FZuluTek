@@ -1,0 +1,16 @@
+
+real	0m1.505s
+user	0m1.467s
+sys	0m0.030s
+
+real	0m1.931s
+user	0m1.860s
+sys	0m0.066s
+
+real	0m1.893s
+user	0m1.767s
+sys	0m0.122s
+355e278a60da192164a071ab7efc21e807ebe79e34b95d2ea8d69b9c3292af0f  /workspace/scratch/89c5949401fb/work-west-r31/results/m0.raw
+bc890efb8d6b38205fb472ce02182f914374ac97ae62c131f89663a0e68e0d9d  /workspace/scratch/89c5949401fb/work-west-r31/results/m1.raw
+bc890efb8d6b38205fb472ce02182f914374ac97ae62c131f89663a0e68e0d9d  /workspace/scratch/89c5949401fb/work-west-r31/results/m2.raw
+bc890efb8d6b38205fb472ce02182f914374ac97ae62c131f89663a0e68e0d9d  /workspace/scratch/89c5949401fb/work-west-r31/results/san.raw

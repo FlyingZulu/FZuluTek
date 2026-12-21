@@ -1,0 +1,15 @@
+repo	ref	remote	local	blob
+FlyingZulu/Atelier-zulu	403828553e51daffb10a0407e8ad5e0bae9dfb48	garage/snap-fly-common-r08/zulu_fly.h	fly08/zulu_fly.h	cb549c3f7147812d8d45d537bd1c283469cf7b8d
+FlyingZulu/Atelier-zulu	403828553e51daffb10a0407e8ad5e0bae9dfb48	garage/snap-fly-common-r08/control/bridge.c	fly08/control/bridge.c	f6f3f2bcb41acd9a83abc069b20682e7e8bbabd7
+FlyingZulu/Atelier-zulu	403828553e51daffb10a0407e8ad5e0bae9dfb48	garage/snap-fly-common-r08/control/bridge.h	fly08/control/bridge.h	b0cf61e75a5ada9e255ebaab37140724a4f2b77f
+FlyingZulu/Atelier-zulu	403828553e51daffb10a0407e8ad5e0bae9dfb48	garage/snap-fly-common-r08/control/legacy/morph.c	fly08/control/legacy/morph.c	11033c419a96f8bf374cb3eb374d4acde165c587
+FlyingZulu/Atelier-zulu	403828553e51daffb10a0407e8ad5e0bae9dfb48	garage/snap-fly-common-r08/control/legacy/morph.h	fly08/control/legacy/morph.h	0756a6d09983039a4f38eeddfc71eeb36046eabb
+FlyingZulu/Atelier-zulu	403828553e51daffb10a0407e8ad5e0bae9dfb48	garage/snap-fly-common-r08/control/legacy/reference/raccord.c	fly08/control/legacy/reference/raccord.c	a4f5d1b4a4e9138817ebcec174727cc6b7c43523
+FlyingZulu/Atelier-zulu	403828553e51daffb10a0407e8ad5e0bae9dfb48	garage/snap-fly-common-r08/control/legacy/reference/raccord.h	fly08/control/legacy/reference/raccord.h	0058fb596eec482e60e14318c9d4f15679f7c28f
+FlyingZulu/Atelier-zulu	03a0f6390badd8ad99c7b138e2e2faee84eb8a8f	garage/snap-fly-common-r09/zulu_fly.c	fly09/zulu_fly.c	7129fc4ba44246cfb0e2667906b614038c45bb5f
+FlyingZulu/Atelier-zulu	03a0f6390badd8ad99c7b138e2e2faee84eb8a8f	garage/snap-fly-common-r09/r09.c	fly09/r09.c	8697e5cf4e9c39ea4f1b317a6f08b21c7dacb6b4
+FlyingZulu/Atelier-zulu	03a0f6390badd8ad99c7b138e2e2faee84eb8a8f	garage/snap-fly-common-r09/r09.h	fly09/r09.h	bedf84747dc322bb5c24fbfcb53aa3c145520f8a
+FlyingZulu/Atelier-zulu	f4473c82e525bcd388dcdad16259e4a98e881189	garage/snap-fly-common-r10/r10.c	fly10/r10.c	33520d4ebdb2992dc9af61c5a3b761fc8665dc21
+FlyingZulu/Atelier-zulu	f4473c82e525bcd388dcdad16259e4a98e881189	garage/snap-fly-common-r10/r10.h	fly10/r10.h	a6d9cabfc0fea64f360382355a7f68e1a5b18389
+FlyingZulu/FZuluTek	d5e1fe63b2a6e6aac14af1ca12a9029a93790cdc	garage/east-west-emu/glo-r02/glo_r02.c	glo/glo_r02.c	5dab2a05394b65da832df173ee6d1ce2fde1dcf7
+FlyingZulu/FZuluTek	d5e1fe63b2a6e6aac14af1ca12a9029a93790cdc	garage/east-west-emu/glo-r02/glo_r02.h	glo/glo_r02.h	d4939fe6a397007d9564040d4b91f8de8a719e55

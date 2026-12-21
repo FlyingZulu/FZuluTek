@@ -1,0 +1,14 @@
+liaison,donneur,preuve_banc,statut_produit,garde
+Note On Off et tempo transport,0021 C R30 historique,notes 48 67 60 -1 aux frames exactes 48000,owner transport null,NT01-12 + K01-X03 pas de gesture nouveau
+Porteuse et modulation,FM R30 avec W8 cycle + fm-piano grain,voix 0 hash exact en coexistence,owner 0036 absent,FM profonde sans correction - FM moderee correction verrouillee
+Grain et N2,D2 R29 scope R30,voix 1 hash exact et 12 masters,owner 0036 absent,correction D2 localisee ne pas modifier A/B/C
+PCM,bank R28/source R03 historique,voix 2 DIRECT et 696 routes,owner 0036 absent,preuve PCM historique seulement
+FLY,coeur R09 + scout R10 precedant R11,5080 dry exact 5256 wet,dispatcher wait/ACK null,ne pas certifier sauts ou KIT
+Cadence,R30 SRC 125x80,3 lanes 48k vers nominal 44.1k,frontiere physique non qualifiee,44117.647 SDK stereo et latence a traiter
+FX POST,R03 reconstruit F32 R36/R39,ring multi pulse crush en chaine host,slots/limiteur runtime null,aucun nouvel effet ni preset produit
+FX PRE C/M,R44,non route en audio dans ce banc,owner ports null,uniquement 7 C/M autorises pas de reordonnancement
+GLO contextuel,R02,10336 admissions host + 500 native fixture,queue ACK et gestes runtime null,SWING entree dediee SELECT/ALGO; tempo lecture seule; retour existant
+FREE SYNC Restart,R02 garde,refus stale et duplicate,phase transport owner null,Restart independant FREE/SYNC
+BOOST stockage,R15 coop diagnostic,2 replays natifs a 240 refuses,non admis,zero underrun et capture complete necessaires; R10 reference
+LCD et Labos,R61 graphique,rectangles R15 diagnostic seulement,mapping renderer null,aucune retouche graphique
+Bribri et Redmi,MK2 et API29,non execute,hors scope,ne pas substituer vieille APK; essai liaison apres build authentique

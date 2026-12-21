@@ -1,0 +1,7 @@
+mode=1 blocks=10336 frames44=2646016 west_frames=2878865 raw=26add190934b02e1,e41a4fa1ca039d4f,3993b0ee3542c3d9 mix=f4dca662d280e4e2 fly=8cf3a11a54e89bf3 dry=5080 wet=5256 wait_joins=11730 wait_no_join=8942 accepted=0 refused=0
+voices mean_us=85.788 peak_us=2964.341 count=10336
+src mean_us=52.063 peak_us=2951.391 count=10336
+fly mean_us=1.002 peak_us=133.009 count=10336
+fx_mix mean_us=36.272 peak_us=7844.684 count=10336
+total mean_us=175.259 peak_us=7968.099 count=10336
+p99_us=442.441 p999_us=2141.681 host_assembly_bytes=16392 voice_lane=880 fx_states=1904 fly=136 pin=4096 control=232 src_state=172

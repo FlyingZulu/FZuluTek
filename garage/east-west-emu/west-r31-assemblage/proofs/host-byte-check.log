@@ -1,0 +1,5 @@
+West frames/lane 2878865 exact inter-profile samples 8636595 output stereo frames 2646016 chain/GLO/SAN entire packets byte identical
+lane 0 SHA256 b65a0e991d8fda226c010c811110dcf0931dba40d248badbb2863efef55da29a peak 3183 nonzero 2448958
+lane 1 SHA256 34346c23585cd9b237b7c84e5cf0f7337c5bebaddb2744ed2f0f974f05935838 peak 2436 nonzero 2482674
+lane 2 SHA256 fe44067a82d42ab04a6e92e0cf62ee3f7315fc5b796f3ffc8c4414502a875c77 peak 10248 nonzero 2545840
+max abs mix per profile [0.14104203879833221, 0.15031664073467255, 0.15031664073467255, 0.15031664073467255]

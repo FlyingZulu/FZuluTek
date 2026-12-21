@@ -1,0 +1,2 @@
+    assert s['hash_exact'] and 0<=s['bytes_pending']<=4096 and not any(s[k] for k in ('audio_xruns','empty_blocks','wrong','push_fail','r08_badfx','r08_badowner','r08_over','r09_whole_over'))
+AssertionError

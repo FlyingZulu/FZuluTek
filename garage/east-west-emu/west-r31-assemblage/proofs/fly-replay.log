@@ -1,0 +1,2 @@
+R10 PASS checks=27297660 scans=185120 constant=139040 dynamic=46080 joins=89132 no_join=95988 dense_oracle_evals=26206223 candidate_evals=7503771 interior_skipped=18319105 partitions=3072
+R10 PASS checks=27297660 scans=185120 constant=139040 dynamic=46080 joins=89132 no_join=95988 dense_oracle_evals=26206223 candidate_evals=7503771 interior_skipped=18319105 partitions=3072
