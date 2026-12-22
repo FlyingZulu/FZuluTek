@@ -1,0 +1,23 @@
+# WEST R39 — marge simultanée services / Modal
+22 décembre 2026 (Europe/Paris). Garage isolé, **NO-GO produit**. Parent R38 `0c7f044c2e92f91024c6a1bcaca4bea64ab6d2e3`. Revue Registre (fiche, règles, passation, santé, journal), FLY R16, Audio Clean R01 et veille FM1 : aucune fusion de ces travaux et pas de cumul de gains. Aucun moteur, son, geste, port, seuil, capacité, cadence, SDK ou référence produit modifié. Pas de flash, APK ou essai physique. Toujours manque le vrai propriétaire WEST 0036 et sa chaîne wet.
+## Variantes
+- `pair` : lecture cohérente de deux curseurs sous verrou IRQ CPU0. `snapshot` : lecture de dix mots pour quatre lecteurs + REC sous verrou, calcul de sélection hors verrou. La consommation ISR libère du crédit lecteur, la production ISR ajoute du crédit REC ; instantané conservateur. Ne pas réutiliser sans vérifier le propriétaire et les écrivains.
+- `copy` : queue SRC SPSC, deux memcpy bornés pour passage d'anneau, publication identique. Hôte O2 et ASan/UBSan : 69 322 364 samples aléatoires, 204 649 refus, 1 048 576 samples concurrentiels exacts **par essai**. Cela ne démontre pas l'IRQ cible.
+- `presplit` : précalcul des scissions Dekker de coefficients fixes du Modal R38, même réduction et état. PAS d'approximation ni de changement des coefficients sonores. Ne pas appliquer sans nouveau calcul aux coefficients variables en temps réel.
+- `media512+fair5` : 6 quanta média 512 octets et 2 quanta SRC 128 intercalés M M S M M S M M à chaque entrée de fond (app_loop et inter-strip). Même quota octets/samples que R38 (3072/256), mêmes réserves, moins de granularité de service. Aucun I/O disque dans callback. `unroll` retire la boucle fixe du snapshot ; `slice2` découpe même dirty rect LCD en strips de 2 lignes ; `idle` cache uniquement une recherche de travail infructueuse jusqu'au prochain bloc. `direct` ne retire une copie que dans la RAM du témoin : pas une solution FATFS.
+- FIR4/FIR8 : résultats hôte Q23 exacts (1 862 826 sorties, 10 752 états frontière, 13 748 clips chacun O2 et SAN), mais aucun gain observable dans le pic strict ni les avertissements ; ne pas retenir.
+- Hybride média variable : erreur détectée lors de la revue (512 suivi d'un quantum 1024 à proximité de fin d'anneau pouvait dépasser). Lancements initiaux interrompus, non qualifiés, pas de résultat retenu. Correction : borner aux 512 si cap-offset <1024 pour REC et lecteurs. O2/SAN modèle arithmétique 13 676 sélections dont 154 clamps de wrap. Variante corrigée 3 WARN, refus. Génération slice initialement refusée par assertion (deux définitions), corrigée sans exécution de la version invalide. Voir incomplete.csv ; aucune variante incomplète présentée comme résultat.
+## Recette
+240 MHz, 48k→44117,647 Hz, FM1 emu 0.6.0 cible strict/JIT, LCD timed, touches simulées désactivées. Charge témoin synthétique R38 : REC + quatre lecteurs + SRC indépendant + Modal CPU2 + FX/FLY/GLO et affichage. 1800 blocs =12 s ; 10240 =64 s. 240/180 ms injectés par période 3000 ms : phases 900/1337/2100. Seuil conservé 2205 frames. Les ticks24 ne sont pas mesures physiques. Le temps mur reflète coût de l'émulation, pas le DSP.
+Reconstituer le witness compact **exact** R38 (voir README R38), vérifier `sha256sum -c R38-PINS.sha256` dans ce dossier witness. Générer dans un répertoire neuf :
+```sh
+python3 prepare.py /path/witness-R38 /path/result/witness snapshot+copy+presplit+media512+fair5 1800 900 240
+bash run-prepared.sh /path/sdk-coop /path/toolchain /path/result 1 12000
+# Pour 64s: stop 10240, puis 64000 ms, même ELF/FWSC en strict 1 et JIT 0.
+bash collect.sh /path/results
+python3 audit.py proofs
+```
+Pour `long-combined-180` utiliser snapshot+copy+presplit, 10240,900,180. Pour `long-candidate-240` ajouter media512+fair5, 10240,900,240. Tous les cas courts sans phase explicite : 1800,900 et durée dans nom. Les cas 2100 explicitement nommés. `safe-hybrid` = snapshot+copy+presplit+hybrid+burst ; `candidate-...` selon flags précisés au carnet. Host compilations voir CARNET. `proofs/audit.csv` vérifie compteurs et empreintes sur références indépendantes R37 court/R38 long, et appariement ELF JIT/strict en long. Empreintes du témoin, pas du vrai son WEST. Les mesures d'affichage/polling (pas ACK réels), lock SDK, RAM et réserve restent des axes de comparaison.
+
+## Décision finale
+Voir CARNET.md et proofs/audit.csv. Long 180ms 1024 PASS DIAGNOSTIC mais réserve baisse 4096→3840 ; pas de remplacement automatique de R38. Long 240ms 512 REFUS : 40 WARN, réserve1792, malgré les données exactes et zéro critique. Deux couples long strict/JIT vérifiés sur mêmes SHA ELF/FWSC ; phases 900/1337 courtes à 240ms passent, 2100 non. Aucun changement de seuil, ni gain cumulé d'autres chantiers. 

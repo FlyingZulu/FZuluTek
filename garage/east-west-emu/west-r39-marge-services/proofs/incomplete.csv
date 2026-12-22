@@ -1,0 +1,16 @@
+variant,status
+generator-refusal-slice2,NON_QUALIFIE_INCOMPLET
+slice8-240,NON_QUALIFIE_INCOMPLET
+snapshot+copy+presplit+demand-240,NON_QUALIFIE_INCOMPLET
+snapshot+copy+presplit+direct+hybrid-240,NON_QUALIFIE_INCOMPLET
+snapshot+copy+presplit+fir4+hybrid-240,NON_QUALIFIE_INCOMPLET
+snapshot+copy+presplit+hybrid+burst-240,NON_QUALIFIE_INCOMPLET
+snapshot+copy+presplit+hybrid+rescue-240,NON_QUALIFIE_INCOMPLET
+snapshot+copy+presplit+hybrid+slice2+lcdshort-240,NON_QUALIFIE_INCOMPLET
+snapshot+copy+presplit+hybrid-240,NON_QUALIFIE_INCOMPLET
+snapshot+copy+presplit+poll-240,NON_QUALIFIE_INCOMPLET
+snapshot+copy+presplit+rescue-240,NON_QUALIFIE_INCOMPLET
+snapshot+copy+presplit+slice1+lcdshort2-240,NON_QUALIFIE_INCOMPLET
+snapshot+copy+presplit+slice2+lcdshort-240,NON_QUALIFIE_INCOMPLET
+snapshot+copy+presplit+steer-240,NON_QUALIFIE_INCOMPLET
+snapshot+copy+presplit+trace-240,NON_QUALIFIE_INCOMPLET
