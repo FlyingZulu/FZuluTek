@@ -1,0 +1,2 @@
+PASS all archived fields except wallSeconds/realtime/steadyRealtime 90
+Same ELF/FWSC SHA independently checked, R40 two WARN reproduced
