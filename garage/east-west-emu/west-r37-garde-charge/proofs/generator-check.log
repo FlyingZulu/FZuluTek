@@ -1,0 +1,8 @@
+inline generator exact
+inline279 generator exact
+inline128 generator exact
+west_voice.c: OK
+west_voice.h: OK
+modal.inc: OK
+local_math.h: OK
+tables.h: OK

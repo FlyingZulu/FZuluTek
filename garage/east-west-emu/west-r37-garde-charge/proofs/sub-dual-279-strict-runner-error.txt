@@ -1,0 +1,1 @@
+work-west-r37/results/sub-dual-279-strict/emulator.log:work-west-r37/delivery/run-joint.sh: line 12: 0: command not found

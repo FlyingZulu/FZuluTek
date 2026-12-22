@@ -1,0 +1,35 @@
+test,reference,diagnostic,mismatch,nonzero_or_missing,blocks,peak_ticks,ram_B,REC_B,SRC_frames,warnings,critical,empty_blocks,starvation,Modal_hash,Modal_state_hash
+fused-sub-jit,sub-base-279-jit,REFUS,,r12_warn r12_critical,320,92087,267496,327680,81920,55,54,0,0,4245049105,3645966862
+fused-sub-strict,sub-base-279-strict,REFUS,r08_count r09_drained r09_hash r13_audiohash r13_dryhash r13_poshash r14_made r14_used r14_src_in r14_src_hash r32_jobs r32_ok r32_hash MODAL_COUNT,r08_badfx r32_guard r34_late r34_refused r34_quarantine,1,135777,267496,1024,256,0,0,0,0,2166136261,2166136261
+fused4-sub-jit,sub-base-279-jit,PASS,,,320,83424,267496,327680,81920,0,0,0,0,4245049105,3645966862
+fused4-sub-strict,sub-base-279-strict,REFUS,r08_count r09_drained r09_hash r13_audiohash r13_dryhash r13_poshash r14_made r14_used r14_src_in r14_src_hash r32_jobs r32_ok r32_hash MODAL_COUNT,r08_badfx r32_guard r34_late r34_refused r34_quarantine,1,126654,267496,1024,256,0,0,0,0,2166136261,2166136261
+fused5-sub-jit,sub-base-279-jit,PASS,,,320,74738,267496,327680,81920,0,0,0,0,4245049105,3645966862
+fused5-sub-strict,sub-base-279-strict,REFUS,r14_made r14_used r14_src_in r14_src_hash SRC_LENGTH,r08_badowner r14_under r14_sticky,320,124700,267496,327680,5120,0,0,0,0,4245049105,3645966862
+joint-base-279-jit,joint-base-279-jit,PASS,,,320,72633,246404,327680,81920,0,0,0,0,,
+joint-base-279-strict,joint-base-279-strict,PASS,,,320,114413,246404,327680,81920,0,0,0,0,,
+joint-dual-279-jit,joint-base-279-jit,REFUS,r09_drained r09_hash r14_made r14_used r14_src_in r14_src_hash r32_hash REC_LENGTH SRC_LENGTH,r08_badowner r14_under r14_sticky empty_blocks wrong r12_warn r12_critical,320,119645,261256,70656,15616,93,176,63,0,4245049105,3645966862
+joint-dual-279-strict,joint-base-279-strict,REFUS,r08_count r09_drained r09_hash r13_audiohash r13_dryhash r13_poshash r14_made r14_used r14_src_in r14_src_hash r32_jobs r32_ok r32_hash r32_finished REC_LENGTH,r09_whole_over r08_over starvedHalves,264,183070,261256,261120,67584,0,0,0,259,799371769,129673937
+joint-dual-64-jit,joint-base-279-jit,PASS,,,320,83493,261256,327680,81920,0,0,0,0,1291603503,4117262093
+joint-dual-64-strict,joint-base-279-strict,REFUS,r14_made r14_used r14_src_in r14_src_hash SRC_LENGTH,r08_badowner r14_under r14_sticky,320,131817,261256,327680,4352,0,0,0,0,1291603503,4117262093
+joint-serial-279-jit,joint-base-279-jit,REFUS,r09_drained r09_hash r14_made r14_used r14_src_in r14_src_hash r32_hash REC_LENGTH SRC_LENGTH,r08_badowner r14_under r14_sticky empty_blocks wrong r12_warn r12_critical,320,131633,261256,66560,3840,84,189,151,0,4245049105,3645966862
+joint-serial-279-strict,joint-base-279-strict,REFUS,r08_count r09_drained r09_hash r13_audiohash r13_dryhash r13_poshash r14_made r14_used r14_src_in r14_src_hash r32_jobs r32_ok r32_hash r32_finished REC_LENGTH,r09_whole_over r08_over starvedHalves,264,200339,261256,261120,67584,0,0,0,259,799371769,129673937
+joint-serial-64-jit,joint-base-279-jit,PASS,,,320,84739,261256,327680,81920,0,0,0,0,1291603503,4117262093
+joint-serial-64-strict,joint-base-279-strict,REFUS,r14_made r14_used r14_src_in r14_src_hash SRC_LENGTH,r08_badowner r14_under r14_sticky,320,134396,261256,327680,3584,0,0,0,0,1291603503,4117262093
+long-base-jit,long-base-jit,PASS,,,1800,45499,246404,1843200,460800,0,0,0,0,,
+long-base-strict,long-base-strict,PASS,,,1800,83133,246404,1843200,460800,0,0,0,0,,
+long-compact-jit,long-base-jit,PASS,,,1800,66773,262968,1843200,460800,0,0,0,0,3387862350,954308689
+long-compact-strict,long-base-strict,REFUS,r09_drained r09_hash r32_hash REC_LENGTH,empty_blocks wrong r12_warn r12_critical,1800,115075,262968,201728,460800,66,24,13,0,3387862350,954308689
+long-full-jit,long-base-jit,PASS,,,1800,74741,267496,1843200,460800,0,0,0,0,3387862350,954308689
+long-full-strict,long-base-strict,REFUS,r14_made r14_used r14_src_in r14_src_hash SRC_LENGTH,r08_badowner r14_under r14_sticky,1800,124614,267496,1843200,5120,0,0,0,0,3387862350,954308689
+service-compact-srcfirst-strict,long-base-strict,REFUS,r09_drained r09_hash r32_hash REC_LENGTH,empty_blocks wrong r12_warn r12_critical,1800,114653,262968,201728,460800,72,17,11,0,3387862350,954308689
+service-compact-urgent-strict,long-base-strict,REFUS,r09_drained r09_hash r32_hash REC_LENGTH,empty_blocks wrong r12_warn r12_critical,1800,113702,262968,203776,460800,62,18,14,0,3387862350,954308689
+service-full-srcfirst-strict,long-base-strict,REFUS,r14_made r14_used r14_src_in r14_src_hash SRC_LENGTH,r08_badowner r14_under r14_sticky,1800,124624,267496,1843200,5120,0,0,0,0,3387862350,954308689
+service-full-urgent-strict,long-base-strict,REFUS,r14_made r14_used r14_src_in r14_src_hash SRC_LENGTH,r08_badowner r14_under r14_sticky,1800,124449,267496,1843200,5120,0,0,0,0,3387862350,954308689
+sub-base-279-jit,sub-base-279-jit,PASS,,,320,45487,246404,327680,81920,0,0,0,0,,
+sub-base-279-strict,sub-base-279-strict,PASS,,,320,83156,246404,327680,81920,0,0,0,0,,
+sub-dual-279-jit,sub-base-279-jit,REFUS,r09_drained r09_hash r32_hash REC_LENGTH,empty_blocks wrong r12_warn r12_critical,320,94326,261256,214016,81920,66,45,14,0,4245049105,3645966862
+sub-dual-279-strict,sub-base-279-strict,REFUS,r08_count r09_drained r09_hash r13_audiohash r13_dryhash r13_poshash r14_made r14_used r14_src_in r14_src_hash r32_jobs r32_ok r32_hash r32_finished REC_LENGTH,r09_whole_over r08_over starvedHalves,264,152096,261256,261120,67584,0,0,0,259,799371769,129673937
+sub-serial-279-jit,sub-base-279-jit,REFUS,r09_drained r09_hash r32_hash REC_LENGTH,empty_blocks wrong r12_warn r12_critical,320,98961,261256,171008,81920,52,34,11,0,4245049105,3645966862
+sub-serial-279-strict,sub-base-279-strict,REFUS,r08_count r09_drained r09_hash r13_audiohash r13_dryhash r13_poshash r14_made r14_used r14_src_in r14_src_hash r32_jobs r32_ok r32_hash r32_finished REC_LENGTH,r09_whole_over r08_over starvedHalves,264,160543,261256,261120,67584,0,0,0,259,799371769,129673937
+sub-shared-279-jit,sub-base-279-jit,REFUS,r09_drained r09_hash r32_hash REC_LENGTH,empty_blocks wrong r12_warn r12_critical,320,95205,257160,218112,81920,63,37,11,0,4245049105,3645966862
+sub-shared-279-strict,sub-base-279-strict,REFUS,r08_count r09_drained r09_hash r13_audiohash r13_dryhash r13_poshash r14_made r14_used r14_src_in r14_src_hash r32_jobs r32_ok r32_hash r32_finished REC_LENGTH SRC_LENGTH,r09_whole_over r08_over starvedHalves,264,152040,257160,262144,67840,0,0,0,259,799371769,129673937

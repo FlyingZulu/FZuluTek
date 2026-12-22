@@ -1,0 +1,6 @@
+  ok    no 64-bit multiply inlined beside a load
+  ok    no soft-double routines (single-precision FPU only)
+  ok    image 184848 B; RAM code .ram_text 3668 B of 32768; RAM .data+.bss 53608 B of 98304; pool 203980 B of 344064
+  ok    register access: felucca-bsp only (device/, include/ and the app clean)
+parts    the SD card, the second core, the screen reader  (not built in: Bluetooth MIDI, Bluetooth MIDI devices, Bluetooth audio, USB audio in, USB audio out, USB MIDI host, USB disk mode, WiFi, velocity, pressure, screen mirroring, backup and restore, a resource region, companion services, WiFi (own stack), Ableton Link (GPL-3.0-only), WiFi access point (MODE AP), WiFi MODE JANK (open, no keys))
+build    10F82CAA  (FM1B_BUILD: the build a crash record names, fm1_remote.py crashes)
