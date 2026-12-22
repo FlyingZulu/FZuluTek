@@ -1,0 +1,8 @@
+# Carnet R38
+22/12/2026, Europe/Paris. Registre ouverture c0aae5ce4001daf1ddea177649e9954d2bbb914c. Dernières notes R37, FLY R15 et EAST Deep R02 consultées, contrat ports relu. Deux witnesses R37 épinglés. 
+- Première série : quanta 64/128/256 SRC, media 512/1024, trace CPU0 hors ISR. Tous refus ; source ou prise perdue malgré zéro xrun. Trace cohérente qualitativement mais perturbatrice et préemptions non atomiques. 
+- Deuxième série : politiques à deux SRC/3 media bornées, compact cinq premiers PASS à 180ms ; full refus. Comparaison exacte SRC R30 indépendant O2/SAN, puis réévaluation memoisation, LCD/loop seuls. Pas d'augmentation fichiers, capacités, seuils, clock ou qualité. 
+- Qualification phases 1337/2100 180ms positive ; 240ms WARN et refus même hashes complets. Interleave 128/1024 choisi pour long run par réserve 4096 et RAM -512. LCD/GLO fixture polling en baisse, ne pas qualifier interface automatiquement. 
+- Pré-éclatement des coefficients Modal fixes, O2/SAN et native strict sur 64/279 et charge 279 : bit exact sur oracle isolé, gain de calcul local, strict full toujours refus, compact court passe. Ne pas mêler à R38 service avant tests longs.
+- Le carnet tient compte de tous les refus et des limites, pas de production ni firmware/APK. Miroir Notion au circuit habituel. 
+- 64s strict terminé, même binaire que long JIT (SHA fwsc identique), 10240 jobs/10 Mio REC/2621440 SRC/2856960 Modal, hashes exacts, aucun WARN/CRIT/erreur, 112279 ticks RAM262456; LCD/GLO fixture en baisse. R35 strict DRY/FX/SRC long hashes concordants. Les tentatives 512 après interleave ont échoué SRC ; générateur media6 rendu explicite (loop six + LCD quota trois) et cmp source exacte. Aucune prétention de 240ms validés. 
