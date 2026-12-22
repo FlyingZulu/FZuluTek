@@ -89,7 +89,19 @@
       "app.c"
     ]
   },
+  "long-bounded2048-180-strict": {
+    "app_sha256": "722714fe7ec641565c852365ed420ac5c19f316376419a09dccbfb8f10ecfd6e",
+    "different": [
+      "app.c"
+    ]
+  },
   "long-bounded2048-p2100-jit": {
+    "app_sha256": "5d5eba3c10779858da95f090e46dee7be19138cfbae21b662abb528ccfb0c1dc",
+    "different": [
+      "app.c"
+    ]
+  },
+  "long-bounded2048-p2100-strict": {
     "app_sha256": "5d5eba3c10779858da95f090e46dee7be19138cfbae21b662abb528ccfb0c1dc",
     "different": [
       "app.c"
