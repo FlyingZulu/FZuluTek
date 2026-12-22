@@ -1,0 +1,30 @@
+# WEST R41 — crédits, reprise sur callback et préconisations Vigie
+22 décembre 2026, Europe/Paris. Parent [R40](https://github.com/FlyingZulu/FZuluTek/tree/1b6231fb224425edd1214901214f6e20aeb4bdcd/garage/east-west-emu/west-r40-service-reprise). [Vigie 20261222-01](https://github.com/FlyingZulu/Registre/blob/8579d0aec94863a8826e8f4af5e4bcc45915e898/JOURNAL-VIGIE.md). **NO-GO produit** ; R38 reste référence, 180 ms. R40 passe 64 s phase2100/240 mais phase900/240 échoue (2 WARN). Aucun changement moteur, son, port, seuil, capacité, geste, main, ni firmware. R20 FLY déjà ouvert, CPU2 repli non dupliqué. Aucun cumul de gains.
+## Résultat hôte, pas mesure native
+- Géométrie archivée : 4 x 26624 B mono, REC 53248 B stéréo, soit 13312 frames chacun. La mesure R12 retire 256 frames supplémentaires de garde pour le prochain bloc. Seuil WARN <=2205, CRIT <=882. `pressure.h` copié octet pour octet (SHA e6fdc8d4930b493401fd4d07f38122dc58f9f911a7b7c80791ebb5c2ec89201c).
+- Balayage **5 570 560** cas (40 combinaisons x 139264 phases ticks24), 44117,647 Hz, 256 frames/bloc et pas 48 kHz du SRC indépendant. Modèle sans service jusqu'au premier réapprovisionnement efficace de la piste ; marge minimale pire phase ; pas de distribution observée sur la machine. O2 et ASan/UBSan identiques.
+- 180 ms à plein : 4864 min ; même avec déficit 1024 et délai supplémentaire d'un bloc : 3584, pas WARN dans ce modèle. 240 ms à plein, reprise immédiate : 2304, seulement 99 frames au-dessus du seuil. Avec déficit initial 128 : 2176 min ; 50176/139264 phases WARN (36,03 %), idem déficit 256 : min2048. Même à plein, retard de 5,803 ms après fin : min2048 et 50176 phases WARN. Une piste qui se remplit seulement après les autres subit ce stress. Ce n'est pas une probabilité empirique. La modélisation est volontairement pessimiste (y compris pending du diagnostic R12). Ne pas forcer une augmentation de RAM ni diminuer le garde-fou.
+## Candidats séparés
+1. `snapshot` : déplacer uniquement les lectures du producteur lecteur et consommateur REC, détenues par le fond CPU0, hors de la section IRQ ; lire curseurs ISR ensemble, soustraire après déverrouillage. Pour 4 lecteurs, **10 -> 5 lectures de curseurs sous verrou** (nombre statique, pas cycles mesurés). Ajoute jusqu'à 5 mots automatiques en C, emplacement réel dépend du compilateur. 4,4 M interleavings modélisés, 1/2/4 lecteurs, wrap uint32, égalité ancienne/nouvelle au même instant, crédit conservateur après IRQ ; O2 et ASan/UBSan identiques. Précondition : mêmes propriétaires, single CPU0, pas reset/reconfiguration concurrente de ring, lectures alignées 32 bits volatiles ; jamais réutiliser pour CPU2. Pas de baisse de verrou ou DSP chiffrée en natif.
+2. `rearm` : R40 bounded2048 / 4 tours / tranche2. Quand une recherche échoue, observer séquence blocs avant paire et après SRC ; si callback a avancé, réarmer tour restant. Aucun oracle anticipant le blackout ; réarmement peut être conservateur en cas de faux positif. Offre deux SRC minimum, au plus 4 SRC et 8 tentatives média, quantum <=2048 B, borne 16384 B inchangée. 18 874 368 fixtures O2 et UBSan : 919616 plus de transferts, 17954752 identiques, 0 moins dans cette fixture, aucun transfert en blackout, wrap compteur. Ordre d'événements indexé par appels (pas synchronisation murale), **ne prouve pas** dominance temporelle ni gain sur émulateur. Coût lecture de séquence à mesurer. Ne pas combiner avec snapshot avant A/B.
+3. `trace` : indépendant ; première tentative bloquée (min crédits brut par groupe), premier transfert réussi après fin de fenêtre (retard max, nombre repris/manqués), première alerte (bloc/phase/frames/stream concret), phase du minimum. Lecteur 0..3 / REC=4. Compteurs lus après arrêt ; zéro sans indicateur valide ne constitue pas mesure ; `r41_windows-r41_resumes-r41_missed` indique fenêtre incomplète à l'arrêt ; invalid_start séparé. La trace ajoute des lectures et perturbe les temps : **aucune qualification de cadence avec trace**. Le crédit à la première tentative bloquée n'est pas nécessairement celui à l'instant de début du blocage.
+## Rejouer
+```sh
+cc -std=c11 -O2 -Wall -Wextra -Werror credit-test.c -o credit-test
+./credit-test
+cc -std=c11 -O1 -g -fsanitize=address,undefined credit-test.c -o credit-san
+ASAN_OPTIONS=detect_leaks=0 ./credit-san
+python3 test-prepare.py
+python3 test-compile.py
+python3 test-rearm.py
+```
+Le staging natif R40 et ses binaires/outils ne sont plus présents dans le scratch de cette session ; recherche Library sans copie source/SDK qualifiée. Les pins R39, SHA app R40 et quatre pins d'outillage archivés sont présents. Les générateurs R40 permettent de recréer le témoin après récupération R39/parents. Aucun app.c complet inventé ; aucun build pi32v2, strict/JIT ou test matériel R41. Aucune revendication de consommation DSP/RAM R41.
+```sh
+# W = témoin R40 exact pour CASE, SDK = sdk-coop, RT = racine toolchain authentiques
+bash replay.sh "$W" "$SDK" "$RT" /path/results/trace900 trace bounded2048-s2-p900
+bash replay.sh "$W" "$SDK" "$RT" /path/results/snapshot900 snapshot bounded2048-s2-p900
+bash replay.sh "$W" "$SDK" "$RT" /path/results/rearm900 rearm bounded2048-s2-p900
+python3 audit.py bounded2048-s2-p900 snapshot /path/results/snapshot900
+python3 audit.py bounded2048-s2-p900 rearm /path/results/rearm900
+```
+Sur chaque autre cas pinned (180/240, phases 900/1337/2100, 64s 180 phase900 et 240 phase2100) reconstruire son témoin exact. Long strict/JIT même binaire. Pour phase900/240 longue, non archivée R40 : nouveau témoin et preuve de provenance préalable, ne pas recycler un pin. Auditer sur empreintes indépendantes R37/R38 + R40, compteurs, zéro WARN, réserve >2205 et au moins réserve R40, RAM sections <= R40, deadline 139264 ; comparer peaks, cadence écran et poll (pas vrai ACK), coût du verrou, pile CPU0 non mesurée. Si performance recule, abandonner même si identités audio passent. Rejouer au moins 3 fois et varier phases et charges avant éventuelle passation. Quatre pins d'env nécessaires mais pas preuve du SDK complet ; réclamer manifeste historique et provenance. Pas d'APK ni geste nouveau.

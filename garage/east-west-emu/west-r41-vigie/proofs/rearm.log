@@ -1,0 +1,6 @@
+opt
+cases=18874368 more=919616 equal=17954752 less=0
+PASS: max 8 media / 4 SRC; >=2 SRC; blocked never transfers; rearm after callback; wrap covered
+ubsan
+cases=18874368 more=919616 equal=17954752 less=0
+PASS: max 8 media / 4 SRC; >=2 SRC; blocked never transfers; rearm after callback; wrap covered
