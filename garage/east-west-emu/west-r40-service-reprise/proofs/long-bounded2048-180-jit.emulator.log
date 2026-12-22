@@ -1,0 +1,6 @@
+steady: Some(0.6610354132993443)x real time; 2822912 real audio frames
+starved: 0 audio halves the firmware did not refill in time
+icache: 10937 decodes for 8833700000 instructions
+cpu1: 4803317850 instructions (75.1 M per emulated s)
+loop skip: 0.0% of cycles (3617 probes, 0 found a loop)
+64000 ms emulated at 240 MHz in 96.52 s wall: 0.66x real time, 91.5 M instructions/s, 42% of cycles skipped as idle

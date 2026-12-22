@@ -1,0 +1,4 @@
+dcd6016abb2c8166e919ff9b4742543f04b1df916c568b5fe80afdf1774302b6  work-west-r30/toolchain/fm1-emu-0.6.0-linux-x86_64/fm1-live
+c45189ee624de0430deb0db02e6dce171fb5538e7fe323e3964dc8ac6236240f  work-west-r30/toolchain/jieli-linux-toolchains-20260730.1/pi32v2/bin/clang
+961f120fa5cb90359a39714ae2f5fa16f29cbd9cd2815f4e2d061ff427e140ca  work-west-r36/sdk-coop/tools/build.py
+de2ccfe630b577269675c5b152d1a14a6cd1cf011c734b7fb4eac8baf974fec2  work-west-r36/sdk-coop/device/main_fm1.c
