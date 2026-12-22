@@ -1,0 +1,16 @@
+base O2 cases=20000 transfers=147106 noops=12894 wrap=8628 bytes=290253312 batches=6561
+base SAN cases=20000 transfers=147106 noops=12894 wrap=8628 bytes=290253312 batches=6561
+credit O2 cases=20000 transfers=147106 noops=12894 wrap=4743 bytes=160340480 batches=6561
+credit SAN cases=20000 transfers=147106 noops=12894 wrap=4743 bytes=160340480 batches=6561
+group O2 cases=20000 transfers=147106 noops=12894 wrap=4743 bytes=160340480 batches=6561
+group SAN cases=20000 transfers=147106 noops=12894 wrap=4743 bytes=160340480 batches=6561
+pair O2 cases=20000 transfers=147106 noops=12894 wrap=4743 bytes=160340480 batches=6561
+pair SAN cases=20000 transfers=147106 noops=12894 wrap=4743 bytes=160340480 batches=6561
+rescue O2 cases=20000 transfers=147106 noops=12894 wrap=8628 bytes=290253312 batches=6561
+rescue SAN cases=20000 transfers=147106 noops=12894 wrap=8628 bytes=290253312 batches=6561
+rescue-small O2 cases=20000 transfers=147106 noops=12894 wrap=5446 bytes=185201664 batches=6561
+rescue-small SAN cases=20000 transfers=147106 noops=12894 wrap=5446 bytes=185201664 batches=6561
+selected O2 cases=20000 transfers=147106 noops=12894 wrap=8628 bytes=290253312 batches=6561
+selected SAN cases=20000 transfers=147106 noops=12894 wrap=8628 bytes=290253312 batches=6561
+selected-five O2 cases=20000 transfers=147106 noops=12894 wrap=8628 bytes=290253312 batches=6561
+selected-five SAN cases=20000 transfers=147106 noops=12894 wrap=8628 bytes=290253312 batches=6561
